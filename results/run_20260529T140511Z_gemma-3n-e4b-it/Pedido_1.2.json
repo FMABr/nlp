@@ -1,0 +1,366 @@
+{
+  "id": "f57598994812406d93aa8254f9f896e5",
+  "created_at": "2026-05-29T14:06:04.361630+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "A Ana fez a correção que pedi, pode revisar por mim?",
+    "category": "Pedido",
+    "message_id": "1.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Beleza, já vou dar uma olhada! Me espera um pouquinho. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 258.1944274902344
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Beleza, já vou dar uma olhada! Me espera rapidinho que te respondo. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.6132297420585351,
+            "perplexity": 331.7307434082031
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Beleza, pode mandar! Vou dar uma olhada agora mesmo. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.29558013016570783,
+            "perplexity": 366.690673828125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Beleza, já vou dar uma olhada! Me espera um pouquinho. 👍",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 275.0168151855469
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Beleza, já vou dar uma olhada! Só um minutinho, pode é? 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.49616830003403634,
+            "perplexity": 353.9777526855469
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Beleza, já vou dar uma olhada! Me espera um pouquinho. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 18,
+            "total_tokens": 216
+          }
+        },
+        {
+          "text": "Beleza, já vou dar uma olhada! Me espera rapidinho que te respondo. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 22,
+            "total_tokens": 220
+          }
+        },
+        {
+          "text": "Beleza, pode mandar! Vou dar uma olhada agora mesmo. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 17,
+            "total_tokens": 215
+          }
+        },
+        {
+          "text": "Beleza, já vou dar uma olhada! Me espera um pouquinho. 👍\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 18,
+            "total_tokens": 216
+          }
+        },
+        {
+          "text": "Beleza, já vou dar uma olhada! Só um minutinho, pode é? 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 21,
+            "total_tokens": 219
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.49511554621848736,
+        "self_bleu": 0.6809956344516559,
+        "distinct_1": 0.40384615384615385,
+        "distinct_2": 0.48936170212765956,
+        "perplexity": 317.12208251953126
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Beleza, já vou dar uma olhada agora mesmo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03655552228545124,
+            "perplexity": 238.45899963378906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, pode enviar! Vou revisar com atenção.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 1125.03662109375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ok, pode mandar! A Ana corrigiu tudo mesmo?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 1321.950927734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Perfeito! Envia aí sem problemas, reviso já.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 940.3901977539062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Combinado! Já estou revisando, pode deixar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.041095991233501536,
+            "perplexity": 716.9160766601562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Beleza, já vou dar uma olhada agora mesmo.\", \"Sim, pode enviar! Vou revisar com atenção.\", \"Ok, pode mandar! A Ana corrigiu tudo mesmo?\", \"Perfeito! Envia aí sem problemas, reviso já.\", \"Combinado! Já estou revisando, pode deixar.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 230,
+            "completion_tokens": 66,
+            "total_tokens": 296
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.06014652014652013,
+        "self_bleu": 0.036599252993856045,
+        "distinct_1": 0.8333333333333334,
+        "distinct_2": 1.0,
+        "perplexity": 868.5505645751953
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Beleza, já vou dar uma olhada rapidinho. Só um minutinho!",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.04939382737115371,
+            "perplexity": 380.4643249511719
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas, posso ver agora mesmo. Pode mandar!",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.04574636154673318,
+            "perplexity": 491.25872802734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ok, te confirmo assim que revisar. Pode mandar o arquivo!",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.04939382737115371,
+            "perplexity": 1489.0262451171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem, só precisa de uma revisão rápida, né? Manda aí!",
+          "probability": 0.55,
+          "metrics": {
+            "self_bleu": 0.022416933501922302,
+            "perplexity": 224.9043426513672
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Acho que sim, só preciso dar uma conferida. Pode enviar!",
+          "probability": 0.5,
+          "metrics": {
+            "self_bleu": 0.056122223243057295,
+            "perplexity": 646.4227294921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Beleza, já vou dar uma olhada rapidinho. Só um minutinho!\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Sem problemas, posso ver agora mesmo. Pode mandar!\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Ok, te confirmo assim que revisar. Pode mandar o arquivo!\",\n      \"probability\": 0.60\n    },\n    {\n      \"text\": \"Tudo bem, só precisa de uma revisão rápida, né? Manda aí!\",\n      \"probability\": 0.55\n    },\n    {\n      \"text\": \"Acho que sim, só preciso dar uma conferida. Pode enviar!\",\n      \"probability\": 0.50\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 287,
+            "completion_tokens": 202,
+            "total_tokens": 489
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.06819315445476437,
+        "self_bleu": 0.04461463460680404,
+        "distinct_1": 0.8163265306122449,
+        "distinct_2": 0.9545454545454546,
+        "perplexity": 646.4152740478515
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:42.689676+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {"id": "1.1", "category": "Pedido", "text": "oi, consegue me buscar hoje depois da aula?"},
+  {"id": "1.2", "category": "Pedido", "text": "A Ana fez a correção que pedi, pode revisar por mim?"},
+  {"id": "1.3", "category": "Pedido", "text": "Destranca o portão que to chegando em casa"},
+  {"id": "1.4", "category": "Pedido", "text": "Recebe lá por mim? Estou atendendo em reunião"},
+
+  {"id": "2.1", "category": "Cobrança", "text": "Conseguiu resolver o que te pedi?"},
+  {"id": "2.2", "category": "Cobrança", "text": "Viu minha mensagem de ontem? Preciso da sua confirmação"},
+  {"id": "2.3", "category": "Cobrança", "text": "Algum retorno? Já faz uma semana que te enviei o documento"},
+  {"id": "2.4", "category": "Cobrança", "text": "Como está o andamento da tarefa que te passei?"},
+
+  {"id": "3.1", "category": "Recusa", "text": "Obrigado pelo convite, mas não vou conseguir dessa vez"},
+  {"id": "3.2", "category": "Recusa", "text": "Infelizmente não tenho como ajudar com isso agora"},
+  {"id": "3.3", "category": "Recusa", "text": "Queria muito, mas esse fim de semana não rola pra mim. Bora marcar outro dia?"},
+  {"id": "3.4", "category": "Recusa", "text": "Não tenho disponibilidade, mas se precisar consigo indicar alguém"},
+
+  {"id": "4.1", "category": "Agradecimento", "text": "Muito obrigado pela ajuda hoje, salvou minha vida!"},
+  {"id": "4.2", "category": "Agradecimento", "text": "Queria agradecer por ter aparecido, fez muita diferença hoje"},
+  {"id": "4.3", "category": "Agradecimento", "text": "Verdade, boa ideia. Valeu, vou tentar fazer assim então"},
+  {"id": "4.4", "category": "Agradecimento", "text": "Obrigada por ter esperado, sei que não foi fácil."},
+
+  {"id": "5.1", "category": "Convite", "text": "Nessa quarta tem apresentação com o cliente e precisamos de alguém de engenharia, você quer participar?"},
+  {"id": "5.2", "category": "Convite", "text": "Vou passar lá no mercado, quer ir comigo?"},
+  {"id": "5.3", "category": "Convite", "text": "Olha, dia 20 vai ter apresentação no teatro, bora ir?"},
+  {"id": "5.4", "category": "Convite", "text": "Tamo organizando um churrasco pro feriadão, topa?"},
+
+  {"id": "6.1", "category": "Esclarecimento", "text": "Você quer que eu mande antes ou depois da reunião?"},
+  {"id": "6.2", "category": "Esclarecimento", "text": "Pra ter certeza, é o mesmo endereço de sempre né"},
+  {"id": "6.3", "category": "Esclarecimento", "text": "Quando você falou 'ajustar o texto', quis dizer o conteúdo ou só a formatação?"},
+  {"id": "6.4", "category": "Esclarecimento", "text": "Me explica melhor o que você precisa, quero ter certeza antes de começar"},
+
+  {"id": "7.1", "category": "Confirmação", "text": "Confirmado! Estarei lá às 19h"},
+  {"id": "7.2", "category": "Confirmação", "text": "Pode contar comigo, vou anotar na agenda"},
+  {"id": "7.3", "category": "Confirmação", "text": "recebi sim, tudo certo por aqui"},
+  {"id": "7.4", "category": "Confirmação", "text": "Combinado. Te aviso se tiver qualquer mudança."},
+
+  {"id": "8.1", "category": "Adiamento", "text": "Preciso adiar nossa sessão para semana que vem, surgiu um imprevisto"},
+  {"id": "8.2", "category": "Adiamento", "text": "Você consegue aguardar uma hora? Estou preso no trânsito ainda"},
+  {"id": "8.3", "category": "Adiamento", "text": "Hoje não dá, mas amanhã cedo garanto"},
+  {"id": "8.4", "category": "Adiamento", "text": "Posso remarcar? Preciso fechar uma entrega que não posso deixar pra depois"}
+]

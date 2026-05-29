@@ -1,0 +1,366 @@
+{
+  "id": "de0b9576ff49429f8792b15790408144",
+  "created_at": "2026-05-29T15:09:04.049903+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Tamo organizando um churrasco pro feriadão, topa?",
+    "category": "Convite",
+    "message_id": "5.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Claro, vou noptipar e levar o meu churrasqueira e as comidas favoritas.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.024088562704853513,
+            "perplexity": 273.5655517578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Quem for sessão hoje trafega ele fica só em casa. Pode ser na minha, ficamos mais Freund",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.011502783619900045,
+            "perplexity": 641.9879760742188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tô 100%,vou minha e trouxe um condimento especial pro churrasco!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.02818780157629645,
+            "perplexity": 2243.782958984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, estou nas mesmas! Qual a data e o local do churrasco?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.024088562704853513,
+            "perplexity": 164.48399353027344
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tô animado, sóachten lá deixar o carvão marxo pra domingo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.022710171642664416,
+            "perplexity": 8103.3544921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Claro, vou noptipar e levar o meu churrasqueira e as comidas favoritas.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 247,
+            "completion_tokens": 25,
+            "total_tokens": 272
+          }
+        },
+        {
+          "text": "Quem for sessão hoje trafega ele fica só em casa. Pode ser na minha, ficamos mais Freund",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 247,
+            "completion_tokens": 25,
+            "total_tokens": 272
+          }
+        },
+        {
+          "text": "Tô 100%,vou minha e trouxe um condimento especial pro churrasco!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 247,
+            "completion_tokens": 20,
+            "total_tokens": 267
+          }
+        },
+        {
+          "text": "Claro, estou nas mesmas! Qual a data e o local do churrasco?",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 247,
+            "completion_tokens": 21,
+            "total_tokens": 268
+          }
+        },
+        {
+          "text": "Tô animado, sóachten lá deixar o carvão marxo pra domingo!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 247,
+            "completion_tokens": 20,
+            "total_tokens": 267
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.05298941798941801,
+        "self_bleu": 0.022115576449713587,
+        "distinct_1": 0.8387096774193549,
+        "distinct_2": 1.0,
+        "perplexity": 2285.434994506836
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "sst, sãn",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 2501.19140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "kak, vou até sim",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08034284189446518,
+            "perplexity": 2053.353759765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "chega kai, é assim",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1086.2105712890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou tá",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.1495348781221221,
+            "perplexity": 3303737.0
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Lembrei, no dia 15",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 165.73097229003906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"sst, sãn\", \"kak, vou até sim\", \"chega kai, é assim\", \"Vou tá\", \"Lembrei, no dia 15\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 288,
+            "completion_tokens": 39,
+            "total_tokens": 327
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.019999999999999997,
+        "self_bleu": 0.04597554400331746,
+        "distinct_1": 0.9375,
+        "distinct_2": 1.0,
+        "perplexity": 661908.697341919
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Certo, eu topo! Qual é a data e a hora exata?",
+          "probability": 0.55,
+          "metrics": {
+            "self_bleu": 0.04740604259878138,
+            "perplexity": 204.63668823242188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Me ajuda me garoto, ficarei muito obrigado!",
+          "probability": 0.13,
+          "metrics": {
+            "self_bleu": 0.028634401465295497,
+            "perplexity": 3090.850341796875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Eu vou, mas volta sozinho me deixe tranquilo",
+          "probability": 0.22,
+          "metrics": {
+            "self_bleu": 0.03655552228545124,
+            "perplexity": 2482.31298828125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tô com lá, vamos começar a chamar as pessoas",
+          "probability": 0.1,
+          "metrics": {
+            "self_bleu": 0.023980296761827107,
+            "perplexity": 262.10797119140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou considerar, qual é o tema do churrasco?",
+          "probability": 0.0,
+          "metrics": {
+            "self_bleu": 0.06500593260343691,
+            "perplexity": 351.0616760253906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Certo, eu topo! Qual é a data e a hora exata?\",\n      \"probability\": 0.55\n    },\n    {\n      \"text\": \"Me ajuda me garoto, ficarei muito obrigado!\",\n      \"probability\": 0.13\n    },\n    {\n      \"text\": \"Eu vou, mas volta sozinho me deixe tranquilo\",\n      \"probability\": 0.22\n    },\n    {\n      \"text\": \"Tô com lá, vamos começar a chamar as pessoas\",\n      \"probability\": 0.10\n    },\n    {\n      \"text\": \"Vou considerar, qual é o tema do churrasco?\",\n      \"probability\": 0.00\n    }\n  ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 349,
+            "completion_tokens": 172,
+            "total_tokens": 521
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.038296882855706385,
+        "self_bleu": 0.040316439142958425,
+        "distinct_1": 0.813953488372093,
+        "distinct_2": 0.9736842105263158,
+        "perplexity": 1278.1939331054687
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:50.794996+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

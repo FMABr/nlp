@@ -1,0 +1,366 @@
+{
+  "id": "82437c0c31d34d2193ab1be450455c3a",
+  "created_at": "2026-05-29T15:06:53.718870+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Queria muito, mas esse fim de semana não rola pra mim. Bora marcar outro dia?",
+    "category": "Recusa",
+    "message_id": "3.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Eu também estou ocupado, como você, não sabendo quando vou ter tempo livre outro dia.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.019765441873349214,
+            "perplexity": 151.50511169433594
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Também está ocupado pessoalmente, mas tadinha, ficarei de olho em algumas datas vagas na minha agenda!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.01618861356572822,
+            "perplexity": 703.3444213867188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que pena mesmo! Talvez um mês que vem? Eu estou com disponibilidade para então!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03975360176263952,
+            "perplexity": 571.912841796875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou te chamar para'][$Days] ao menos, mas precisa estar confirmado pra mim!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.01893405895135384,
+            "perplexity": 1000.885498046875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que tal a semana que vem? Tenho livres todas as quintas.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03678208851801446,
+            "perplexity": 386.999755859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Eu também estou ocupado, como você, não sabendo quando vou ter tempo livre outro dia.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 253,
+            "completion_tokens": 22,
+            "total_tokens": 275
+          }
+        },
+        {
+          "text": "Também está ocupado pessoalmente, mas tadinha, ficarei de olho em algumas datas vagas na minha agenda!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 253,
+            "completion_tokens": 30,
+            "total_tokens": 283
+          }
+        },
+        {
+          "text": "Que pena mesmo! Talvez um mês que vem? Eu estou com disponibilidade para então!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 253,
+            "completion_tokens": 22,
+            "total_tokens": 275
+          }
+        },
+        {
+          "text": "Vou te chamar para'][$Days] ao menos, mas precisa estar confirmado pra mim!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 253,
+            "completion_tokens": 21,
+            "total_tokens": 274
+          }
+        },
+        {
+          "text": "Que tal a semana que vem? Tenho livres todas as quintas.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 253,
+            "completion_tokens": 17,
+            "total_tokens": 270
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.03538780121538743,
+        "self_bleu": 0.026284760934217048,
+        "distinct_1": 0.8405797101449275,
+        "distinct_2": 0.984375,
+        "perplexity": 562.9295257568359
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Ok, essa semana é para tentar novamente!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 844.5584106445312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "É isso aí, marquemos outro dia!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 1346.83544921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou disponível para a próxima segunda!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.048549177170732344,
+            "perplexity": 951.5831909179688
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou verificar a minha agenda, sei lá!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 514.783203125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sábado vai chegar em breve!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1000.7723999023438
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Ok, essa semana é para tentar novamente!\", \"É isso aí, marquemos outro dia!\", \"Estou disponível para a próxima segunda!\", \"Vou verificar a minha agenda, sei lá!\", \"Sábado vai chegar em breve!\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 294,
+            "completion_tokens": 55,
+            "total_tokens": 349
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.025000000000000012,
+        "self_bleu": 0.0323374228974616,
+        "distinct_1": 0.9032258064516129,
+        "distinct_2": 1.0,
+        "perplexity": 931.7065307617188
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Tudo bem, boa sorte com os acontecimentos dele",
+          "probability": 0.32,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 282.05059814453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Eu vou marcar a semana que vem, no meu celular",
+          "probability": 0.17,
+          "metrics": {
+            "self_bleu": 0.2626909894424158,
+            "perplexity": 186.343017578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que tal a semana vindoura?",
+          "probability": 0.71,
+          "metrics": {
+            "self_bleu": 0.10294994188297393,
+            "perplexity": 1056.33251953125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ok, então fica a próxima semana",
+          "probability": 0.56,
+          "metrics": {
+            "self_bleu": 0.048549177170732344,
+            "perplexity": 747.8991088867188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vamos ver também a semana que vem",
+          "probability": 0.59,
+          "metrics": {
+            "self_bleu": 0.41113361690051975,
+            "perplexity": 325.6876220703125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Tudo bem, boa sorte com os acontecimentos dele\",\n      \"probability\": 0.32\n    },\n    {\n      \"text\": \"Eu vou marcar a semana que vem, no meu celular\",\n      \"probability\": 0.17\n    },\n    {\n      \"text\": \"Que tal a semana vindoura?\",\n      \"probability\": 0.71\n    },\n    {\n      \"text\": \"Ok, então fica a próxima semana\",\n      \"probability\": 0.56\n    },\n    {\n      \"text\": \"Vamos ver também a semana que vem\",\n      \"probability\": 0.59\n    }\n  ]\n}\n```",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 355,
+            "completion_tokens": 155,
+            "total_tokens": 510
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.1437923187923188,
+        "self_bleu": 0.1650647450793284,
+        "distinct_1": 0.75,
+        "distinct_2": 0.8709677419354839,
+        "perplexity": 519.6625732421875
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:15:04.856579+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

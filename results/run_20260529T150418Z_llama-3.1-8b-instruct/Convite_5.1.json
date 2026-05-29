@@ -1,0 +1,366 @@
+{
+  "id": "5e53fac5cbb54810b85e684d3b03d6a1",
+  "created_at": "2026-05-29T15:08:18.580352+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Nessa quarta tem apresentação com o cliente e precisamos de alguém de engenharia, você quer participar?",
+    "category": "Convite",
+    "message_id": "5.1",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Pode deixar, estou disponível! Vou verificar minhas tarefas atuais e informar a você ASAP.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.2044800736021839,
+            "perplexity": 817.438232421875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, estou disponível! Vou verificar meu calendário e responder direto. Poderia me enviar mais detalhes sobre a apresentação?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.20706193828327604,
+            "perplexity": 238.9854736328125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, ficarei responsável por isso, vou preparar minhas anotações para a reunião com o cliente amanhã.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.019251614434393566,
+            "perplexity": 280.9717712402344
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Posso ser, mas preciso de mais detalhes sobre o que vai ser preciso fazer no local de trabalho.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.060745880708766846,
+            "perplexity": 101.5386962890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, vou participar! Estou disponível na quarta e posso preparar um powerpoint até lá.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04131551591106297,
+            "perplexity": 786.8858642578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Pode deixar, estou disponível! Vou verificar minhas tarefas atuais e informar a você ASAP.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 258,
+            "completion_tokens": 28,
+            "total_tokens": 286
+          }
+        },
+        {
+          "text": "Sim, estou disponível! Vou verificar meu calendário e responder direto. Poderia me enviar mais detalhes sobre a apresentação?",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 258,
+            "completion_tokens": 32,
+            "total_tokens": 290
+          }
+        },
+        {
+          "text": "Claro, ficarei responsável por isso, vou preparar minhas anotações para a reunião com o cliente amanhã.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 258,
+            "completion_tokens": 32,
+            "total_tokens": 290
+          }
+        },
+        {
+          "text": "Posso ser, mas preciso de mais detalhes sobre o que vai ser preciso fazer no local de trabalho.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 258,
+            "completion_tokens": 25,
+            "total_tokens": 283
+          }
+        },
+        {
+          "text": "Claro, vou participar! Estou disponível na quarta e posso preparar um powerpoint até lá.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 258,
+            "completion_tokens": 26,
+            "total_tokens": 284
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.09940628815628816,
+        "self_bleu": 0.10657100458793667,
+        "distinct_1": 0.7125,
+        "distinct_2": 0.92,
+        "perplexity": 445.16400756835935
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Claro, estou disponível para participar!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.029486824119076216,
+            "perplexity": 419.51318359375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou verificar a agenda, vamos conversar sobre isso!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.024512401940754224,
+            "perplexity": 310.88653564453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Quem é o cliente e o que vou precisar fazer?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04939382737115371,
+            "perplexity": 113.87932586669922
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, estou na casa de empresas, posso ir hoje:",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.023980296761827107,
+            "perplexity": 367.8349304199219
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Quais são os detalhes da apresentação? Preciso saber o que farei.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03986357128268015,
+            "perplexity": 282.3766784667969
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Claro, estou disponível para participar!\", \"Vou verificar a agenda, vamos conversar sobre isso!\", \"Quem é o cliente e o que vou precisar fazer?\", \"Sim, estou na casa de empresas, posso ir hoje:\", \"Quais são os detalhes da apresentação? Preciso saber o que farei.\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 299,
+            "completion_tokens": 74,
+            "total_tokens": 373
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.025053418803418805,
+        "self_bleu": 0.03344738429509828,
+        "distinct_1": 0.8837209302325582,
+        "distinct_2": 0.9736842105263158,
+        "perplexity": 298.8981307983398
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Vou pensar, vou verificar se tenho disponibilidade naquela quarta.",
+          "probability": 0.34,
+          "metrics": {
+            "self_bleu": 0.03155984539112946,
+            "perplexity": 1056.642822265625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que prazer, mas preciso conferir se estou disponível!",
+          "probability": 0.25,
+          "metrics": {
+            "self_bleu": 0.03226013518927287,
+            "perplexity": 2765.10205078125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, vou participar, é um dia de segunda para eu?",
+          "probability": 0.19,
+          "metrics": {
+            "self_bleu": 0.02777619034011792,
+            "perplexity": 254.92633056640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou conferir o meu agendamento, responderei antes de ontem",
+          "probability": 0.07,
+          "metrics": {
+            "self_bleu": 0.03155984539112946,
+            "perplexity": 725.1818237304688
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou ocupado em quarta, não posso participar da reunião.",
+          "probability": 0.15,
+          "metrics": {
+            "self_bleu": 0.03155984539112946,
+            "perplexity": 226.42922973632812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\"text\": \"Vou pensar, vou verificar se tenho disponibilidade naquela quarta.\", \"probability\": 0.34},\n    {\"text\": \"Que prazer, mas preciso conferir se estou disponível!\", \"probability\": 0.25},\n    {\"text\": \"Sim, vou participar, é um dia de segunda para eu?\", \"probability\": 0.19},\n    {\"text\": \"Vou conferir o meu agendamento, responderei antes de ontem\", \"probability\": 0.07},\n    {\"text\": \"Estou ocupado em quarta, não posso participar da reunião.\", \"probability\": 0.15}\n  ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 360,
+            "completion_tokens": 157,
+            "total_tokens": 517
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.05486928104575164,
+        "self_bleu": 0.030943172340555835,
+        "distinct_1": 0.8,
+        "distinct_2": 1.0,
+        "perplexity": 1005.6564514160157
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:47.142420+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

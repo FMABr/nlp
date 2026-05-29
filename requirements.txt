@@ -1,0 +1,29 @@
+# Pinned to EXACT versions for reproducibility: anyone reproducing the
+# experiment must use these versions (and Python 3.14.5 — see REPRODUCIBILITY.md)
+# so that library behaviour matches what we ran. Do not loosen these to ranges.
+#
+# Install (CPU build of torch) with:
+#   uv venv --python 3.14.5 .venv
+#   uv pip install --extra-index-url https://download.pytorch.org/whl/cpu \
+#     -r requirements.txt
+#
+# The functional core and the `echo` adapter run on the standard library alone;
+# each LLM-backend SDK is imported lazily, so only the backend you actually use
+# must be importable. The metric libraries, by contrast, are required: every
+# evaluation run computes all four automatic metrics with these exact versions.
+
+# --- LLM backends ----------------------------------------------------------
+openai==2.38.0          # `openai` adapter + OpenAI-compatible local servers
+anthropic==0.105.2      # `anthropic` adapter
+python-dotenv==1.2.2    # loads a local .env (API keys / base URLs)
+
+# --- Automatic metrics -----------------------------------------------------
+nltk==3.9.4             # Jaccard, Self-BLEU, Distinct-N (canonical implementations)
+# Perplexity is computed directly with transformers (NOT via evaluate.load,
+# which downloads an unpinned metric script from the Hub at run time). torch is
+# pinned to its CPU build; install via the extra-index-url shown above.
+transformers==5.9.0
+torch==2.12.0+cpu
+
+# --- Manual-metrics UI -----------------------------------------------------
+streamlit==1.58.0       # `streamlit run scripts/ui.py`

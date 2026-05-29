@@ -1,0 +1,366 @@
+{
+  "id": "efe4efdf647541b1aef02f35e6a3a247",
+  "created_at": "2026-05-29T15:05:01.692831+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Destranca o portão que to chegando em casa",
+    "category": "Pedido",
+    "message_id": "1.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Abro sim, vou abrir já!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04625839074220484,
+            "perplexity": 5184.9892578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Acho que eu esqueci de travar, vai abrir da primeira vez.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.022416933501922302,
+            "perplexity": 275.2616271972656
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou saindo do trabalho a qualquer momento, vou abrir o portão já",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.24384183193426084,
+            "perplexity": 165.21148681640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou abrir logo, estou chegando a esse minuto no carro!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04802616576551228,
+            "perplexity": 422.6593322753906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou indo, vou abrir o portão assim que chegar em casa agora",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.23462350320528,
+            "perplexity": 122.58164978027344
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Abro sim, vou abrir já!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 243,
+            "completion_tokens": 9,
+            "total_tokens": 252
+          }
+        },
+        {
+          "text": "Acho que eu esqueci de travar, vai abrir da primeira vez.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 243,
+            "completion_tokens": 18,
+            "total_tokens": 261
+          }
+        },
+        {
+          "text": "Estou saindo do trabalho a qualquer momento, vou abrir o portão já",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 243,
+            "completion_tokens": 18,
+            "total_tokens": 261
+          }
+        },
+        {
+          "text": "Vou abrir logo, estou chegando a esse minuto no carro!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 243,
+            "completion_tokens": 17,
+            "total_tokens": 260
+          }
+        },
+        {
+          "text": "Estou indo, vou abrir o portão assim que chegar em casa agora",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 243,
+            "completion_tokens": 17,
+            "total_tokens": 260
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.14020993626256786,
+        "self_bleu": 0.11903336502983605,
+        "distinct_1": 0.72,
+        "distinct_2": 0.8888888888888888,
+        "perplexity": 1234.1406707763672
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Espero que esteja tudo pronto para mim!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 143.42840576171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Obrigado, posso entrar agora?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 376.29437255859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Fico feliz em chegar em casa!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 473.68994140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou aqui, vou bater no portão!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 187.4574737548828
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pode abrir do lado de fora, por favor!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 524.9498901367188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Espero que esteja tudo pronto para mim!\", \"Obrigado, posso entrar agora?\", \"Fico feliz em chegar em casa!\", \"Estou aqui, vou bater no portão!\", \"Pode abrir do lado de fora, por favor!\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 284,
+            "completion_tokens": 59,
+            "total_tokens": 343
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.0,
+        "self_bleu": 0.0,
+        "distinct_1": 0.967741935483871,
+        "distinct_2": 1.0,
+        "perplexity": 341.1640167236328
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Vou abrir o portão para você!",
+          "probability": 0.9213332992115313,
+          "metrics": {
+            "self_bleu": 0.5081327481546147,
+            "perplexity": 290.77734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem, vou abrir o portão agora!",
+          "probability": 0.5406465465951951,
+          "metrics": {
+            "self_bleu": 0.488923022434901,
+            "perplexity": 233.84622192382812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Quem é?",
+          "probability": 0.14756657357136957,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 415.4016418457031
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou vindo, mas o portão permanece fechado?",
+          "probability": 0.21845552319168585,
+          "metrics": {
+            "self_bleu": 0.06985342056580097,
+            "perplexity": 366.0315246582031
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem, fecha o portão novamente",
+          "probability": 0.15479261559649257,
+          "metrics": {
+            "self_bleu": 0.12209471671615688,
+            "perplexity": 417.4150085449219
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n\"responses\": \n[\n{\"text\": \"Vou abrir o portão para você!\", \"probability\": 0.9213332992115313},\n{\"text\": \"Tudo bem, vou abrir o portão agora!\", \"probability\": 0.5406465465951951},\n{\"text\": \"Quem é?\", \"probability\": 0.14756657357136957},\n{\"text\": \"Estou vindo, mas o portão permanece fechado?\", \"probability\": 0.21845552319168584},\n{\"text\": \"Tudo bem, fecha o portão novamente\", \"probability\": 0.15479261559649257}\n]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 345,
+            "completion_tokens": 143,
+            "total_tokens": 488
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.16191919191919188,
+        "self_bleu": 0.2378007815742947,
+        "distinct_1": 0.6428571428571429,
+        "distinct_2": 0.7391304347826086,
+        "perplexity": 344.69434814453126
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:15:00.058110+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

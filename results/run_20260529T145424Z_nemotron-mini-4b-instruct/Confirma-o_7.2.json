@@ -1,0 +1,352 @@
+{
+  "id": "a821fdca11f14551a19dae1767205fd7",
+  "created_at": "2026-05-29T15:02:34.850075+00:00",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-mini-4b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Pode contar comigo, vou anotar na agenda",
+    "category": "Confirmação",
+    "message_id": "7.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Claro, posso ajudar!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 661.152587890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, posso ajudar!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 661.152587890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, posso ajudar!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 661.152587890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, posso ajudar!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 661.152587890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, posso ajudar!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 661.152587890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Claro, posso ajudar!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 5,
+            "total_tokens": 196
+          }
+        },
+        {
+          "text": "Claro, posso ajudar!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 5,
+            "total_tokens": 196
+          }
+        },
+        {
+          "text": "Claro, posso ajudar!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 5,
+            "total_tokens": 196
+          }
+        },
+        {
+          "text": "Claro, posso ajudar!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 5,
+            "total_tokens": 196
+          }
+        },
+        {
+          "text": "Claro, posso ajudar!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 191,
+            "completion_tokens": 5,
+            "total_tokens": 196
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 1.0,
+        "self_bleu": 0.5623413251903491,
+        "distinct_1": 0.2,
+        "distinct_2": 0.2,
+        "perplexity": 661.152587890625
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Claro!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.1778279410038923,
+            "perplexity": 1848.3743896484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Então, vamos marcar no dia da próxima semana.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.02163211878762423,
+            "perplexity": 109.61489868164062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Confirma!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1440.36474609375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tenho dificuldade de marcar, se me ajudas, ficaria bem vinda.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.021105340631872645,
+            "perplexity": 496.9530944824219
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, aguardando your input.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08034284189446518,
+            "perplexity": 1536.9246826171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Claro!\", \"Então, vamos marcar no dia da próxima semana.\", \"Confirma!\", \"Tenho dificuldade de marcar, se me ajudas, ficaria bem vinda.\", \"Claro, aguardando your input.\"]",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 227,
+            "completion_tokens": 48,
+            "total_tokens": 275
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.030882352941176472,
+        "self_bleu": 0.060181648463570867,
+        "distinct_1": 0.9166666666666666,
+        "distinct_2": 1.0,
+        "perplexity": 1086.4463623046875
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Lógico",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 6026.95166015625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro está, aguardando!",
+          "probability": 0.4,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 3963.4462890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro! Vou marcar",
+          "probability": 0.2,
+          "metrics": {
+            "self_bleu": 0.24028114141347542,
+            "perplexity": 2868.65185546875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, vou anotar agora",
+          "probability": 0.2,
+          "metrics": {
+            "self_bleu": 0.16990442448471224,
+            "perplexity": 632.7293090820312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Lógico\",\n      \"probability\": 0.6\n    },\n    {\n      \"text\": \"Claro está, aguardando!\",\n      \"probability\": 0.4\n    },\n    {\n      \"text\": \"Claro! Vou marcar\",\n      \"probability\": 0.2\n    },\n    {\n      \"text\": \"Claro, vou anotar agora\",\n      \"probability\": 0.2\n    }\n  ]\n}",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 285,
+            "completion_tokens": 124,
+            "total_tokens": 409
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.12777777777777777,
+        "self_bleu": 0.1309518756362344,
+        "distinct_1": 0.7272727272727273,
+        "distinct_2": 0.8571428571428571,
+        "perplexity": 3372.944778442383
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:03.854599+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

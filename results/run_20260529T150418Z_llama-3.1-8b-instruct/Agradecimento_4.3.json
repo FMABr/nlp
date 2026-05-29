@@ -1,0 +1,366 @@
+{
+  "id": "59c99a59e26140038103bbcfa103abf7",
+  "created_at": "2026-05-29T15:07:49.789463+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Verdade, boa ideia. Valeu, vou tentar fazer assim então",
+    "category": "Agradecimento",
+    "message_id": "4.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Mas é assim que eu faço sempre! Só fiz o mesmo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.022652581507881558,
+            "perplexity": 189.0752410888672
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, é sempre bom inovar e aprender com a experiência. Boa sorte!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.10025157431478134,
+            "perplexity": 132.10731506347656
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que ruim! Estou preocupado com você, você não tá se sentindo bem?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.020255986027125642,
+            "perplexity": 169.68212890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tô grato por isso, atrasos me um problema e preciso sempre de sugestões.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.020448007360218394,
+            "perplexity": 859.6104125976562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "É sempre bom aprender coisas novas e ajustar nossa forma de pensar. Vai dar certo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.07779637090949697,
+            "perplexity": 100.62892150878906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Mas é assim que eu faço sempre! Só fiz o mesmo!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 16,
+            "total_tokens": 264
+          }
+        },
+        {
+          "text": "Claro, é sempre bom inovar e aprender com a experiência. Boa sorte!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 21,
+            "total_tokens": 269
+          }
+        },
+        {
+          "text": "Que ruim! Estou preocupado com você, você não tá se sentindo bem?",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 20,
+            "total_tokens": 268
+          }
+        },
+        {
+          "text": "Tô grato por isso, atrasos me um problema e preciso sempre de sugestões.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 23,
+            "total_tokens": 271
+          }
+        },
+        {
+          "text": "É sempre bom aprender coisas novas e ajustar nossa forma de pensar. Vai dar certo!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 22,
+            "total_tokens": 270
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.07493525315264446,
+        "self_bleu": 0.04828090402390078,
+        "distinct_1": 0.7936507936507936,
+        "distinct_2": 0.9655172413793104,
+        "perplexity": 290.22080383300784
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Simples mesmo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 5635.998046875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Faz assim sempre!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 22954.34765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Otimo, pode me dar mais dicas?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 763.46875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Va, entendi...",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 2499.678466796875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pronto, vem aqui!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1258.78564453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Simples mesmo!\", \"Faz assim sempre!\", \"Otimo, pode me dar mais dicas?\", \"Va, entendi...\", \"Pronto, vem aqui!\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 289,
+            "completion_tokens": 38,
+            "total_tokens": 327
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.0,
+        "self_bleu": 0.0,
+        "distinct_1": 1.0,
+        "distinct_2": 1.0,
+        "perplexity": 6622.455712890625
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Só que não sei bem como eu vou fazer isso",
+          "probability": 0.013,
+          "metrics": {
+            "self_bleu": 0.1186840521952098,
+            "perplexity": 140.28981018066406
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Você acha que vai dar certo?",
+          "probability": 0.081,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 88.84265899658203
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Então vou fazer isso agora mesmo",
+          "probability": 0.041,
+          "metrics": {
+            "self_bleu": 0.20205155046766235,
+            "perplexity": 603.123779296875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Mas estou com medo de falhareus",
+          "probability": 0.003,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 902.80078125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou tentar, mas não me prometa nada",
+          "probability": 0.032,
+          "metrics": {
+            "self_bleu": 0.043472087194499145,
+            "perplexity": 259.2016296386719
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n    \"responses\": [\n        {\"text\": \"Só que não sei bem como eu vou fazer isso \", \"probability\": 0.013},\n        {\"text\": \"Você acha que vai dar certo?\", \"probability\": 0.081},\n        {\"text\": \"Então vou fazer isso agora mesmo \", \"probability\": 0.041},\n        {\"text\": \"Mas estou com medo de falhareus \", \"probability\": 0.003},\n        {\"text\": \"Vou tentar, mas não me prometa nada \", \"probability\": 0.032}\n    ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 350,
+            "completion_tokens": 126,
+            "total_tokens": 476
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.059743589743589745,
+        "self_bleu": 0.08917146959002878,
+        "distinct_1": 0.8,
+        "distinct_2": 0.9333333333333333,
+        "perplexity": 398.8517318725586
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:32.409151+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

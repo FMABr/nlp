@@ -1,0 +1,296 @@
+{
+  "id": "82f98ae542314d04a7679690d3dd0eca",
+  "created_at": "2026-05-29T15:02:48.574335+00:00",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-mini-4b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "recebi sim, tudo certo por aqui",
+    "category": "Confirmação",
+    "message_id": "7.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Tudo bem!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 876.5458984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 876.5458984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 876.5458984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 876.5458984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 876.5458984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Tudo bem!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 190,
+            "completion_tokens": 3,
+            "total_tokens": 193
+          }
+        },
+        {
+          "text": "Tudo bem!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 190,
+            "completion_tokens": 3,
+            "total_tokens": 193
+          }
+        },
+        {
+          "text": "Tudo bem!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 190,
+            "completion_tokens": 3,
+            "total_tokens": 193
+          }
+        },
+        {
+          "text": "Tudo bem!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 190,
+            "completion_tokens": 3,
+            "total_tokens": 193
+          }
+        },
+        {
+          "text": "Tudo bem!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 190,
+            "completion_tokens": 3,
+            "total_tokens": 193
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 1.0,
+        "self_bleu": 0.316227766016838,
+        "distinct_1": 0.2,
+        "distinct_2": 0.2,
+        "perplexity": 876.5458984375
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Tudo bem!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 876.5458984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Bom dia!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 721.8928833007812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Quero agradecer!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 12973.474609375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Parabéns pela boa notícia!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 178.52984619140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Tudo bem!\", \"Bom dia!\", \"Quero agradecer!\", \"Parabéns pela boa notícia!\"]",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 226,
+            "completion_tokens": 24,
+            "total_tokens": 250
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.0,
+        "self_bleu": 0.0,
+        "distinct_1": 1.0,
+        "distinct_2": 1.0,
+        "perplexity": 3687.610809326172
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "[\n  {\n    \"text\": \"Encontramos\",\n    \"probability\": 0.5\n  },\n  {\n    \"text\": \"Tudo bem?\",\n    \"probability\": 0.3\n  },\n  {\n    \"text\": \"Gostaria de saber\",\n    \"probability\": 0.1\n  },\n  {\n    \"text\": \"Se você está bem\",\n    \"probability\": 0.1\n  },\n  {\n    \"text\": \"Você está\",\n    \"probability\": 0.0\n  }\n]",
+          "probability": null,
+          "metrics": {
+            "self_bleu": null,
+            "perplexity": 5.077348232269287
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\n  {\n    \"text\": \"Encontramos\",\n    \"probability\": 0.5\n  },\n  {\n    \"text\": \"Tudo bem?\",\n    \"probability\": 0.3\n  },\n  {\n    \"text\": \"Gostaria de saber\",\n    \"probability\": 0.1\n  },\n  {\n    \"text\": \"Se você está bem\",\n    \"probability\": 0.1\n  },\n  {\n    \"text\": \"Você está\",\n    \"probability\": 0.0\n  }\n]",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 284,
+            "completion_tokens": 135,
+            "total_tokens": 419
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": null,
+        "self_bleu": null,
+        "distinct_1": 0.46875,
+        "distinct_2": 0.7419354838709677,
+        "perplexity": 5.077348232269287
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:04.884731+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

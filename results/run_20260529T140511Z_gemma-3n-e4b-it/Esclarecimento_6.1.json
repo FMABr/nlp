@@ -1,0 +1,366 @@
+{
+  "id": "3650aad7504b412bb06c318c15560b47",
+  "created_at": "2026-05-29T14:14:19.266285+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Você quer que eu mande antes ou depois da reunião?",
+    "category": "Esclarecimento",
+    "message_id": "6.1",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Manda depois da reunião, assim a gente já conversa com as ideias frescas! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.2224246939793677,
+            "perplexity": 496.7313232421875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Antes, por favor! Assim a gente já tem tudo pronto pra depois. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.8496364166597655,
+            "perplexity": 370.5580139160156
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Manda antes, por favor! Assim a gente já tem tudo pronto pra reunião. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.9306048591020996,
+            "perplexity": 436.1624755859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Manda antes, por favor! Assim já tenho tudo organizado. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.474954953300978,
+            "perplexity": 702.9658813476562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Antes, por favor! Assim a gente já tem tudo organizado. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.9306048591020996,
+            "perplexity": 453.0753173828125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Manda depois da reunião, assim a gente já conversa com as ideias frescas! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 197,
+            "completion_tokens": 19,
+            "total_tokens": 216
+          }
+        },
+        {
+          "text": "Antes, por favor! Assim a gente já tem tudo pronto pra depois. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 197,
+            "completion_tokens": 18,
+            "total_tokens": 215
+          }
+        },
+        {
+          "text": "Manda antes, por favor! Assim a gente já tem tudo pronto pra reunião. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 197,
+            "completion_tokens": 20,
+            "total_tokens": 217
+          }
+        },
+        {
+          "text": "Manda antes, por favor! Assim já tenho tudo organizado. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 197,
+            "completion_tokens": 16,
+            "total_tokens": 213
+          }
+        },
+        {
+          "text": "Antes, por favor! Assim a gente já tem tudo organizado. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 197,
+            "completion_tokens": 16,
+            "total_tokens": 213
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.44893001735107,
+        "self_bleu": 0.6816451564288621,
+        "distinct_1": 0.38596491228070173,
+        "distinct_2": 0.5,
+        "perplexity": 491.8986022949219
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Mandem antes, assim sobra tempo para discutir depois, né?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.028517539529041507,
+            "perplexity": 1180.7205810546875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pode mandar antes, fechado! 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08025716728928957,
+            "perplexity": 2253.811279296875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Antes, por favor! Assim já tenho tudo por escrito.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03155984539112946,
+            "perplexity": 553.4783935546875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Antes, tudo bem! Assim organizo meus pensamentos.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.037684991644924185,
+            "perplexity": 1210.891357421875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Melhor mandar antes, pra gente revisar com calma.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05873949094699214,
+            "perplexity": 2698.890869140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Mandem antes, assim sobra tempo para discutir depois, né?\", \"Pode mandar antes, fechado! 😉\", \"Antes, por favor! Assim já tenho tudo por escrito.\", \"Antes, tudo bem! Assim organizo meus pensamentos.\", \"Melhor mandar antes, pra gente revisar com calma.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 229,
+            "completion_tokens": 65,
+            "total_tokens": 294
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.12010281385281385,
+        "self_bleu": 0.04735180696027537,
+        "distinct_1": 0.7567567567567568,
+        "distinct_2": 0.96875,
+        "perplexity": 1579.55849609375
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Manda antes, por favor! Assim a gente já tem tudo separado.",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.024808415001701823,
+            "perplexity": 660.0765380859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Depois da reunião seria melhor, pra gente discutir depois.",
+          "probability": 0.2,
+          "metrics": {
+            "self_bleu": 0.12753431387594827,
+            "perplexity": 1295.72509765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Antes, sim! Preciso ter o material com antecedência.",
+          "probability": 0.15,
+          "metrics": {
+            "self_bleu": 0.02777619034011792,
+            "perplexity": 486.69970703125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Qual horário seria melhor pra você mandar?",
+          "probability": 0.1,
+          "metrics": {
+            "self_bleu": 0.1417182961428368,
+            "perplexity": 2474.81640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Mandando antes facilita muito a minha organização, valeu!",
+          "probability": 0.05,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 3789.546630859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Manda antes, por favor! Assim a gente já tem tudo separado.\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Depois da reunião seria melhor, pra gente discutir depois.\",\n      \"probability\": 0.20\n    },\n    {\n      \"text\": \"Antes, sim! Preciso ter o material com antecedência.\",\n      \"probability\": 0.15\n    },\n    {\n      \"text\": \"Qual horário seria melhor pra você mandar?\",\n      \"probability\": 0.10\n    },\n    {\n      \"text\": \"Mandando antes facilita muito a minha organização, valeu!\",\n      \"probability\": 0.05\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 286,
+            "completion_tokens": 187,
+            "total_tokens": 473
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.054542483660130724,
+        "self_bleu": 0.07097377170814859,
+        "distinct_1": 0.813953488372093,
+        "distinct_2": 0.9473684210526315,
+        "perplexity": 1741.3728759765625
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:35.743543+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

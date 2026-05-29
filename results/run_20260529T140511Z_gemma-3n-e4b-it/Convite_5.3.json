@@ -1,0 +1,366 @@
+{
+  "id": "8cf4940b9ca14ad991fa01b75b08b4c7",
+  "created_at": "2026-05-29T14:13:27.453744+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Olha, dia 20 vai ter apresentação no teatro, bora ir?",
+    "category": "Convite",
+    "message_id": "5.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Claro! Adoro teatro, vamos combinar! 😊 Qual horário você prefere?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.1335433989224962,
+            "perplexity": 633.2662963867188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro! Adoro teatro, pode ser! 😊 Que horário você estava pensando?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.14772199911861214,
+            "perplexity": 454.1316833496094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Boa! Adoro teatro, fechado! Que horário?\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.07830277146770757,
+            "perplexity": 2518.273681640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Fechado! Adorei a ideia, me avisa sobre o horário e local, combinado? 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.43361890903486755,
+            "perplexity": 516.54052734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro! Adoraria ir, me avisa sobre o horário e como podemos comprar os ingressos. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.363622704650007,
+            "perplexity": 339.92041015625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Claro! Adoro teatro, vamos combinar! 😊 Qual horário você prefere?",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 18,
+            "total_tokens": 219
+          }
+        },
+        {
+          "text": "Claro! Adoro teatro, pode ser! 😊 Que horário você estava pensando?\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 19,
+            "total_tokens": 220
+          }
+        },
+        {
+          "text": "\"Boa! Adoro teatro, fechado! Que horário?\"\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 15,
+            "total_tokens": 216
+          }
+        },
+        {
+          "text": "Fechado! Adorei a ideia, me avisa sobre o horário e local, combinado? 😊",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 23,
+            "total_tokens": 224
+          }
+        },
+        {
+          "text": "Claro! Adoraria ir, me avisa sobre o horário e como podemos comprar os ingressos. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 25,
+            "total_tokens": 226
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.1701874003189793,
+        "self_bleu": 0.2313619566387381,
+        "distinct_1": 0.6470588235294118,
+        "distinct_2": 0.782608695652174,
+        "perplexity": 892.4265197753906
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Boa! Adoraria ir, combina muito com você.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 933.9631958007812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Dia 20? Demora! Combinado, fechado então 😉.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08633400213704504,
+            "perplexity": 953.4072265625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Show! Que legal, vamos marcar o horário depois.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 706.9263305664062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Com certeza! Adoro teatro, conte comigo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 2745.841552734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Dia 20, top! Já estou animado(a) 😊.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06985342056580097,
+            "perplexity": 611.8369140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Boa! Adoraria ir, combina muito com você.\", \"Dia 20? Demora! Combinado, fechado então 😉.\", \"Show! Que legal, vamos marcar o horário depois.\", \"Com certeza! Adoro teatro, conte comigo.\", \"Dia 20, top! Já estou animado(a) 😊.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 233,
+            "completion_tokens": 72,
+            "total_tokens": 305
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.026515151515151512,
+        "self_bleu": 0.04600877898587408,
+        "distinct_1": 0.9117647058823529,
+        "distinct_2": 0.9655172413793104,
+        "perplexity": 1190.3950439453124
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Show! Adoro teatro, vamos combinar então. Qual horário?",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.0346657712709552,
+            "perplexity": 1805.9228515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Boa! Que legal, vamos sim. Me avisa como e onde comprar o ingresso.",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.023233421968350106,
+            "perplexity": 678.48291015625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Dia 20? Super! Confirma o horário que eu organizo meu tempo.",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.024808415001701823,
+            "perplexity": 810.3551025390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Podemos ir sim! Teatro é sempre uma ótima opção. 😊",
+          "probability": 0.55,
+          "metrics": {
+            "self_bleu": 0.03155984539112946,
+            "perplexity": 537.4022827148438
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Combinado! Adoro uma apresentação ao vivo. Me passa os detalhes!",
+          "probability": 0.5,
+          "metrics": {
+            "self_bleu": 0.02777619034011792,
+            "perplexity": 369.9241943359375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Show! Adoro teatro, vamos combinar então. Qual horário?\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Boa! Que legal, vamos sim. Me avisa como e onde comprar o ingresso.\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Dia 20? Super! Confirma o horário que eu organizo meu tempo.\",\n      \"probability\": 0.60\n    },\n    {\n      \"text\": \"Podemos ir sim! Teatro é sempre uma ótima opção. 😊\",\n      \"probability\": 0.55\n    },\n    {\n      \"text\": \"Combinado! Adoro uma apresentação ao vivo. Me passa os detalhes!\",\n      \"probability\": 0.50\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 290,
+            "completion_tokens": 206,
+            "total_tokens": 496
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.046641732450555994,
+        "self_bleu": 0.0284087287944509,
+        "distinct_1": 0.8235294117647058,
+        "distinct_2": 1.0,
+        "perplexity": 840.4174682617188
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:33.000084+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

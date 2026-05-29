@@ -1,0 +1,366 @@
+{
+  "id": "97e08f504b5b4a46ad5458829ae8d35a",
+  "created_at": "2026-05-29T14:12:34.741488+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Nessa quarta tem apresentação com o cliente e precisamos de alguém de engenharia, você quer participar?",
+    "category": "Convite",
+    "message_id": "5.1",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Claro! Posso participar da apresentação com o cliente na quarta. Me avise se precisar de algo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.8320381765431424,
+            "perplexity": 457.397216796875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro! Posso participar da apresentação com o cliente na quarta-feira. Me avise se precisar de algo! 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.8938651488499076,
+            "perplexity": 295.15240478515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro! Posso participar da apresentação com o cliente na quarta-feira. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 262.61865234375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro! Posso participar da apresentação com o cliente na quarta-feira. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 262.61865234375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro! Posso participar. Me avise se precisar de algo. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.598690849764947,
+            "perplexity": 376.89398193359375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Claro! Posso participar da apresentação com o cliente na quarta. Me avise se precisar de algo.",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 23,
+            "total_tokens": 228
+          }
+        },
+        {
+          "text": "Claro! Posso participar da apresentação com o cliente na quarta-feira. Me avise se precisar de algo! 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 27,
+            "total_tokens": 232
+          }
+        },
+        {
+          "text": "Claro! Posso participar da apresentação com o cliente na quarta-feira. 😊",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 18,
+            "total_tokens": 223
+          }
+        },
+        {
+          "text": "Claro! Posso participar da apresentação com o cliente na quarta-feira. 😊",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 18,
+            "total_tokens": 223
+          }
+        },
+        {
+          "text": "Claro! Posso participar. Me avise se precisar de algo. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 18,
+            "total_tokens": 223
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.5856617647058824,
+        "self_bleu": 0.8649188350315994,
+        "distinct_1": 0.265625,
+        "distinct_2": 0.3050847457627119,
+        "perplexity": 330.936181640625
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "[\"Claro, posso participar! Me avise se precisar de algo específico.\"]",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.025098621243978974,
+            "perplexity": 294.908203125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "[\"Sim, adoraria! Qual o horário e o tema da apresentação?\"]",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.056122223243057295,
+            "perplexity": 186.822998046875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "[\"Podemos! Qual o meu papel na apresentação com o cliente?\"]",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05307712171072445,
+            "perplexity": 454.9461975097656
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "[\"Combinado! Contem comigo para a apresentação de quarta-feira.\"]",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.025518615589394285,
+            "perplexity": 227.9914093017578
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "[\"Sim, topo! Me diga quais os pontos que preciso revisar.\"]",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.025098621243978974,
+            "perplexity": 713.4859619140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Claro, posso participar! Me avise se precisar de algo específico.\"]\n[\"Sim, adoraria! Qual o horário e o tema da apresentação?\"]\n[\"Podemos! Qual o meu papel na apresentação com o cliente?\"]\n[\"Combinado! Contem comigo para a apresentação de quarta-feira.\"]\n[\"Sim, topo! Me diga quais os pontos que preciso revisar.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 237,
+            "completion_tokens": 82,
+            "total_tokens": 319
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.0481389748882009,
+        "self_bleu": 0.0369830406062268,
+        "distinct_1": 0.8163265306122449,
+        "distinct_2": 0.9772727272727273,
+        "perplexity": 375.6309539794922
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Claro! Posso participar. Qual o horário e o tema da apresentação?",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.06238986072117501,
+            "perplexity": 262.8550720214844
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, topo! Me fala mais detalhes sobre o que precisa ser feito.",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.024088562704853513,
+            "perplexity": 363.4715270996094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pode ser! Devo me preparar com algo específico para a apresentação?",
+          "probability": 0.55,
+          "metrics": {
+            "self_bleu": 0.026658376817028855,
+            "perplexity": 957.059326171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, posso ajudar. Qual o objetivo da apresentação para o cliente?",
+          "probability": 0.5,
+          "metrics": {
+            "self_bleu": 0.06704226838163331,
+            "perplexity": 277.81927490234375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Combinado! Me avise se precisar de alguma coisa da minha parte.",
+          "probability": 0.45,
+          "metrics": {
+            "self_bleu": 0.022416933501922302,
+            "perplexity": 130.11822509765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Claro! Posso participar. Qual o horário e o tema da apresentação?\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Sim, topo! Me fala mais detalhes sobre o que precisa ser feito.\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Pode ser! Devo me preparar com algo específico para a apresentação?\",\n      \"probability\": 0.55\n    },\n    {\n      \"text\": \"Sim, posso ajudar. Qual o objetivo da apresentação para o cliente?\",\n      \"probability\": 0.50\n    },\n    {\n      \"text\": \"Combinado! Me avise se precisar de alguma coisa da minha parte.\",\n      \"probability\": 0.45\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 294,
+            "completion_tokens": 203,
+            "total_tokens": 497
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.09245272271588063,
+        "self_bleu": 0.0405192004253226,
+        "distinct_1": 0.7321428571428571,
+        "distinct_2": 0.9607843137254902,
+        "perplexity": 398.2646850585937
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:30.276837+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

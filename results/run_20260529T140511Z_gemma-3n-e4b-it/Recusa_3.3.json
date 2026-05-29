@@ -1,0 +1,366 @@
+{
+  "id": "f49bff591b8043c393d3f8902d8958a6",
+  "created_at": "2026-05-29T14:09:58.225690+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Queria muito, mas esse fim de semana não rola pra mim. Bora marcar outro dia?",
+    "category": "Recusa",
+    "message_id": "3.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Sem problemas! Que tal na semana que vem? Me avisa quais dias são bons pra você. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.20687206010259407,
+            "perplexity": 556.1238403320312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Combinado, bora ver a semana que vem pra gente marcar então. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.31314224813827346,
+            "perplexity": 631.6434936523438
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Combinado, vamos marcar para a semana que vem então. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.49616830003403634,
+            "perplexity": 336.69281005859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problema! Combinado então, vamos ver qual dia funciona melhor pra você. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04926862021119254,
+            "perplexity": 272.0748596191406
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Combinado, podemos marcar na semana que vem então. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.4895914832758051,
+            "perplexity": 467.29052734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Sem problemas! Que tal na semana que vem? Me avisa quais dias são bons pra você. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 23,
+            "total_tokens": 228
+          }
+        },
+        {
+          "text": "Sem problemas! Combinado, bora ver a semana que vem pra gente marcar então. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 20,
+            "total_tokens": 225
+          }
+        },
+        {
+          "text": "Sem problemas! Combinado, vamos marcar para a semana que vem então. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 18,
+            "total_tokens": 223
+          }
+        },
+        {
+          "text": "Sem problema! Combinado então, vamos ver qual dia funciona melhor pra você. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 19,
+            "total_tokens": 224
+          }
+        },
+        {
+          "text": "Sem problemas! Combinado, podemos marcar na semana que vem então. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 205,
+            "completion_tokens": 17,
+            "total_tokens": 222
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.3318750985856249,
+        "self_bleu": 0.3110085423523803,
+        "distinct_1": 0.4838709677419355,
+        "distinct_2": 0.7368421052631579,
+        "perplexity": 452.7651062011719
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sem problemas! Que tal na semana que vem então?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.050712153369465586,
+            "perplexity": 794.8417358398438
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo, sem stress! Podemos combinar algo depois.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 2026.510986328125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem! Me avisa quando estiver livre, combinado.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 1064.116943359375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem drama! 😉 Podemos ver a agenda e marcar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 1148.07470703125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas, acontece! Quando você estiver disponível?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08307018474412793,
+            "perplexity": 716.36181640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sem problemas! Que tal na semana que vem então?\", \"Entendo, sem stress! Podemos combinar algo depois.\", \"Tudo bem! Me avisa quando estiver livre, combinado.\", \"Sem drama! 😉 Podemos ver a agenda e marcar.\", \"Sem problemas, acontece! Quando você estiver disponível?\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 237,
+            "completion_tokens": 64,
+            "total_tokens": 301
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.0747985347985348,
+        "self_bleu": 0.0478254179127842,
+        "distinct_1": 0.7948717948717948,
+        "distinct_2": 0.9705882352941176,
+        "perplexity": 1149.9812377929688
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Sem problemas! Que tal na semana que vem? Me avisa o que funciona pra você.",
+          "probability": 0.85,
+          "metrics": {
+            "self_bleu": 0.2102369368326755,
+            "perplexity": 409.7179870605469
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo! Sem stress, a gente marca outro dia então. Quando você estiver livre?",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.11685792587573332,
+            "perplexity": 667.8219604492188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem! Vamos combinar algo para a semana seguinte, beleza?",
+          "probability": 0.7,
+          "metrics": {
+            "self_bleu": 0.02054901307230194,
+            "perplexity": 441.3076171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem drama! Combinado, outro dia então. Me diga quando você tiver disponibilidade.",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.119219885465362,
+            "perplexity": 1570.63427734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas viu! A gente se viabiliza na semana que vem, combinado? 😉",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.29502343631964045,
+            "perplexity": 965.6636962890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Sem problemas! Que tal na semana que vem? Me avisa o que funciona pra você.\",\n      \"probability\": 0.85\n    },\n    {\n      \"text\": \"Entendo! Sem stress, a gente marca outro dia então. Quando você estiver livre?\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Tudo bem! Vamos combinar algo para a semana seguinte, beleza?\",\n      \"probability\": 0.70\n    },\n    {\n      \"text\": \"Sem drama! Combinado, outro dia então. Me diga quando você tiver disponibilidade.\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Sem problemas viu! A gente se viabiliza na semana que vem, combinado? 😉\",\n      \"probability\": 0.60\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 294,
+            "completion_tokens": 215,
+            "total_tokens": 509
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.1269457735247209,
+        "self_bleu": 0.15237743951314264,
+        "distinct_1": 0.6451612903225806,
+        "distinct_2": 0.8596491228070176,
+        "perplexity": 811.0291076660156
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:49.415132+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

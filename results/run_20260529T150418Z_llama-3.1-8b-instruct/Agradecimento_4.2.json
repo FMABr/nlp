@@ -1,0 +1,366 @@
+{
+  "id": "eea09fde7cb24a8fb28add97fac82e10",
+  "created_at": "2026-05-29T15:07:36.419751+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Queria agradecer por ter aparecido, fez muita diferença hoje",
+    "category": "Agradecimento",
+    "message_id": "4.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Graças a você, consegui atravessar esse dia e estou muito mais bom agora!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.039073802494525016,
+            "perplexity": 316.0629577636719
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Foi uma alegria poder estar lá pra você, você merece estar bem sempre.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.021972813874997166,
+            "perplexity": 356.22998046875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Você sempre é bem-vindo, é isso que faz todo a diferença, sim!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.024316915840399723,
+            "perplexity": 65.60274505615234
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Foi graças a vocês que eu encontrei a força para seguir em frente…",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04131551591106297,
+            "perplexity": 68.4147720336914
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Agradeço por você ter cuidado de mim nesse momento. É muito importante para mim.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.020200106912694155,
+            "perplexity": 108.1611099243164
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Graças a você, consegui atravessar esse dia e estou muito mais bom agora!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 22,
+            "total_tokens": 271
+          }
+        },
+        {
+          "text": "Foi uma alegria poder estar lá pra você, você merece estar bem sempre.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 20,
+            "total_tokens": 269
+          }
+        },
+        {
+          "text": "Você sempre é bem-vindo, é isso que faz todo a diferença, sim!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 20,
+            "total_tokens": 269
+          }
+        },
+        {
+          "text": "Foi graças a vocês que eu encontrei a força para seguir em frente…",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 21,
+            "total_tokens": 270
+          }
+        },
+        {
+          "text": "Agradeço por você ter cuidado de mim nesse momento. É muito importante para mim.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 21,
+            "total_tokens": 270
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.07591897233201582,
+        "self_bleu": 0.029375831006735808,
+        "distinct_1": 0.7272727272727273,
+        "distinct_2": 0.9836065573770492,
+        "perplexity": 182.8943130493164
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Foi um prazer ajudar!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 2340.271728515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Muito obrigado por ter se importado comigo",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08307018474412793,
+            "perplexity": 985.6788330078125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "São momentos assim que eu irão me lembrar",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1890.334228515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Obrigado do fundo do coração por ter feito isso",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.056122223243057295,
+            "perplexity": 267.3638916015625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Agradeço muito esta demonstração de solidão",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03455747170954952,
+            "perplexity": 2344.06103515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Foi um prazer ajudar!\", \"Muito obrigado por ter se importado comigo\", \"São momentos assim que eu irão me lembrar\", \"Obrigado do fundo do coração por ter feito isso\", \"Agradeço muito esta demonstração de solidão\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 290,
+            "completion_tokens": 65,
+            "total_tokens": 355
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.03333333333333334,
+        "self_bleu": 0.03474997593934695,
+        "distinct_1": 0.8529411764705882,
+        "distinct_2": 0.9655172413793104,
+        "perplexity": 1565.541943359375
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Estou aqui para ajudar sempre, tenha uma ótima noite!",
+          "probability": 0.073,
+          "metrics": {
+            "self_bleu": 0.067857774292396,
+            "perplexity": 221.87484741210938
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Senti um grito silencioso de esperança ao ver sua mensagem!",
+          "probability": 0.022,
+          "metrics": {
+            "self_bleu": 0.025098621243978974,
+            "perplexity": 484.91162109375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Eu estou aqui, você não está sozinho!",
+          "probability": 0.145,
+          "metrics": {
+            "self_bleu": 0.05249325939883762,
+            "perplexity": 79.58436584472656
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Fico feliz ao saber que fui capaz de fazer diferença!",
+          "probability": 0.053,
+          "metrics": {
+            "self_bleu": 0.025098621243978974,
+            "perplexity": 239.40142822265625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ajuda sempre é uma preciosidade, obrigada por estar aqui para mim!",
+          "probability": 0.036,
+          "metrics": {
+            "self_bleu": 0.04740604259878138,
+            "perplexity": 338.16387939453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Estou aqui para ajudar sempre, tenha uma ótima noite!\",\n      \"probability\": 0.073\n    },\n    {\n      \"text\": \"Senti um grito silencioso de esperança ao ver sua mensagem!\",\n      \"probability\": 0.022\n    },\n    {\n      \"text\": \"Eu estou aqui, você não está sozinho!\",\n      \"probability\": 0.145\n    },\n    {\n      \"text\": \"Fico feliz ao saber que fui capaz de fazer diferença!\",\n      \"probability\": 0.053\n    },\n    {\n      \"text\": \"Ajuda sempre é uma preciosidade, obrigada por estar aqui para mim!\",\n      \"probability\": 0.036\n    }\n  ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 351,
+            "completion_tokens": 177,
+            "total_tokens": 528
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.056279178338001876,
+        "self_bleu": 0.04359086375559459,
+        "distinct_1": 0.8297872340425532,
+        "distinct_2": 0.9523809523809523,
+        "perplexity": 272.7872283935547
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:30.878655+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

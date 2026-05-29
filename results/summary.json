@@ -1,0 +1,198 @@
+{
+  "generated_at": "2026-05-29T15:16:44.824545+00:00",
+  "files": 96,
+  "metrics": {
+    "automatic": [
+      "jaccard",
+      "self_bleu",
+      "distinct_1",
+      "distinct_2",
+      "perplexity"
+    ],
+    "manual": [
+      "usefulness",
+      "coherence",
+      "faithfulness",
+      "appropriateness"
+    ]
+  },
+  "models": {
+    "google/gemma-3n-e4b-it": {
+      "runs": [
+        "run_20260529T140511Z_gemma-3n-e4b-it"
+      ],
+      "messages": 32,
+      "modes": {
+        "direct": {
+          "messages": 32,
+          "automatic": {
+            "jaccard": 0.44420011755191036,
+            "self_bleu": 0.5947511424700707,
+            "distinct_1": 0.42461727423023965,
+            "distinct_2": 0.5541538980213547,
+            "perplexity": 480.46399517059325
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          },
+          "rated_suggestions": 0
+        },
+        "sequence": {
+          "messages": 32,
+          "automatic": {
+            "jaccard": 0.0814584870488624,
+            "self_bleu": 0.07297113641665033,
+            "distinct_1": 0.792972513281235,
+            "distinct_2": 0.9459962645997668,
+            "perplexity": 872.1668730735779
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          },
+          "rated_suggestions": 0
+        },
+        "verbalized_sampling": {
+          "messages": 32,
+          "automatic": {
+            "jaccard": 0.09505189240259468,
+            "self_bleu": 0.054202762901084556,
+            "distinct_1": 0.752719831932977,
+            "distinct_2": 0.9504393931789631,
+            "perplexity": 597.2743942260743
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          },
+          "rated_suggestions": 0
+        }
+      }
+    },
+    "meta/llama-3.1-8b-instruct": {
+      "runs": [
+        "run_20260529T150418Z_llama-3.1-8b-instruct"
+      ],
+      "messages": 32,
+      "modes": {
+        "direct": {
+          "messages": 32,
+          "automatic": {
+            "jaccard": 0.08725208987077117,
+            "self_bleu": 0.04734330480130332,
+            "distinct_1": 0.758106709545464,
+            "distinct_2": 0.9577282634364619,
+            "perplexity": 447.3942747116089
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          },
+          "rated_suggestions": 0
+        },
+        "sequence": {
+          "messages": 32,
+          "automatic": {
+            "jaccard": 0.06239371912774394,
+            "self_bleu": 0.06783699655407469,
+            "distinct_1": 0.8408245357963381,
+            "distinct_2": 0.9620306518020633,
+            "perplexity": 22320.8585334301
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          },
+          "rated_suggestions": 0
+        },
+        "verbalized_sampling": {
+          "messages": 32,
+          "automatic": {
+            "jaccard": 0.04740247519115607,
+            "self_bleu": 0.049319857226612994,
+            "distinct_1": 0.8510876896051169,
+            "distinct_2": 0.9688485281781446,
+            "perplexity": 1330.595381975174
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          },
+          "rated_suggestions": 0
+        }
+      }
+    },
+    "nvidia/nemotron-mini-4b-instruct": {
+      "runs": [
+        "run_20260529T145424Z_nemotron-mini-4b-instruct"
+      ],
+      "messages": 32,
+      "modes": {
+        "direct": {
+          "messages": 32,
+          "automatic": {
+            "jaccard": 1.0,
+            "self_bleu": 0.5467813336277325,
+            "distinct_1": 0.2,
+            "distinct_2": 0.2,
+            "perplexity": 4057.3628282546997
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          },
+          "rated_suggestions": 0
+        },
+        "sequence": {
+          "messages": 32,
+          "automatic": {
+            "jaccard": 0.041694544987283956,
+            "self_bleu": 0.03677039917215498,
+            "distinct_1": 0.9211454659730105,
+            "distinct_2": 0.9863966678482808,
+            "perplexity": 7145.89558169047
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          },
+          "rated_suggestions": 0
+        },
+        "verbalized_sampling": {
+          "messages": 32,
+          "automatic": {
+            "jaccard": 0.06750856649853305,
+            "self_bleu": 0.06905128659557401,
+            "distinct_1": 0.8029987199635613,
+            "distinct_2": 0.9394442903079244,
+            "perplexity": 3412.2630302459
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          },
+          "rated_suggestions": 0
+        }
+      }
+    }
+  }
+}

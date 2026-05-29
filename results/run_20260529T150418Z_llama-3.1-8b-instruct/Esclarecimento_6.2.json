@@ -1,0 +1,366 @@
+{
+  "id": "415f81f7add04628a9424c64a23aa443",
+  "created_at": "2026-05-29T15:09:31.723160+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Pra ter certeza, é o mesmo endereço de sempre né",
+    "category": "Esclarecimento",
+    "message_id": "6.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Sim, posso chegar lá com facilidade, preciso mesmo dele esse match?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.024808415001701823,
+            "perplexity": 1130.0367431640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, é mesmo! Vamos lá!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08606445183091939,
+            "perplexity": 1039.8018798828125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim é o mesmo, não mudou nada, pelo menos até o momento",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.045293761707938834,
+            "perplexity": 91.6769027709961
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, é na Rua 15 de Novembro, não muda todas as semanas!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03986357128268015,
+            "perplexity": 205.9041290283203
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, é mesmo! Obrigado por lembrar. Aqui está o endereço certo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.10025157431478134,
+            "perplexity": 189.31260681152344
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Sim, posso chegar lá com facilidade, preciso mesmo dele esse match?",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 19,
+            "total_tokens": 264
+          }
+        },
+        {
+          "text": "Sim, é mesmo! Vamos lá!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 10,
+            "total_tokens": 255
+          }
+        },
+        {
+          "text": "Sim é o mesmo, não mudou nada, pelo menos até o momento",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 16,
+            "total_tokens": 261
+          }
+        },
+        {
+          "text": "Sim, é na Rua 15 de Novembro, não muda todas as semanas!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 20,
+            "total_tokens": 265
+          }
+        },
+        {
+          "text": "Sim, é mesmo! Obrigado por lembrar. Aqui está o endereço certo.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 22,
+            "total_tokens": 267
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.15385558885558884,
+        "self_bleu": 0.05925635482760431,
+        "distinct_1": 0.7254901960784313,
+        "distinct_2": 0.9130434782608695,
+        "perplexity": 531.346452331543
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Perefácil, estou com esse endereço há anos",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 998.58203125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Certo, vamos lá, estou ansioso para chegar!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 477.62872314453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Exatamente! O que é melhor!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05231223689135342,
+            "perplexity": 106.76019287109375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, é o mesmo endereço desde sempre",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.043472087194499145,
+            "perplexity": 809.5645141601562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo certinho, marquei no meu calendário",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 711.17724609375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Perefácil, estou com esse endereço há anos\", \"Certo, vamos lá, estou ansioso para chegar!\", \"Exatamente! O que é melhor!\", \"Sim, é o mesmo endereço desde sempre\", \"Tudo certinho, marquei no meu calendário\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 286,
+            "completion_tokens": 64,
+            "total_tokens": 350
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.03538461538461537,
+        "self_bleu": 0.03361948647120839,
+        "distinct_1": 0.875,
+        "distinct_2": 1.0,
+        "perplexity": 620.7425415039063
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Então é só seguirmos a rotina normal",
+          "probability": 0.8,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 657.1574096679688
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, comecei a prestar mais atenção agora",
+          "probability": 0.36,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 400.47064208984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que aluno não faz isso?",
+          "probability": 0.04,
+          "metrics": {
+            "self_bleu": 0.05372849659117709,
+            "perplexity": 1019.5317993164062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Mas não viu ele mudar os planos?",
+          "probability": 0.48,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 813.0423583984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "É marca registrar essas mudanças!",
+          "probability": 0.17,
+          "metrics": {
+            "self_bleu": 0.05372849659117709,
+            "perplexity": 13045.1103515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\"text\": \"Então é só seguirmos a rotina normal\", \"probability\": 0.8},\n    {\"text\": \"Sim, comecei a prestar mais atenção agora\", \"probability\": 0.36},\n    {\"text\": \"Que aluno não faz isso?\", \"probability\": 0.04},\n    {\"text\": \"Mas não viu ele mudar os planos?\", \"probability\": 0.48},\n    {\"text\": \"É marca registrar essas mudanças!\", \"probability\": 0.17}\n  ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 347,
+            "completion_tokens": 126,
+            "total_tokens": 473
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.025874125874125874,
+        "self_bleu": 0.042560348926536325,
+        "distinct_1": 0.9032258064516129,
+        "distinct_2": 1.0,
+        "perplexity": 3187.0625122070314
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:53.565148+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

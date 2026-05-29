@@ -1,0 +1,436 @@
+{
+  "id": "41785a57321e4c91b16a44a1e36f3e9c",
+  "created_at": "2026-05-29T15:11:38.800842+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Hoje não dá, mas amanhã cedo garanto",
+    "category": "Adiamento",
+    "message_id": "8.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Amanhã cedo está bem, mas você me faz lembrar que eu tenho uma reunião importante amanhã-scala",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.026920508809559315,
+            "perplexity": 428.4575500488281
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pode ser besteira agora, mas amanhã não vai ser pior, não é?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.018636406807066564,
+            "perplexity": 172.32662963867188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Queriamos partir cedo amanhã e precisamos sair um pouco antes",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.02777619034011792,
+            "perplexity": 946.3901977539062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Amanhã cedo estarei lá, prepare tudo, vou começar as coisas.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.0446323613785333,
+            "perplexity": 340.0828552246094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Amanhã estou disponível para conversar à calculadora e decidir sobre o projeto Lansing",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.018476860420522198,
+            "perplexity": 747.1270751953125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Amanhã cedo está bem, mas você me faz lembrar que eu tenho uma reunião importante amanhã-scala",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 244,
+            "completion_tokens": 31,
+            "total_tokens": 275
+          }
+        },
+        {
+          "text": "Pode ser besteira agora, mas amanhã não vai ser pior, não é?",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 244,
+            "completion_tokens": 21,
+            "total_tokens": 265
+          }
+        },
+        {
+          "text": "Queriamos partir cedo amanhã e precisamos sair um pouco antes",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 244,
+            "completion_tokens": 19,
+            "total_tokens": 263
+          }
+        },
+        {
+          "text": "Amanhã cedo estarei lá, prepare tudo, vou começar as coisas.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 244,
+            "completion_tokens": 22,
+            "total_tokens": 266
+          }
+        },
+        {
+          "text": "Amanhã estou disponível para conversar à calculadora e decidir sobre o projeto Lansing",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 244,
+            "completion_tokens": 22,
+            "total_tokens": 266
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.068823574086732,
+        "self_bleu": 0.02728846555115986,
+        "distinct_1": 0.8225806451612904,
+        "distinct_2": 0.9824561403508771,
+        "perplexity": 526.8768615722656
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Entendi, eu vou aguardar amanhã",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06389431042462725,
+            "perplexity": 1393.0450439453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Amanhã cedo vai",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.24028114141347542,
+            "perplexity": 3593.60302734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou falar amanhã",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.13512001548070346,
+            "perplexity": 14376.8388671875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou de olho, amanhã cedo",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 1037.493896484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Amanhã vou resolver",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.13512001548070346,
+            "perplexity": 8109.17578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Entendi, eu vou aguardar amanhã\", \"Amanhã cedo vai\", \"Vou falar amanhã\", \"Estou de olho, amanhã cedo\", \"Amanhã vou resolver\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 285,
+            "completion_tokens": 53,
+            "total_tokens": 338
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.243968253968254,
+        "self_bleu": 0.1376074838892519,
+        "distinct_1": 0.631578947368421,
+        "distinct_2": 0.9285714285714286,
+        "perplexity": 5702.031323242188
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Obrigadocardoso boto a manhã, não vai esquecer, certo?",
+          "probability": 0.0823,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 1112.4837646484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem, até amanhã",
+          "probability": 0.0712,
+          "metrics": {
+            "self_bleu": 0.08034284189446518,
+            "perplexity": 519.77001953125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Só tá fazendo realce em amanhã, incluído",
+          "probability": 0.0429,
+          "metrics": {
+            "self_bleu": 0.034052233956373766,
+            "perplexity": 7033.88720703125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Não é problema, eu sei que você cumpre sus propostas.",
+          "probability": 0.0314,
+          "metrics": {
+            "self_bleu": 0.025098621243978974,
+            "perplexity": 542.6556396484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Só esperar que hoje acorde na manhã também... :P",
+          "probability": 0.0235,
+          "metrics": {
+            "self_bleu": 0.03155984539112946,
+            "perplexity": 1949.76708984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Cuide de si",
+          "probability": 0.0181,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 5228.1630859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Aproveite",
+          "probability": 0.0145,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 485.6629638671875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Boa noite",
+          "probability": 0.0108,
+          "metrics": {
+            "self_bleu": 0.1495348781221221,
+            "perplexity": 4950.64306640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Muito obrigado",
+          "probability": 0.0095,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 8919.19140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Boa sorte",
+          "probability": 0.0082,
+          "metrics": {
+            "self_bleu": 0.1495348781221221,
+            "perplexity": 3103.1220703125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": \n    [\n      {\n        \"text\": \"Obrigadocardoso boto a manhã, não vai esquecer, certo?\",\n        \"probability\": 0.0823\n      },\n      {\n        \"text\": \"Tudo bem, até amanhã\",\n        \"probability\": 0.0712\n      },\n      {\n        \"text\": \"Só tá fazendo realce em amanhã, incluído\",\n        \"probability\": 0.0429\n      },\n      {\n        \"text\": \"Não é problema, eu sei que você cumpre sus propostas.\",\n        \"probability\": 0.0314\n      },\n      {\n        \"text\": \"Só esperar que hoje acorde na manhã também... :P\",\n        \"probability\": 0.0235\n      },\n      {\n        \"text\": \"Cuide de si\",\n        \"probability\": 0.0181\n      },\n      {\n        \"text\": \"Aproveite\",\n        \"probability\": 0.0145\n      },\n      {\n        \"text\": \"Boa noite\",\n        \"probability\": 0.0108\n      },\n      {\n        \"text\": \"Muito obrigado\",\n        \"probability\": 0.0095\n      },\n      {\n        \"text\": \"Boa sorte\",\n        \"probability\": 0.0082\n      }\n    ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 346,
+            "completion_tokens": 302,
+            "total_tokens": 648
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.015041757443718228,
+        "self_bleu": 0.05031549419103296,
+        "distinct_1": 0.875,
+        "distinct_2": 1.0,
+        "perplexity": 3384.534631347656
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:26.061781+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

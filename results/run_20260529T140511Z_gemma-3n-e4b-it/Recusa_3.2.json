@@ -1,0 +1,366 @@
+{
+  "id": "a9d0166dea354c14ac1690072ba7a232",
+  "created_at": "2026-05-29T14:09:31.007639+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Infelizmente não tenho como ajudar com isso agora",
+    "category": "Recusa",
+    "message_id": "3.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Sem problemas! Entendo completamente. Se precisar de algo no futuro, me avise! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.34172334076593075,
+            "perplexity": 250.54969787597656
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas, entendo! Agradeço a tentativa. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.1837868600016897,
+            "perplexity": 387.0335388183594
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Entendo. Se precisar de algo mais, me avise. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.34666677727296225,
+            "perplexity": 226.15115356445312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Entendo perfeitamente. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.24117803988461298,
+            "perplexity": 632.0662231445312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Entendo. Obrigado(a) mesmo assim! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.17567205239427922,
+            "perplexity": 305.644775390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Sem problemas! Entendo completamente. Se precisar de algo no futuro, me avise! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 21,
+            "total_tokens": 216
+          }
+        },
+        {
+          "text": "Sem problemas, entendo! Agradeço a tentativa. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 15,
+            "total_tokens": 210
+          }
+        },
+        {
+          "text": "Sem problemas! Entendo. Se precisar de algo mais, me avise. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 19,
+            "total_tokens": 214
+          }
+        },
+        {
+          "text": "Sem problemas! Entendo perfeitamente. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 12,
+            "total_tokens": 207
+          }
+        },
+        {
+          "text": "Sem problemas! Entendo. Obrigado(a) mesmo assim! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 16,
+            "total_tokens": 211
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.32763750138750136,
+        "self_bleu": 0.25780541406389496,
+        "distinct_1": 0.5128205128205128,
+        "distinct_2": 0.6470588235294118,
+        "perplexity": 360.28907775878906
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sem problemas, entendo. Obrigado(a) mesmo assim!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.21515344521672802,
+            "perplexity": 330.64678955078125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Nenhum problema! Agradeço a sua consideração.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 181.3953399658203
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem, pode ser. Obrigado(a) pela atenção!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05873949094699214,
+            "perplexity": 151.46408081054688
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas, acontece! Mais tarde talvez?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08633400213704504,
+            "perplexity": 1410.8193359375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo, sem preocupação. Obrigado(a) mesmo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.2295748846661433,
+            "perplexity": 378.4917907714844
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sem problemas, entendo. Obrigado(a) mesmo assim!\", \"Nenhum problema! Agradeço a sua consideração.\", \"Tudo bem, pode ser. Obrigado(a) pela atenção!\", \"Sem problemas, acontece! Mais tarde talvez?\", \"Entendo, sem preocupação. Obrigado(a) mesmo!\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 227,
+            "completion_tokens": 70,
+            "total_tokens": 297
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.14694055944055945,
+        "self_bleu": 0.12612533040265897,
+        "distinct_1": 0.696969696969697,
+        "distinct_2": 0.8571428571428571,
+        "perplexity": 490.56346740722654
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Sem problemas, obrigado(a) mesmo assim! 😉",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.12209471671615688,
+            "perplexity": 689.2486572265625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo, tudo bem! Agradeço a tentativa de ajuda.",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.06985342056580097,
+            "perplexity": 185.80125427246094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas, acontece! Obrigado pela atenção.",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.09554427922043669,
+            "perplexity": 456.5005798339844
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ok, sem problemas! Deixo então para outra hora.",
+          "probability": 0.55,
+          "metrics": {
+            "self_bleu": 0.05873949094699214,
+            "perplexity": 535.5369262695312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem, obrigado(a)! Entendo a situação.",
+          "probability": 0.5,
+          "metrics": {
+            "self_bleu": 0.10445522730720382,
+            "perplexity": 269.75604248046875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Sem problemas, obrigado(a) mesmo assim! 😉\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Entendo, tudo bem! Agradeço a tentativa de ajuda.\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Sem problemas, acontece! Obrigado pela atenção.\",\n      \"probability\": 0.60\n    },\n    {\n      \"text\": \"Ok, sem problemas! Deixo então para outra hora.\",\n      \"probability\": 0.55\n    },\n    {\n      \"text\": \"Tudo bem, obrigado(a)! Entendo a situação.\",\n      \"probability\": 0.50\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 284,
+            "completion_tokens": 188,
+            "total_tokens": 472
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.14344988344988346,
+        "self_bleu": 0.0901374269513181,
+        "distinct_1": 0.6571428571428571,
+        "distinct_2": 0.8666666666666667,
+        "perplexity": 427.3686920166016
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:47.979443+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

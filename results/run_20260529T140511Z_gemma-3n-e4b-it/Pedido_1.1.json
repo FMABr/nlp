@@ -1,0 +1,366 @@
+{
+  "id": "f4a0864b63d24c028d39b287bcdf36c4",
+  "created_at": "2026-05-29T14:05:38.150606+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "oi, consegue me buscar hoje depois da aula?",
+    "category": "Pedido",
+    "message_id": "1.1",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Claro! Sem problemas, me diga qual o horário que você sai. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.10600313379512592,
+            "perplexity": 436.8555908203125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi! Sim, consigo sim. Que horas? 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.25406637407730737,
+            "perplexity": 702.3815307617188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi! Sim, consigo. Que horas saem da aula? 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5169731539571706,
+            "perplexity": 600.4390869140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi! Pode ser, qual o horário e onde você estuda? 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.1073897713503587,
+            "perplexity": 477.738525390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi! Sim, consigo. Que horas? 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.8187307530779819,
+            "perplexity": 654.4758911132812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Claro! Sem problemas, me diga qual o horário que você sai. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 18,
+            "total_tokens": 213
+          }
+        },
+        {
+          "text": "Oi! Sim, consigo sim. Que horas? 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 13,
+            "total_tokens": 208
+          }
+        },
+        {
+          "text": "Oi! Sim, consigo. Que horas saem da aula? 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 16,
+            "total_tokens": 211
+          }
+        },
+        {
+          "text": "Oi! Pode ser, qual o horário e onde você estuda? 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 17,
+            "total_tokens": 212
+          }
+        },
+        {
+          "text": "Oi! Sim, consigo. Que horas? 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 12,
+            "total_tokens": 207
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.2875863678804855,
+        "self_bleu": 0.3606326372515889,
+        "distinct_1": 0.575,
+        "distinct_2": 0.7428571428571429,
+        "perplexity": 574.378125
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Oi! Claro, sem problemas. Que horas você sai da aula?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06985342056580097,
+            "perplexity": 384.7639465332031
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi! Pode deixar, te busco depois da aula. Qual o local?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06238986072117501,
+            "perplexity": 523.1314697265625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi! Beleza, agendo o pickup. Que horas sai?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06518210333288976,
+            "perplexity": 762.3301391601562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi! Pode sim! Me avisa quando a aula acabar, ok?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04939382737115371,
+            "perplexity": 924.6981201171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi! Fechado! Te pego na saída da aula, combinado.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06030725360407769,
+            "perplexity": 435.3218078613281
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Oi! Claro, sem problemas. Que horas você sai da aula?\", \"Oi! Pode deixar, te busco depois da aula. Qual o local?\", \"Oi! Beleza, agendo o pickup. Que horas sai?\", \"Oi! Pode sim! Me avisa quando a aula acabar, ok?\", \"Oi! Fechado! Te pego na saída da aula, combinado.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 227,
+            "completion_tokens": 81,
+            "total_tokens": 308
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.15242763772175535,
+        "self_bleu": 0.06142529311901943,
+        "distinct_1": 0.6875,
+        "distinct_2": 0.9069767441860465,
+        "perplexity": 606.0490966796875
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Oi! Claro, sem problemas. Que horas saem da aula?",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.056122223243057295,
+            "perplexity": 550.9208374023438
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi! Pode ser, de qual faculdade/local você precisa?",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.06030725360407769,
+            "perplexity": 1253.8990478515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi! Sim, posso te buscar. Qual o endereço?",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.0366545903669115,
+            "perplexity": 414.04443359375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi! Pode sim, mas preciso saber onde você está.",
+          "probability": 0.55,
+          "metrics": {
+            "self_bleu": 0.06030725360407769,
+            "perplexity": 277.16534423828125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi! Beleza, te busco depois da aula. Me avisa o horário!",
+          "probability": 0.5,
+          "metrics": {
+            "self_bleu": 0.05012578715739066,
+            "perplexity": 659.3024291992188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Oi! Claro, sem problemas. Que horas saem da aula?\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Oi! Pode ser, de qual faculdade/local você precisa?\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Oi! Sim, posso te buscar. Qual o endereço?\",\n      \"probability\": 0.60\n    },\n    {\n      \"text\": \"Oi! Pode sim, mas preciso saber onde você está.\",\n      \"probability\": 0.55\n    },\n    {\n      \"text\": \"Oi! Beleza, te busco depois da aula. Me avisa o horário!\",\n      \"probability\": 0.50\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 284,
+            "completion_tokens": 197,
+            "total_tokens": 481
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.1116047471620227,
+        "self_bleu": 0.052703421595102974,
+        "distinct_1": 0.7391304347826086,
+        "distinct_2": 0.9512195121951219,
+        "perplexity": 631.0664184570312
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:41.290037+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "id": "8baf0a4127ad423fb6b2d8776ea21b8f",
+  "created_at": "2026-05-29T15:11:10.028440+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Preciso adiar nossa sessão para semana que vem, surgiu um imprevisto",
+    "category": "Adiamento",
+    "message_id": "8.1",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Estou entendendo, pode adiar? A semana que vem dói um pouco, mas vai ser bom",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.07029695662739609,
+            "perplexity": 183.26194763183594
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem, adiemos para a próxima semana. Vou verificar meu calendário para confirmar data.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.021359012567909896,
+            "perplexity": 371.8221130371094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo, adianto para semana que vem, posso ficar com atual data se quiser",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08467568581043113,
+            "perplexity": 658.9610595703125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo, vou cancelar nossa sessão marcada e faremos novas vezes em outra oportunidade, então semana que vem?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.07036147891341805,
+            "perplexity": 540.1422119140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou adiantar outra sessão no lugar que te convenha para compensar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.023501661818361337,
+            "perplexity": 524.9381103515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Estou entendendo, pode adiar? A semana que vem dói um pouco, mas vai ser bom",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 250,
+            "completion_tokens": 23,
+            "total_tokens": 273
+          }
+        },
+        {
+          "text": "Tudo bem, adiemos para a próxima semana. Vou verificar meu calendário para confirmar data.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 250,
+            "completion_tokens": 24,
+            "total_tokens": 274
+          }
+        },
+        {
+          "text": "Entendo, adianto para semana que vem, posso ficar com atual data se quiser",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 250,
+            "completion_tokens": 22,
+            "total_tokens": 272
+          }
+        },
+        {
+          "text": "Entendo, vou cancelar nossa sessão marcada e faremos novas vezes em outra oportunidade, então semana que vem?",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 250,
+            "completion_tokens": 28,
+            "total_tokens": 278
+          }
+        },
+        {
+          "text": "Vou adiantar outra sessão no lugar que te convenha para compensar.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 250,
+            "completion_tokens": 19,
+            "total_tokens": 269
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.10445657091534152,
+        "self_bleu": 0.0540389591475033,
+        "distinct_1": 0.7428571428571429,
+        "distinct_2": 0.9384615384615385,
+        "perplexity": 455.82508850097656
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Ok, entendo! Vamos marcar novamente para a semana que vem",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.6606328636027614,
+            "perplexity": 391.443603515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sinto tanto, vamos adiar para semana que vem",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.4810977290978808,
+            "perplexity": 1745.35888671875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que desgraça! Vamos remarcarmos para semana que vem",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.3655552228545123,
+            "perplexity": 1010.9876708984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem, podemos marcar novamente para a semana próxima",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.44632361378533286,
+            "perplexity": 449.1607666015625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vamos adiar para a semana que vem, desculpe a mudança",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5081327481546147,
+            "perplexity": 338.82598876953125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Ok, entendo! Vamos marcar novamente para a semana que vem\", \"Sinto tanto, vamos adiar para semana que vem\", \"Que desgraça! Vamos remarcarmos para semana que vem\", \"Tudo bem, podemos marcar novamente para a semana próxima\", \"Vamos adiar para a semana que vem, desculpe a mudança\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 291,
+            "completion_tokens": 80,
+            "total_tokens": 371
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.35961538461538456,
+        "self_bleu": 0.49234843549902046,
+        "distinct_1": 0.4666666666666667,
+        "distinct_2": 0.625,
+        "perplexity": 787.1553833007813
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Tudo bem, até semana que vem!",
+          "probability": 0.45,
+          "metrics": {
+            "self_bleu": 0.09554427922043669,
+            "perplexity": 623.0896606445312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sabe como é, relaxa eu vou mandar uma nova data.",
+          "probability": 0.38,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 468.2534484863281
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Desculpa, que imprevisto foi? Fica bem?",
+          "probability": 0.12,
+          "metrics": {
+            "self_bleu": 0.048549177170732344,
+            "perplexity": 775.8052978515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem, vamos marcar de novo!",
+          "probability": 0.04,
+          "metrics": {
+            "self_bleu": 0.08633400213704504,
+            "perplexity": 237.9113311767578
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sua esmaga!",
+          "probability": 0.01,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 4211.0390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Tudo bem, até semana que vem!\",\n      \"probability\": 0.45\n    },\n    {\n      \"text\": \"Sabe como é, relaxa eu vou mandar uma nova data.\",\n      \"probability\": 0.38\n    },\n    {\n      \"text\": \"Desculpa, que imprevisto foi? Fica bem?\",\n      \"probability\": 0.12\n    },\n    {\n      \"text\": \"Tudo bem, vamos marcar de novo!\",\n      \"probability\": 0.04\n    },\n    {\n      \"text\": \"Sua esmaga!\",\n      \"probability\": 0.01\n    }\n  ]\n}\n```",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 352,
+            "completion_tokens": 158,
+            "total_tokens": 510
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.04909090909090909,
+        "self_bleu": 0.046085491705642814,
+        "distinct_1": 0.8666666666666667,
+        "distinct_2": 0.96,
+        "perplexity": 1263.219760131836
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:23.089454+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

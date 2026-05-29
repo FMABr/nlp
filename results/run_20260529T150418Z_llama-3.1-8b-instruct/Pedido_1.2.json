@@ -1,0 +1,366 @@
+{
+  "id": "318b8ace848144b9b1cbf0a8af469ed3",
+  "created_at": "2026-05-29T15:04:47.700887+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "A Ana fez a correção que pedi, pode revisar por mim?",
+    "category": "Pedido",
+    "message_id": "1.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Vou olhar lá embaixo e enviar o arquivo atualizado logo em seguida.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.02062457446156057,
+            "perplexity": 320.3824768066406
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "já verifiquei, está tudo certo, Andy!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 442.7413024902344
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro que sim, vou ver ilegalmente e responder aqui para você com dúvidas se tiver.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.019765441873349214,
+            "perplexity": 626.7474365234375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, entendo, estarei verificando agora mesmo, agradeço por sua cooperação.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04044024548098852,
+            "perplexity": 279.7525329589844
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou revisionar agora mesmo, mostrarei o resultado com você o mais rápido possível!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04324227075463215,
+            "perplexity": 187.6962890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Vou olhar lá embaixo e enviar o arquivo atualizado logo em seguida.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 20,
+            "total_tokens": 268
+          }
+        },
+        {
+          "text": " já verifiquei, está tudo certo, Andy!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 12,
+            "total_tokens": 260
+          }
+        },
+        {
+          "text": "Claro que sim, vou ver ilegalmente e responder aqui para você com dúvidas se tiver.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 25,
+            "total_tokens": 273
+          }
+        },
+        {
+          "text": "Claro, entendo, estarei verificando agora mesmo, agradeço por sua cooperação.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 24,
+            "total_tokens": 272
+          }
+        },
+        {
+          "text": "Vou revisionar agora mesmo, mostrarei o resultado com você o mais rápido possível!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 20,
+            "total_tokens": 268
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.04375757575757575,
+        "self_bleu": 0.02481450651410609,
+        "distinct_1": 0.8214285714285714,
+        "distinct_2": 0.9803921568627451,
+        "perplexity": 371.46400756835936
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Olha lá, o que você achou da correção?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 698.021728515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vamos lá, revira com calma, por favor!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 446.3927307128906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pode me mostrara como está o texto corrigido agora?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.028517539529041507,
+            "perplexity": 847.43505859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Alguma dúvida, não preocupe em me perguntar!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 327.2231140136719
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Revisarei lá pela tarde, conto com sua atenção!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 3344.260009765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Olha lá, o que você achou da correção?\", \"Vamos lá, revira com calma, por favor!\", \"Pode me mostrara como está o texto corrigido agora?\", \"Alguma dúvida, não preocupe em me perguntar!\", \"Revisarei lá pela tarde, conto com sua atenção!\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 289,
+            "completion_tokens": 78,
+            "total_tokens": 367
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.04211080586080586,
+        "self_bleu": 0.03337878683190141,
+        "distinct_1": 0.8717948717948718,
+        "distinct_2": 1.0,
+        "perplexity": 1132.6665283203124
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Claro, manda por e-mail que eu vejo daqui um pouco",
+          "probability": 0.432,
+          "metrics": {
+            "self_bleu": 0.024808415001701823,
+            "perplexity": 499.6844787597656
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sinto muito, estou ocupado agora, contém pra depois da reunião",
+          "probability": 0.156,
+          "metrics": {
+            "self_bleu": 0.025098621243978974,
+            "perplexity": 1025.0762939453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo certinho, muido cuidado, machuchado?",
+          "probability": 0.21,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1733.3436279296875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pode ser, vou verificar agora mesmo e volto por completo",
+          "probability": 0.236,
+          "metrics": {
+            "self_bleu": 0.02777619034011792,
+            "perplexity": 721.9868774414062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Mas hoje eu estou lidando com outras prioridades. Revisarei amanhã",
+          "probability": 0.047,
+          "metrics": {
+            "self_bleu": 0.025098621243978974,
+            "perplexity": 591.3855590820312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Claro, manda por e-mail que eu vejo daqui um pouco\",\n      \"probability\": 0.432\n    },\n    {\n      \"text\": \"Sinto muito, estou ocupado agora, contém pra depois da reunião\",\n      \"probability\": 0.156\n    },\n    {\n      \"text\": \"Tudo certinho, muido cuidado, machuchado? \",\n      \"probability\": 0.21\n    },\n    {\n      \"text\": \"Pode ser, vou verificar agora mesmo e volto por completo\",\n      \"probability\": 0.236\n    },\n    {\n      \"text\": \"Mas hoje eu estou lidando com outras prioridades. Revisarei amanhã\",\n      \"probability\": 0.047\n    }\n  ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 350,
+            "completion_tokens": 185,
+            "total_tokens": 535
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.026052631578947383,
+        "self_bleu": 0.020556369565955537,
+        "distinct_1": 0.8913043478260869,
+        "distinct_2": 1.0,
+        "perplexity": 914.2953674316407
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:58.947235+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

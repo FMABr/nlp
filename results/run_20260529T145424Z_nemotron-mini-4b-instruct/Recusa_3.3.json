@@ -1,0 +1,310 @@
+{
+  "id": "02de8052e0fb45a48b2922557370f6c5",
+  "created_at": "2026-05-29T14:57:02.562339+00:00",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-mini-4b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Queria muito, mas esse fim de semana não rola pra mim. Bora marcar outro dia?",
+    "category": "Recusa",
+    "message_id": "3.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "\"Então, outro dia, certo?\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 609.3806762695312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Então, outro dia, certo?\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 609.3806762695312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Então, outro dia, certo?\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 609.3806762695312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Então, outro dia, certo?\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 609.3806762695312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Então, outro dia, certo?\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 609.3806762695312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "\"Então, outro dia, certo?\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 9,
+            "total_tokens": 210
+          }
+        },
+        {
+          "text": "\"Então, outro dia, certo?\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 9,
+            "total_tokens": 210
+          }
+        },
+        {
+          "text": "\"Então, outro dia, certo?\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 9,
+            "total_tokens": 210
+          }
+        },
+        {
+          "text": "\"Então, outro dia, certo?\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 9,
+            "total_tokens": 210
+          }
+        },
+        {
+          "text": "\"Então, outro dia, certo?\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 9,
+            "total_tokens": 210
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 1.0,
+        "self_bleu": 1.0,
+        "distinct_1": 0.2,
+        "distinct_2": 0.2,
+        "perplexity": 609.3806762695312
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Tchau, não vai ser possível.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06389431042462725,
+            "perplexity": 160.40013122558594
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Muito Brasil, outro dia então.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1400.2716064453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "São tantas desculpas validas, mas amanhã pode ser melhor.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.028517539529041507,
+            "perplexity": 617.876220703125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Desculpa, mas não dá nessa vez. Encontrou outra data?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.028517539529041507,
+            "perplexity": 420.808837890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Bom, não é em hipótese alguma. другу oportunidade.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.024512401940754224,
+            "perplexity": 286.3009338378906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Tchau, não vai ser possível.\", \"Muito Brasil, outro dia então.\", \"São tantas desculpas validas, mas amanhã pode ser melhor.\", \"Desculpa, mas não dá nessa vez. Encontrou outra data?\", \"Bom, não é em hipótese alguma. другу oportunidade.\"]",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 237,
+            "completion_tokens": 62,
+            "total_tokens": 299
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.035850301659125186,
+        "self_bleu": 0.029088358284692896,
+        "distinct_1": 0.8888888888888888,
+        "distinct_2": 1.0,
+        "perplexity": 577.1315460205078
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "[\n  {\n    \"text\": \"Obrigada pela compreensão! Outro dia será.\"\n  },\n  {\n    \"text\": \"Encontrou outra data? Terei um prazer em participar!\"\n  },\n  {\n    \"text\": \"Indical outra data? Estou à espera de algo.\"\n  },\n  {\n    \"text\": \"Aguarde outra data? Se der certo, ficarei feliz em ajudar!\"\n  },\n  {\n    \"text\": \"Esses dias não são me fazes? Encontrar outra data é melhor?\"\n  }\n]",
+          "probability": null,
+          "metrics": {
+            "self_bleu": null,
+            "perplexity": 18.30293846130371
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\n  {\n    \"text\": \"Obrigada pela compreensão! Outro dia será.\"\n  },\n  {\n    \"text\": \"Encontrou outra data? Terei um prazer em participar!\"\n  },\n  {\n    \"text\": \"Indical outra data? Estou à espera de algo.\"\n  },\n  {\n    \"text\": \"Aguarde outra data? Se der certo, ficarei feliz em ajudar!\"\n  },\n  {\n    \"text\": \"Esses dias não são me fazes? Encontrar outra data é melhor?\"\n  }\n]",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 295,
+            "completion_tokens": 128,
+            "total_tokens": 423
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": null,
+        "self_bleu": null,
+        "distinct_1": 0.7708333333333334,
+        "distinct_2": 0.9361702127659575,
+        "perplexity": 18.30293846130371
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:20.673120+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

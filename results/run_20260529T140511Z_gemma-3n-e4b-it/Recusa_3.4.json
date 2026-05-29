@@ -1,0 +1,366 @@
+{
+  "id": "d602f20905fa4721a2aa32901bf0d1eb",
+  "created_at": "2026-05-29T14:10:25.461998+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Não tenho disponibilidade, mas se precisar consigo indicar alguém",
+    "category": "Recusa",
+    "message_id": "3.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Sem problemas, pode mandar o contato! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.14477626226006024,
+            "perplexity": 487.5145263671875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Pode me indicar, agradeço muito a ajuda! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 475.61895751953125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Pode me indicar, agradeço muito a ajuda. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 467.36676025390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Pode me indicar, agradeço bastante a ajuda! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.6606328636027614,
+            "perplexity": 535.6940307617188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Pode me indicar, fico agradecido(a)! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.47750342648354643,
+            "perplexity": 425.2564697265625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Sem problemas, pode mandar o contato! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 11,
+            "total_tokens": 206
+          }
+        },
+        {
+          "text": "Sem problemas! Pode me indicar, agradeço muito a ajuda! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 16,
+            "total_tokens": 211
+          }
+        },
+        {
+          "text": "Sem problemas! Pode me indicar, agradeço muito a ajuda. 😊",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 15,
+            "total_tokens": 210
+          }
+        },
+        {
+          "text": "Sem problemas! Pode me indicar, agradeço bastante a ajuda! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 16,
+            "total_tokens": 211
+          }
+        },
+        {
+          "text": "Sem problemas! Pode me indicar, fico agradecido(a)! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 16,
+            "total_tokens": 211
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.5259090909090909,
+        "self_bleu": 0.6565825104692736,
+        "distinct_1": 0.36585365853658536,
+        "distinct_2": 0.4444444444444444,
+        "perplexity": 478.29014892578124
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sem problemas, obrigado pela indicação! 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.15394607012150058,
+            "perplexity": 1410.1441650390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo, valeu pela ajuda com a indicação. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.4347208719449914,
+            "perplexity": 634.7815551757812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problema, fico feliz em saber! Obrigado mesmo. 🙏",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 458.07427978515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Obrigado pela compreensão e pela indicação! 👍",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 378.8346862792969
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Agradeço a sua ajuda com a indicação.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.3549481056010053,
+            "perplexity": 144.73570251464844
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sem problemas, obrigado pela indicação! 😉\", \"Entendo, valeu pela ajuda com a indicação. 😊\", \"Sem problema, fico feliz em saber! Obrigado mesmo. 🙏\", \"Obrigado pela compreensão e pela indicação! 👍\", \"Sem problemas! Agradeço a sua ajuda com a indicação.\" ]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 227,
+            "completion_tokens": 71,
+            "total_tokens": 298
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.19073593073593073,
+        "self_bleu": 0.21805372549887708,
+        "distinct_1": 0.5714285714285714,
+        "distinct_2": 0.8,
+        "perplexity": 605.314077758789
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Sem problemas, agradeço a indicação! Me avise quem você acha.",
+          "probability": 0.85,
+          "metrics": {
+            "self_bleu": 0.13747081017605653,
+            "perplexity": 508.40283203125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo, obrigado mesmo pela ajuda. Pode me indicar, por favor?",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.03155984539112946,
+            "perplexity": 937.5283203125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! A indicação seria muito útil, obrigado pela sua atenção.",
+          "probability": 0.7,
+          "metrics": {
+            "self_bleu": 0.07419446627365012,
+            "perplexity": 655.302490234375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Valeu! Se puder indicar alguém, ficaria muito grato pela sua ajuda.",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.05012578715739066,
+            "perplexity": 305.2043762207031
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ok, sem problemas. Agradeço muito a sua disposição em ajudar na indicação!",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.10419044640136393,
+            "perplexity": 190.03941345214844
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Sem problemas, agradeço a indicação! Me avise quem você acha.\",\n      \"probability\": 0.85\n    },\n    {\n      \"text\": \"Entendo, obrigado mesmo pela ajuda. Pode me indicar, por favor?\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Sem problemas! A indicação seria muito útil, obrigado pela sua atenção.\",\n      \"probability\": 0.70\n    },\n    {\n      \"text\": \"Valeu! Se puder indicar alguém, ficaria muito grato pela sua ajuda.\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Ok, sem problemas. Agradeço muito a sua disposição em ajudar na indicação!\",\n      \"probability\": 0.60\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 284,
+            "completion_tokens": 210,
+            "total_tokens": 494
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.1460047176765443,
+        "self_bleu": 0.07950827107991813,
+        "distinct_1": 0.6481481481481481,
+        "distinct_2": 0.8979591836734694,
+        "perplexity": 519.2954864501953
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:50.799011+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

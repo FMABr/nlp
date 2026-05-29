@@ -1,0 +1,366 @@
+{
+  "id": "971ccf574b11478486889bc74c5b6298",
+  "created_at": "2026-05-29T14:14:43.285185+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Pra ter certeza, é o mesmo endereço de sempre né",
+    "category": "Esclarecimento",
+    "message_id": "6.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Isso mesmo! É o mesmo endereço que sempre usei. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.6716877364745231,
+            "perplexity": 307.73468017578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, é o mesmo! 😉 Pode confiar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 1117.566650390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Isso mesmo! 😊 Sempre o mesmo lugar. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.12909944487358058,
+            "perplexity": 163.60687255859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, é o mesmo! 😊 Pode confiar. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 220.92869567871094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Isso mesmo! É o mesmo endereço que você sempre usou. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.6606328636027614,
+            "perplexity": 229.87677001953125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Isso mesmo! É o mesmo endereço que sempre usei. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 16,
+            "total_tokens": 212
+          }
+        },
+        {
+          "text": "Sim, é o mesmo! 😉 Pode confiar.\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 12,
+            "total_tokens": 208
+          }
+        },
+        {
+          "text": "Isso mesmo! 😊 Sempre o mesmo lugar. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 13,
+            "total_tokens": 209
+          }
+        },
+        {
+          "text": "Sim, é o mesmo! 😊 Pode confiar. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 13,
+            "total_tokens": 209
+          }
+        },
+        {
+          "text": "Isso mesmo! É o mesmo endereço que você sempre usou. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 17,
+            "total_tokens": 213
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.40343434343434337,
+        "self_bleu": 0.6922840089901731,
+        "distinct_1": 0.3783783783783784,
+        "distinct_2": 0.53125,
+        "perplexity": 407.94273376464844
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sim, é o mesmo! 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.3976353643835253,
+            "perplexity": 506.8904113769531
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Exato! Pode confiar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 4583.80859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Confirmadíssimo! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 969.5032958984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Com certeza, não muda.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 335.74993896484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Yep, é o mesmo endereço.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.26591479484724945,
+            "perplexity": 395.285400390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sim, é o mesmo! 😉\", \"Exato! Pode confiar.\", \"Confirmadíssimo! 😊\", \"Com certeza, não muda.\", \"Yep, é o mesmo endereço.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 228,
+            "completion_tokens": 40,
+            "total_tokens": 268
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.05,
+        "self_bleu": 0.13271003184615496,
+        "distinct_1": 0.8235294117647058,
+        "distinct_2": 0.8333333333333334,
+        "perplexity": 1358.2475280761719
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Isso mesmo! Nunca muda 😉",
+          "probability": 0.85,
+          "metrics": {
+            "self_bleu": 0.029556479778261396,
+            "perplexity": 2261.51806640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Confirmado! É o mesmo jeito de sempre bater.",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.09720654209069822,
+            "perplexity": 285.03900146484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem dúvida! Pode contar com o mesmo endereço.",
+          "probability": 0.7,
+          "metrics": {
+            "self_bleu": 0.07386099955930606,
+            "perplexity": 316.5671691894531
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Exatamente! Pode vir que continua sendo o mesmo lugar.",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.056122223243057295,
+            "perplexity": 343.9330139160156
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Yep! Sem trocadilho, é o endereço de sempre.",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.09193227152249185,
+            "perplexity": 333.0978698730469
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Isso mesmo! Nunca muda 😉\",\n      \"probability\": 0.85\n    },\n    {\n      \"text\": \"Confirmado! É o mesmo jeito de sempre bater.\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Sem dúvida! Pode contar com o mesmo endereço.\",\n      \"probability\": 0.70\n    },\n    {\n      \"text\": \"Exatamente! Pode vir que continua sendo o mesmo lugar.\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Yep! Sem trocadilho, é o endereço de sempre.\",\n      \"probability\": 0.60\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 285,
+            "completion_tokens": 183,
+            "total_tokens": 468
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.138223026973027,
+        "self_bleu": 0.06973570323876296,
+        "distinct_1": 0.6756756756756757,
+        "distinct_2": 0.875,
+        "perplexity": 708.0310241699219
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:36.975330+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

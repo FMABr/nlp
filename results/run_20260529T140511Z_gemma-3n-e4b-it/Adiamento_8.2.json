@@ -1,0 +1,366 @@
+{
+  "id": "6f94e0b24dfb467eb927453c24cbf02b",
+  "created_at": "2026-05-29T14:18:16.338734+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Você consegue aguardar uma hora? Estou preso no trânsito ainda",
+    "category": "Adiamento",
+    "message_id": "8.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Sem problemas! Fique tranquilo, aguardo você chegar. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 780.8385620117188
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 4,
+            "faithfulness": 3,
+            "appropriateness": 1
+          }
+        },
+        {
+          "text": "Sem problemas! Fique tranquilo, aguardo você chegar. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 780.8385620117188
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 4,
+            "faithfulness": 3,
+            "appropriateness": 1
+          }
+        },
+        {
+          "text": "Sem problemas, fique tranquilo! 😉 Aguardo aqui. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.6431870218238024,
+            "perplexity": 268.7792053222656
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 4,
+            "faithfulness": 3,
+            "appropriateness": 1
+          }
+        },
+        {
+          "text": "Sem problemas! Fique tranquilo, aguardo você chegar. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 780.8385620117188
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 4,
+            "faithfulness": 3,
+            "appropriateness": 1
+          }
+        },
+        {
+          "text": "Sem problemas! Fique tranquilo, aguardo você chegar. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 780.8385620117188
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 4,
+            "faithfulness": 3,
+            "appropriateness": 1
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Sem problemas! Fique tranquilo, aguardo você chegar. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 15,
+            "total_tokens": 214
+          }
+        },
+        {
+          "text": "Sem problemas! Fique tranquilo, aguardo você chegar. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 15,
+            "total_tokens": 214
+          }
+        },
+        {
+          "text": "Sem problemas, fique tranquilo! 😉 Aguardo aqui. 😊",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 13,
+            "total_tokens": 212
+          }
+        },
+        {
+          "text": "Sem problemas! Fique tranquilo, aguardo você chegar. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 15,
+            "total_tokens": 214
+          }
+        },
+        {
+          "text": "Sem problemas! Fique tranquilo, aguardo você chegar. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 15,
+            "total_tokens": 214
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.85,
+        "self_bleu": 0.9286374043647605,
+        "distinct_1": 0.23529411764705882,
+        "distinct_2": 0.2413793103448276,
+        "perplexity": 678.4266906738281
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sem problemas, fique tranquilo! A gente se fala quando puder.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.1186840521952098,
+            "perplexity": 599.4732666015625
+          },
+          "manual": {
+            "usefulness": 2,
+            "coherence": 3,
+            "faithfulness": 3,
+            "appropriateness": 4
+          }
+        },
+        {
+          "text": "Sem preocupação, espero você quando chegar. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.048549177170732344,
+            "perplexity": 377.74212646484375
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 2,
+            "faithfulness": 2,
+            "appropriateness": 2
+          }
+        },
+        {
+          "text": "Relaxa, acontece! Me avisa assim que estiver saindo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 2208.957275390625
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 3,
+            "faithfulness": 3,
+            "appropriateness": 4
+          }
+        },
+        {
+          "text": "Tudo bem, não se estresse! Vou esperar aqui.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.02777619034011792,
+            "perplexity": 521.5682983398438
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 4,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Sem problemas! Fique seguro no trânsito!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.20205155046766235,
+            "perplexity": 1604.6363525390625
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 2,
+            "faithfulness": 4,
+            "appropriateness": 2
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sem problemas, fique tranquilo! A gente se fala quando puder.\", \"Sem preocupação, espero você quando chegar. 😉\", \"Relaxa, acontece! Me avisa assim que estiver saindo.\", \"Tudo bem, não se estresse! Vou esperar aqui.\", \"Sem problemas! Fique seguro no trânsito!\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 231,
+            "completion_tokens": 71,
+            "total_tokens": 302
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.052335899394722926,
+        "self_bleu": 0.07941219403474449,
+        "distinct_1": 0.8421052631578947,
+        "distinct_2": 0.9393939393939394,
+        "perplexity": 1062.4754638671875
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Sem problemas, fico tranquilo(a). Aguardo aqui!",
+          "probability": 0.85,
+          "metrics": {
+            "self_bleu": 0.034052233956373766,
+            "perplexity": 966.69287109375
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 3,
+            "appropriateness": 4
+          }
+        },
+        {
+          "text": "Relaxa! Não tem pressa. Pode chegar com calma.",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.02777619034011792,
+            "perplexity": 394.6217346191406
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 3,
+            "faithfulness": 3,
+            "appropriateness": 5
+          }
+        },
+        {
+          "text": "Tudo bem! Acontece. A gente se encontra quando puder.",
+          "probability": 0.7,
+          "metrics": {
+            "self_bleu": 0.023980296761827107,
+            "perplexity": 235.46148681640625
+          },
+          "manual": {
+            "usefulness": 2,
+            "coherence": 4,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Sem preocupação! Fique seguro(a) no trânsito, ok?",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 956.5830078125
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 4,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Entendi. Pode demorar o quanto precisar. Sem stress!",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 655.5812377929688
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 3,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Sem problemas, fico tranquilo(a). Aguardo aqui!\",\n      \"probability\": 0.85\n    },\n    {\n      \"text\": \"Relaxa! Não tem pressa. Pode chegar com calma.\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Tudo bem! Acontece. A gente se encontra quando puder.\",\n      \"probability\": 0.70\n    },\n    {\n      \"text\": \"Sem preocupação! Fique seguro(a) no trânsito, ok?\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Entendi. Pode demorar o quanto precisar. Sem stress!\",\n      \"probability\": 0.60\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 288,
+            "completion_tokens": 199,
+            "total_tokens": 487
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.04877747252747252,
+        "self_bleu": 0.030374401483718987,
+        "distinct_1": 0.875,
+        "distinct_2": 1.0,
+        "perplexity": 641.7880676269531
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:09.286652+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

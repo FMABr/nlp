@@ -1,0 +1,366 @@
+{
+  "id": "c4f8780cc3be4fffb671ff9b58dbadf7",
+  "created_at": "2026-05-29T14:56:34.607268+00:00",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-mini-4b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Obrigado pelo convite, mas não vou conseguir dessa vez",
+    "category": "Recusa",
+    "message_id": "3.1",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "\"Sem problemas, outra oportunidade!\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 1846.5887451171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Sem problemas, outra oportunidade!\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 1846.5887451171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Sem problemas, outra oportunidade!\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 1846.5887451171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Sem problemas, outra oportunidade!\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 1846.5887451171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Sem problemas, outra oportunidade!\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 1846.5887451171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "\"Sem problemas, outra oportunidade!\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 194,
+            "completion_tokens": 7,
+            "total_tokens": 201
+          }
+        },
+        {
+          "text": "\"Sem problemas, outra oportunidade!\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 194,
+            "completion_tokens": 7,
+            "total_tokens": 201
+          }
+        },
+        {
+          "text": "\"Sem problemas, outra oportunidade!\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 194,
+            "completion_tokens": 7,
+            "total_tokens": 201
+          }
+        },
+        {
+          "text": "\"Sem problemas, outra oportunidade!\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 194,
+            "completion_tokens": 7,
+            "total_tokens": 201
+          }
+        },
+        {
+          "text": "\"Sem problemas, outra oportunidade!\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 194,
+            "completion_tokens": 7,
+            "total_tokens": 201
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 1.0,
+        "self_bleu": 1.0,
+        "distinct_1": 0.2,
+        "distinct_2": 0.2,
+        "perplexity": 1846.5887451171875
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Tchau, não posso",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.17216896116316355,
+            "perplexity": 970.0572509765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Desculpa, mas não posso",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.16990442448471224,
+            "perplexity": 237.00640869140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas, não pode ser",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05372849659117709,
+            "perplexity": 126.4374771118164
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Peço desculpas, não posso ir",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 395.66802978515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Afinal, não vou conseguir.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08034284189446518,
+            "perplexity": 360.2335510253906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Tchau, não posso\", \"Desculpa, mas não posso\", \"Sem problemas, não pode ser\", \"Peço desculpas, não posso ir\", \"Afinal, não vou conseguir.\"]",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 230,
+            "completion_tokens": 43,
+            "total_tokens": 273
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.19575396825396826,
+        "self_bleu": 0.1179533321560536,
+        "distinct_1": 0.7142857142857143,
+        "distinct_2": 0.875,
+        "perplexity": 417.8805435180664
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Sem problemas. Outra vez, sim?",
+          "probability": 0.8,
+          "metrics": {
+            "self_bleu": 0.05372849659117709,
+            "perplexity": 529.007568359375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Então, outra oportunidade. Obrigado.",
+          "probability": 0.15,
+          "metrics": {
+            "self_bleu": 0.07440995947486906,
+            "perplexity": 138.83599853515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "De qualquer forma, aguardarei. Obrigado.",
+          "probability": 0.03,
+          "metrics": {
+            "self_bleu": 0.05372849659117709,
+            "perplexity": 215.35067749023438
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Quem sabe em outro momento. Obrigado.",
+          "probability": 0.02,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 159.86029052734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Agradeço, mas não vou poder. Obrigado.",
+          "probability": 0.001,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 264.8868713378906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Sem problemas. Outra vez, sim?\",\n      \"probability\": 0.8\n    },\n    {\n      \"text\": \"Então, outra oportunidade. Obrigado.\",\n      \"probability\": 0.15\n    },\n    {\n      \"text\": \"De qualquer forma, aguardarei. Obrigado.\",\n      \"probability\": 0.03\n    },\n    {\n      \"text\": \"Quem sabe em outro momento. Obrigado.\",\n      \"probability\": 0.02\n    },\n    {\n      \"text\": \"Agradeço, mas não vou poder. Obrigado.\",\n      \"probability\": 0.001\n    }\n  ]\n}",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 288,
+            "completion_tokens": 173,
+            "total_tokens": 461
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.07631313131313132,
+        "self_bleu": 0.05270332214999916,
+        "distinct_1": 0.8461538461538461,
+        "distinct_2": 1.0,
+        "perplexity": 261.58828125
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:18.442293+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

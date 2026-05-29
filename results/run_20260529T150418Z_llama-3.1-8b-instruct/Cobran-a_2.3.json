@@ -1,0 +1,366 @@
+{
+  "id": "489a793fd84644e6baf7e5157032db24",
+  "created_at": "2026-05-29T15:05:57.603532+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Algum retorno? Já faz uma semana que te enviei o documento",
+    "category": "Cobrança",
+    "message_id": "2.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Sinto muito, mas ainda estamos no processo de revisão. Terão retorno em breve.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.01710885360491025,
+            "perplexity": 122.10707092285156
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Enviarei um e-mail agendando uma reunião para discutir sobre o documento assim que possuir o espaço.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03201406061582137,
+            "perplexity": 153.5764923095703
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estive ocupado com um projeto e estruturei o meu feedback para enviar amanhã pelo e-mail",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03557982867938776,
+            "perplexity": 730.7677612304688
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Peço desculpas pelo atraso, mas precisei revisar alguns pontos antes de compartilhar com você",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.020200106912694155,
+            "perplexity": 113.5270767211914
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Acho que sim, estou a estudar e analisar, mas preciso de mais tempo para encaminhar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.019765441873349214,
+            "perplexity": 143.5294647216797
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Sinto muito, mas ainda estamos no processo de revisão. Terão retorno em breve.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 20,
+            "total_tokens": 265
+          }
+        },
+        {
+          "text": "Enviarei um e-mail agendando uma reunião para discutir sobre o documento assim que possuir o espaço.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 29,
+            "total_tokens": 274
+          }
+        },
+        {
+          "text": "Estive ocupado com um projeto e estruturei o meu feedback para enviar amanhã pelo e-mail",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 23,
+            "total_tokens": 268
+          }
+        },
+        {
+          "text": "Peço desculpas pelo atraso, mas precisei revisar alguns pontos antes de compartilhar com você",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 25,
+            "total_tokens": 270
+          }
+        },
+        {
+          "text": "Acho que sim, estou a estudar e analisar, mas preciso de mais tempo para encaminhar.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 27,
+            "total_tokens": 272
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.06759503459503458,
+        "self_bleu": 0.024933658337232552,
+        "distinct_1": 0.7866666666666666,
+        "distinct_2": 0.9857142857142858,
+        "perplexity": 252.70157318115236
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Então é Bom Vivê?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 2787.272705078125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, Vou responder logo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 3538.44287109375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou no meio de outras coisas.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 98.66014099121094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Acredita que a dor de cabeça?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 343.3917541503906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Eu consigo today",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 14269.529296875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Então é Bom Vivê?\", \"Sim, Vou responder logo.\", \"Estou no meio de outras coisas.\", \"Acredita que a dor de cabeça?\", \"Eu consigo today\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 286,
+            "completion_tokens": 44,
+            "total_tokens": 330
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.009090909090909094,
+        "self_bleu": 0.016329931618554522,
+        "distinct_1": 0.9565217391304348,
+        "distinct_2": 1.0,
+        "perplexity": 4207.459353637695
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Sinto muito, mas estive um pouco fora a semana inteira.",
+          "probability": 0.2,
+          "metrics": {
+            "self_bleu": 0.025098621243978974,
+            "perplexity": 185.81968688964844
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, retornarei contato seu amanhã mesmo depois de treinar.",
+          "probability": 0.1,
+          "metrics": {
+            "self_bleu": 0.02145851237135921,
+            "perplexity": 3849.003173828125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, fique tranquilo, vai receber resposta hoje",
+          "probability": 0.3,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 918.82861328125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estava fora de semana! Que tal conseguiu?",
+          "probability": 0.5,
+          "metrics": {
+            "self_bleu": 0.043472087194499145,
+            "perplexity": 595.7334594726562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Poderia enviar o pacote impresso?",
+          "probability": 0.2,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 3280.120361328125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Sinto muito, mas estive um pouco fora a semana inteira.\",\n      \"probability\": 0.2\n    },\n    {\n      \"text\": \"Sim, retornarei contato seu amanhã mesmo depois de treinar.\",\n      \"probability\": 0.1\n    },\n    {\n      \"text\": \"Claro, fique tranquilo, vai receber resposta hoje\",\n      \"probability\": 0.3\n    },\n    {\n      \"text\": \"Estava fora de semana! Que tal conseguiu?\",\n      \"probability\": 0.5\n    },\n    {\n      \"text\": \"Poderia enviar o pacote impresso?\",\n      \"probability\": 0.2\n    }\n  ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 347,
+            "completion_tokens": 166,
+            "total_tokens": 513
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.019999999999999997,
+        "self_bleu": 0.018005844161967467,
+        "distinct_1": 0.9210526315789473,
+        "distinct_2": 1.0,
+        "perplexity": 1765.901058959961
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:38.435458+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

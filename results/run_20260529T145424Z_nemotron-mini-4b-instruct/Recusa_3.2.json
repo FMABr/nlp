@@ -1,0 +1,366 @@
+{
+  "id": "5bc3f95bb41a47dcb330539f9d6d5a19",
+  "created_at": "2026-05-29T14:56:48.943342+00:00",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-mini-4b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Infelizmente não tenho como ajudar com isso agora",
+    "category": "Recusa",
+    "message_id": "3.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "\"Perdi o contato.\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 2909.15771484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Perdi o contato.\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 2909.15771484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Perdi o contato.\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 2909.15771484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Perdi o contato.\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 2909.15771484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Perdi o contato.\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 2909.15771484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "\"Perdi o contato.\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 6,
+            "total_tokens": 199
+          }
+        },
+        {
+          "text": "\"Perdi o contato.\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 6,
+            "total_tokens": 199
+          }
+        },
+        {
+          "text": "\"Perdi o contato.\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 6,
+            "total_tokens": 199
+          }
+        },
+        {
+          "text": "\"Perdi o contato.\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 6,
+            "total_tokens": 199
+          }
+        },
+        {
+          "text": "\"Perdi o contato.\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 6,
+            "total_tokens": 199
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 1.0,
+        "self_bleu": 0.5623413251903491,
+        "distinct_1": 0.2,
+        "distinct_2": 0.2,
+        "perplexity": 2909.15771484375
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sem problemas",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 9655.771484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Prefiro não",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 3690.000244140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou para mais",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 4408.75634765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tente mais tarde",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 1384.556640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Limite minha ajuda",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 8967.4228515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sem problemas\", \"Prefiro não\", \"Estou para mais\", \"Tente mais tarde\", \"Limite minha ajuda\"]",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 229,
+            "completion_tokens": 27,
+            "total_tokens": 256
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.019999999999999997,
+        "self_bleu": 0.04544877465869998,
+        "distinct_1": 0.9230769230769231,
+        "distinct_2": 1.0,
+        "perplexity": 5621.301513671875
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Eu sinto os mesmos sentimentos.",
+          "probability": 0.2,
+          "metrics": {
+            "self_bleu": 0.06389431042462725,
+            "perplexity": 273.4912109375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Deixa eu pensar em uma solução.",
+          "probability": 0.1,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 518.0165405273438
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Desculpe, mas não consigo.",
+          "probability": 0.1,
+          "metrics": {
+            "self_bleu": 0.06257106818159155,
+            "perplexity": 169.7027587890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Posso te auxiliar mais tarde?",
+          "probability": 0.1,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1611.257080078125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sinto dificuldade, mas terei ajuda.",
+          "probability": 0.2,
+          "metrics": {
+            "self_bleu": 0.06389431042462725,
+            "perplexity": 1275.29736328125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Eu sinto os mesmos sentimentos.\",\n      \"probability\": 0.2\n    },\n    {\n      \"text\": \"Deixa eu pensar em uma solução.\",\n      \"probability\": 0.1\n    },\n    {\n      \"text\": \"Desculpe, mas não consigo.\",\n      \"probability\": 0.1\n    },\n    {\n      \"text\": \"Posso te auxiliar mais tarde?\",\n      \"probability\": 0.1\n    },\n    {\n      \"text\": \"Sinto dificuldade, mas terei ajuda.\",\n      \"probability\": 0.2\n    }\n  ]\n}",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 287,
+            "completion_tokens": 161,
+            "total_tokens": 448
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.03361111111111111,
+        "self_bleu": 0.04623690361544647,
+        "distinct_1": 0.88,
+        "distinct_2": 1.0,
+        "perplexity": 769.5529907226562
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:19.390864+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

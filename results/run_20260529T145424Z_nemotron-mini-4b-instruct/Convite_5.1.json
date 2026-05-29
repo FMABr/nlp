@@ -1,0 +1,352 @@
+{
+  "id": "79749e36046b4666a9fa4109e0280973",
+  "created_at": "2026-05-29T14:58:28.884171+00:00",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-mini-4b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Nessa quarta tem apresentação com o cliente e precisamos de alguém de engenharia, você quer participar?",
+    "category": "Convite",
+    "message_id": "5.1",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Sim, posso ajudar",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 3631.17431640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, posso ajudar",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 3631.17431640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, posso ajudar",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 3631.17431640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, posso ajudar",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 3631.17431640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, posso ajudar",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5623413251903491,
+            "perplexity": 3631.17431640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Sim, posso ajudar",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 4,
+            "total_tokens": 205
+          }
+        },
+        {
+          "text": "Sim, posso ajudar",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 4,
+            "total_tokens": 205
+          }
+        },
+        {
+          "text": "Sim, posso ajudar",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 4,
+            "total_tokens": 205
+          }
+        },
+        {
+          "text": "Sim, posso ajudar",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 4,
+            "total_tokens": 205
+          }
+        },
+        {
+          "text": "Sim, posso ajudar",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 201,
+            "completion_tokens": 4,
+            "total_tokens": 205
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 1.0,
+        "self_bleu": 0.5623413251903491,
+        "distinct_1": 0.2,
+        "distinct_2": 0.2,
+        "perplexity": 3631.17431640625
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sim, aceito!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.09069748827745895,
+            "perplexity": 10045.69140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, estou disponível.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 1653.3656005859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Confirmado, estarei presente.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 444.5741882324219
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Então, acredito que sim, aceita?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05372849659117709,
+            "perplexity": 375.7140197753906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sim, aceito!\", \"Sim, estou disponível.\", \"Confirmado, estarei presente.\", \"Então, acredito que sim, aceita?\"]",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 237,
+            "completion_tokens": 30,
+            "total_tokens": 267
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.09325396825396826,
+        "self_bleu": 0.06451198037884649,
+        "distinct_1": 0.8461538461538461,
+        "distinct_2": 1.0,
+        "perplexity": 3129.8363037109375
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Sim, minha presença pode ajudar.",
+          "probability": 0.0,
+          "metrics": {
+            "self_bleu": 0.05372849659117709,
+            "perplexity": 541.9251708984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, estarei lá.",
+          "probability": 0.0,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 581.4984130859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo, abych mohl pomo.",
+          "probability": 0.0,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1541.200927734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, estou disponível.",
+          "probability": 0.0,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 1653.3656005859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, com prazer!",
+          "probability": 0.0,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 1794.7001953125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Sim, minha presença pode ajudar.\"\n    },\n    {\n      \"text\": \"Claro, estarei lá.\"\n    },\n    {\n      \"text\": \"Entendo, abych mohl pomo.\"\n    },\n    {\n      \"text\": \"Sim, estou disponível.\"\n    },\n    {\n      \"text\": \"Sim, com prazer!\"\n    }\n  ]\n}",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 295,
+            "completion_tokens": 104,
+            "total_tokens": 399
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.04857142857142858,
+        "self_bleu": 0.0561944739769354,
+        "distinct_1": 0.8888888888888888,
+        "distinct_2": 1.0,
+        "perplexity": 1222.5380615234376
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:06.610897+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

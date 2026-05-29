@@ -1,0 +1,366 @@
+{
+  "id": "2207768273c748a098a69d1a8dc6dde0",
+  "created_at": "2026-05-29T14:06:55.360852+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Recebe lá por mim? Estou atendendo em reunião",
+    "category": "Pedido",
+    "message_id": "1.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Claro! Pode deixar, recebo para você quando terminar a reunião. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.14772199911861214,
+            "perplexity": 384.26763916015625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Pode deixar que eu recebo por você. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 313.65985107421875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Pode deixar que eu recebo por você. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 313.65985107421875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Pode mandar, aviso quando receber 😉.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.1395873430390535,
+            "perplexity": 887.6686401367188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Pode me mandar depois que terminar a reunião, sem pressa. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.15234944741424689,
+            "perplexity": 279.673828125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Claro! Pode deixar, recebo para você quando terminar a reunião. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 18,
+            "total_tokens": 214
+          }
+        },
+        {
+          "text": "Sem problemas! Pode deixar que eu recebo por você. 😊",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 14,
+            "total_tokens": 210
+          }
+        },
+        {
+          "text": "Sem problemas! Pode deixar que eu recebo por você. 😊",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 14,
+            "total_tokens": 210
+          }
+        },
+        {
+          "text": "Sem problemas! Pode mandar, aviso quando receber 😉.",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 12,
+            "total_tokens": 208
+          }
+        },
+        {
+          "text": "Sem problemas! Pode me mandar depois que terminar a reunião, sem pressa. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 19,
+            "total_tokens": 215
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.31492135315664727,
+        "self_bleu": 0.4879317579143825,
+        "distinct_1": 0.44680851063829785,
+        "distinct_2": 0.6428571428571429,
+        "perplexity": 435.7859619140625
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sem problema, pode receber! 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.10573712634405641,
+            "perplexity": 580.0060424804688
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Combinado, já vou enviar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 567.9559326171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Beleza! A reunião não tem problema.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 527.933837890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo certo, logo envio!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 2980.908203125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem stress, pode mandar depois.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06389431042462725,
+            "perplexity": 3725.71435546875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sem problema, pode receber! 😉\", \"Combinado, já vou enviar.\", \"Beleza! A reunião não tem problema.\", \"Tudo certo, logo envio!\", \"Sem stress, pode mandar depois.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 228,
+            "completion_tokens": 45,
+            "total_tokens": 273
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.03968253968253969,
+        "self_bleu": 0.04209125316301399,
+        "distinct_1": 0.8695652173913043,
+        "distinct_2": 1.0,
+        "perplexity": 1676.5036743164062
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Sem problemas! Pode deixar que eu recebo para você depois da reunião. 😉",
+          "probability": 0.85,
+          "metrics": {
+            "self_bleu": 0.119219885465362,
+            "perplexity": 290.1702575683594
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Beleza, recebo sim! Foca na reunião, já deixei tudo certo. 👍",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.056122223243057295,
+            "perplexity": 488.6686706542969
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem! Pode ficar tranquilo, já recebo a mensagem por você. 😊",
+          "probability": 0.7,
+          "metrics": {
+            "self_bleu": 0.02950234363196405,
+            "perplexity": 274.88507080078125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas, recebo sim! A reunião é importante, pode ir lá. 👌",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.06484115071397646,
+            "perplexity": 428.3392639160156
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Combinado! Recebo para você assim que possível. Boa reunião! 😄",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.12067008283523631,
+            "perplexity": 316.4334716796875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Sem problemas! Pode deixar que eu recebo para você depois da reunião. 😉\",\n      \"probability\": 0.85\n    },\n    {\n      \"text\": \"Beleza, recebo sim! Foca na reunião, já deixei tudo certo. 👍\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Tudo bem! Pode ficar tranquilo, já recebo a mensagem por você. 😊\",\n      \"probability\": 0.70\n    },\n    {\n      \"text\": \"Sem problemas, recebo sim! A reunião é importante, pode ir lá. 👌\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Combinado! Recebo para você assim que possível. Boa reunião! 😄\",\n      \"probability\": 0.60\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 285,
+            "completion_tokens": 217,
+            "total_tokens": 502
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.1671375128998968,
+        "self_bleu": 0.07807113717791922,
+        "distinct_1": 0.6415094339622641,
+        "distinct_2": 0.9166666666666666,
+        "perplexity": 359.6993469238281
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:45.368766+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "id": "6c557707f8c54eca8dc3292e7b7f6b3e",
+  "created_at": "2026-05-29T14:18:42.131603+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Hoje não dá, mas amanhã cedo garanto",
+    "category": "Adiamento",
+    "message_id": "8.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Beleza! Sem problemas, pode me avisar amanhã então. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 611.220458984375
+          },
+          "manual": {
+            "usefulness": 2,
+            "coherence": 5,
+            "faithfulness": 2,
+            "appropriateness": 2
+          }
+        },
+        {
+          "text": "Beleza! Combinado então, te espero amanhã cedo! 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 1046.6058349609375
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 3,
+            "appropriateness": 2
+          }
+        },
+        {
+          "text": "Beleza! Combinado então, te espero amanhã cedo! 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 1046.6058349609375
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 3,
+            "appropriateness": 2
+          }
+        },
+        {
+          "text": "Beleza! Combinado então, te espero amanhã cedo. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 1071.0069580078125
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 3,
+            "appropriateness": 2
+          }
+        },
+        {
+          "text": "Sem problema! Combinado então para amanhã cedo. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.10445522730720382,
+            "perplexity": 1379.330322265625
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 4,
+            "faithfulness": 4,
+            "appropriateness": 2
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Beleza! Sem problemas, pode me avisar amanhã então. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 18,
+            "total_tokens": 214
+          }
+        },
+        {
+          "text": "Beleza! Combinado então, te espero amanhã cedo! 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 17,
+            "total_tokens": 213
+          }
+        },
+        {
+          "text": "Beleza! Combinado então, te espero amanhã cedo! 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 17,
+            "total_tokens": 213
+          }
+        },
+        {
+          "text": "Beleza! Combinado então, te espero amanhã cedo. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 17,
+            "total_tokens": 213
+          }
+        },
+        {
+          "text": "Sem problema! Combinado então para amanhã cedo. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 15,
+            "total_tokens": 211
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.52,
+        "self_bleu": 0.6287473384794511,
+        "distinct_1": 0.3888888888888889,
+        "distinct_2": 0.5483870967741935,
+        "perplexity": 1030.9538818359374
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Beleza, pode ser amanhã então! 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05372849659117709,
+            "perplexity": 765.171875
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Ótimo, combinado! Aguardo você amanhã.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06389431042462725,
+            "perplexity": 946.5657348632812
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 3,
+            "appropriateness": 4
+          }
+        },
+        {
+          "text": "Que bom! Amanhã é perfeito, valeu!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 613.6466674804688
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 2,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Combinado! Te espero amanhã cedo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06389431042462725,
+            "perplexity": 1436.189453125
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Sem problemas! Amanhã a gente resolve.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 546.4964599609375
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Beleza, pode ser amanhã então! 😉\", \"Ótimo, combinado! Aguardo você amanhã.\", \"Que bom! Amanhã é perfeito, valeu!\", \"Combinado! Te espero amanhã cedo.\", \"Sem problemas! Amanhã a gente resolve.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 228,
+            "completion_tokens": 64,
+            "total_tokens": 292
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.11631313131313133,
+        "self_bleu": 0.052633355106640835,
+        "distinct_1": 0.8148148148148148,
+        "distinct_2": 1.0,
+        "perplexity": 861.6140380859375
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Beleza, pode me avisar amanhã então! 😉",
+          "probability": 0.85,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 1015.2998657226562
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Sem problemas! Combinado para amanhã cedo 😉.",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.048549177170732344,
+            "perplexity": 1437.3336181640625
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Ótimo! Conto com você amanhã.",
+          "probability": 0.7,
+          "metrics": {
+            "self_bleu": 0.0439891724758422,
+            "perplexity": 270.6376953125
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 4
+          }
+        },
+        {
+          "text": "Perfeito! Aguardo o contato de amanhã.",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.048549177170732344,
+            "perplexity": 1308.7333984375
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
+          }
+        },
+        {
+          "text": "Tudo bem, sem pressa! Amanhã é o dia.",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.03655552228545124,
+            "perplexity": 82.3151626586914
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 3
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Beleza, pode me avisar amanhã então! 😉\",\n      \"probability\": 0.85\n    },\n    {\n      \"text\": \"Sem problemas! Combinado para amanhã cedo 😉.\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Ótimo! Conto com você amanhã.\",\n      \"probability\": 0.70\n    },\n    {\n      \"text\": \"Perfeito! Aguardo o contato de amanhã.\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Tudo bem, sem pressa! Amanhã é o dia.\",\n      \"probability\": 0.60\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 285,
+            "completion_tokens": 193,
+            "total_tokens": 478
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.10663170163170163,
+        "self_bleu": 0.04369357562982888,
+        "distinct_1": 0.8064516129032258,
+        "distinct_2": 1.0,
+        "perplexity": 822.8639480590821
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:10.949343+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

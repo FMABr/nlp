@@ -1,0 +1,366 @@
+{
+  "id": "ff039f05ce7e45c29cdabfc05c1b9705",
+  "created_at": "2026-05-29T14:17:23.179412+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Combinado. Te aviso se tiver qualquer mudança.",
+    "category": "Confirmação",
+    "message_id": "7.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Beleza! 😉 Pode contar comigo, sem problemas. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.048549177170732344,
+            "perplexity": 111.96708679199219
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Beleza! 😉 Fico no aguardo. Qualquer coisa me avisa sim! 👍",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.3303164318013807,
+            "perplexity": 384.56201171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Beleza! Fico no aguardo. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.6065306597126334,
+            "perplexity": 470.30517578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Beleza! 😉 Valeu por avisar, pode me chamar se precisar de algo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04740604259878138,
+            "perplexity": 463.9794006347656
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Beleza! 😉 Combinado, pode me avisar sim. Fico no aguardo! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.16784459625186196,
+            "perplexity": 259.1369934082031
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Beleza! 😉 Pode contar comigo, sem problemas. 😉",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 13,
+            "total_tokens": 208
+          }
+        },
+        {
+          "text": "Beleza! 😉 Fico no aguardo. Qualquer coisa me avisa sim! 👍\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 20,
+            "total_tokens": 215
+          }
+        },
+        {
+          "text": "Beleza! Fico no aguardo. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 12,
+            "total_tokens": 207
+          }
+        },
+        {
+          "text": "Beleza! 😉 Valeu por avisar, pode me chamar se precisar de algo.\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 20,
+            "total_tokens": 215
+          }
+        },
+        {
+          "text": "Beleza! 😉 Combinado, pode me avisar sim. Fico no aguardo! 😊 \n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 195,
+            "completion_tokens": 23,
+            "total_tokens": 218
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.2291147741147741,
+        "self_bleu": 0.24012938150707797,
+        "distinct_1": 0.5897435897435898,
+        "distinct_2": 0.8235294117647058,
+        "perplexity": 337.99013366699216
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Beleza, pode deixar! 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.0814136751754278,
+            "perplexity": 888.561767578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ótimo, valeu pela confirmação!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 3736.481689453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Combinado! Fico à disposição.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 435.83795166015625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Perfeito! Entendi, sem problemas.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.16990442448471224,
+            "perplexity": 828.0285034179688
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! 😉 Pode avisar sim.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.12574334296829354,
+            "perplexity": 2040.5828857421875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Beleza, pode deixar! 😉\", \"Ótimo, valeu pela confirmação!\", \"Combinado! Fico à disposição.\", \"Perfeito! Entendi, sem problemas.\", \"Sem problemas! 😉 Pode avisar sim.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 227,
+            "completion_tokens": 51,
+            "total_tokens": 278
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.04285714285714286,
+        "self_bleu": 0.07541228852568671,
+        "distinct_1": 0.85,
+        "distinct_2": 0.9333333333333333,
+        "perplexity": 1585.8985595703125
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Beleza! Combinado, pode me avisar sim. 😉",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.05372849659117709,
+            "perplexity": 692.517333984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Perfeito! Fico no aguardo das novidades. Valeu!",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 686.7926635742188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ótimo! Pode deixar, te aviso qualquer coisa. 👍",
+          "probability": 0.8,
+          "metrics": {
+            "self_bleu": 0.07730551756939454,
+            "perplexity": 689.7454223632812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Combinado! Sem problemas, avisarei se precisar de algo.",
+          "probability": 0.55,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 231.187744140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Show! Te aviso sim, sem complicação. 😊",
+          "probability": 0.7,
+          "metrics": {
+            "self_bleu": 0.10266900960803409,
+            "perplexity": 852.1488647460938
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Beleza! Combinado, pode me avisar sim. 😉\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Perfeito! Fico no aguardo das novidades. Valeu!\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Ótimo! Pode deixar, te aviso qualquer coisa. 👍\",\n      \"probability\": 0.80\n    },\n    {\n      \"text\": \"Combinado! Sem problemas, avisarei se precisar de algo.\",\n      \"probability\": 0.55\n    },\n    {\n      \"text\": \"Show! Te aviso sim, sem complicação. 😊\",\n      \"probability\": 0.70\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 284,
+            "completion_tokens": 196,
+            "total_tokens": 480
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.050990675990675985,
+        "self_bleu": 0.05334693338974876,
+        "distinct_1": 0.8235294117647058,
+        "distinct_2": 0.9655172413793104,
+        "perplexity": 630.4784057617187
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:28.805509+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+# Python virtual environment (managed locally via uv)
+.venv/
+
+# Environment / secrets
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Generated results (keep the directory, ignore its contents)
+results/*
+!results/.gitkeep
+
+
+# Results chosen for evaluation
+!results/run_20260529T140511Z_gemma-3n-e4b-it
+!results/run_20260529T145424Z_nemotron-mini-4b-instruct
+!results/run_20260529T150418Z_llama-3.1-8b-instruct
+!summary.md
+!summary.json

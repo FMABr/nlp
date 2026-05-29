@@ -1,0 +1,366 @@
+{
+  "id": "8d1358a9bc5144d6855c7581703617c6",
+  "created_at": "2026-05-29T14:10:51.847886+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Muito obrigado pela ajuda hoje, salvou minha vida!",
+    "category": "Agradecimento",
+    "message_id": "4.1",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "De nada! Fico feliz em ajudar, que bom que consegui! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5954165059120786,
+            "perplexity": 336.3359375
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Que bom que pude ajudar! Fico feliz em ter sido útil. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.3672056269893592,
+            "perplexity": 262.65911865234375
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "De nada! Fico feliz em ajudar. 😉 Qualquer coisa, é só chamar! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5193071778680676,
+            "perplexity": 147.02294921875
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
+          }
+        },
+        {
+          "text": "De nada! Fico feliz em ajudar, fico contente que deu tudo certo! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.45384078730076133,
+            "perplexity": 217.7570343017578
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 5
+          }
+        },
+        {
+          "text": "De nada! Fico feliz em ter ajudado. 😊 Qualquer coisa, me avise!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5193071778680676,
+            "perplexity": 343.64056396484375
+          },
+          "manual": {
+            "usefulness": 5,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 5
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "De nada! Fico feliz em ajudar, que bom que consegui! 😊",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 17,
+            "total_tokens": 213
+          }
+        },
+        {
+          "text": "Que bom que pude ajudar! Fico feliz em ter sido útil. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 17,
+            "total_tokens": 213
+          }
+        },
+        {
+          "text": "De nada! Fico feliz em ajudar. 😉 Qualquer coisa, é só chamar! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 20,
+            "total_tokens": 216
+          }
+        },
+        {
+          "text": "De nada! Fico feliz em ajudar, fico contente que deu tudo certo! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 20,
+            "total_tokens": 216
+          }
+        },
+        {
+          "text": "De nada! Fico feliz em ter ajudado. 😊 Qualquer coisa, me avise!\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 21,
+            "total_tokens": 217
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.36807773109243697,
+        "self_bleu": 0.4910154551876668,
+        "distinct_1": 0.45454545454545453,
+        "distinct_2": 0.58,
+        "perplexity": 261.4831207275391
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Que bom que pude ajudar! Fico feliz em ter sido útil.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.16306686105372709,
+            "perplexity": 272.4691467285156
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 3,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "De nada! Sempre que precisar, é só chamar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.1477219991186121,
+            "perplexity": 282.963134765625
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 3,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Não foi nada! 😊 Fico feliz que tenha resolvido.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.07386099955930606,
+            "perplexity": 671.6378784179688
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 3,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Fico feliz em ajudar! Conte comigo sempre que precisar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.20744432576282615,
+            "perplexity": 890.1868896484375
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 3,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Que bom que deu tudo certo! Foi um prazer ajudar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.1186840521952098,
+            "perplexity": 507.860107421875
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 3,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Que bom que pude ajudar! Fico feliz em ter sido útil.\", \"De nada! Sempre que precisar, é só chamar.\", \"Não foi nada! 😊 Fico feliz que tenha resolvido.\", \"Fico feliz em ajudar! Conte comigo sempre que precisar.\", \"Que bom que deu tudo certo! Foi um prazer ajudar.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 228,
+            "completion_tokens": 69,
+            "total_tokens": 297
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.16957282913165267,
+        "self_bleu": 0.14215564753793625,
+        "distinct_1": 0.6086956521739131,
+        "distinct_2": 0.8292682926829268,
+        "perplexity": 525.0234313964844
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Que bom que pude ajudar! Fico feliz em ter sido útil. 😊",
+          "probability": 0.85,
+          "metrics": {
+            "self_bleu": 0.07641166194509465,
+            "perplexity": 262.65911865234375
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Não precisa agradecer! Fico feliz que deu tudo certo. 😉",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.11868405219520975,
+            "perplexity": 411.34588623046875
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 5
+          }
+        },
+        {
+          "text": "De nada! Sempre que precisar, pode contar comigo. 😉",
+          "probability": 0.7,
+          "metrics": {
+            "self_bleu": 0.024512401940754224,
+            "perplexity": 304.1693420410156
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 5
+          }
+        },
+        {
+          "text": "Que bom! Me alegro em saber que consegui ajudar. 😊",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.06376715693797415,
+            "perplexity": 444.50933837890625
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 4
+          }
+        },
+        {
+          "text": "Sem problemas! Fico feliz que a ajuda tenha sido útil. 😊",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.13134549472120793,
+            "perplexity": 268.6321105957031
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 3
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Que bom que pude ajudar! Fico feliz em ter sido útil. 😊\",\n      \"probability\": 0.85\n    },\n    {\n      \"text\": \"Não precisa agradecer! Fico feliz que deu tudo certo. 😉\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"De nada! Sempre que precisar, pode contar comigo. 😉\",\n      \"probability\": 0.70\n    },\n    {\n      \"text\": \"Que bom! Me alegro em saber que consegui ajudar. 😊\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Sem problemas! Fico feliz que a ajuda tenha sido útil. 😊\",\n      \"probability\": 0.60\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 285,
+            "completion_tokens": 201,
+            "total_tokens": 486
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.13621848739495798,
+        "self_bleu": 0.08294415354804814,
+        "distinct_1": 0.6808510638297872,
+        "distinct_2": 0.8809523809523809,
+        "perplexity": 338.2631591796875
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:13.949335+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

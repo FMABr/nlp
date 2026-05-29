@@ -1,0 +1,366 @@
+{
+  "id": "5ef0ea42c3fd417b8b28370fd6f694ac",
+  "created_at": "2026-05-29T14:59:11.481902+00:00",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-mini-4b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Tamo organizando um churrasco pro feriadão, topa?",
+    "category": "Convite",
+    "message_id": "5.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Sim, pode!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 4118.38134765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, pode!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 4118.38134765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, pode!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 4118.38134765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, pode!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 4118.38134765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, pode!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 4118.38134765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Sim, pode!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 197,
+            "completion_tokens": 4,
+            "total_tokens": 201
+          }
+        },
+        {
+          "text": "Sim, pode!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 197,
+            "completion_tokens": 4,
+            "total_tokens": 201
+          }
+        },
+        {
+          "text": "Sim, pode!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 197,
+            "completion_tokens": 4,
+            "total_tokens": 201
+          }
+        },
+        {
+          "text": "Sim, pode!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 197,
+            "completion_tokens": 4,
+            "total_tokens": 201
+          }
+        },
+        {
+          "text": "Sim, pode!",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 197,
+            "completion_tokens": 4,
+            "total_tokens": 201
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 1.0,
+        "self_bleu": 0.316227766016838,
+        "distinct_1": 0.2,
+        "distinct_2": 0.2,
+        "perplexity": 4118.38134765625
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sim, ótimo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 2972.07177734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pode contar comigo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 10391.60546875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Absolutamente!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 284.527587890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Em breve, data certa?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1127.84521484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Quando e onde?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 547.74951171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sim, ótimo!\", \"Pode contar comigo!\", \"Absolutamente!\", \"Em breve, data certa?\", \"Quando e onde?\"]",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 233,
+            "completion_tokens": 28,
+            "total_tokens": 261
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.0,
+        "self_bleu": 0.0,
+        "distinct_1": 1.0,
+        "distinct_2": 1.0,
+        "perplexity": 3064.759912109375
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Ano por ano é a marra!",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1726.4163818359375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "E aí, vai rolar também no meu?",
+          "probability": 0.3,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 407.4690246582031
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Chegou o mês dos churrascos, né?",
+          "probability": 0.1,
+          "metrics": {
+            "self_bleu": 0.048549177170732344,
+            "perplexity": 575.1632080078125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Quem vai trazer o mais bacana?",
+          "probability": 0.0,
+          "metrics": {
+            "self_bleu": 0.048549177170732344,
+            "perplexity": 204.77674865722656
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vai ser quinquinha, né?",
+          "probability": 0.1,
+          "metrics": {
+            "self_bleu": 0.05795053470733952,
+            "perplexity": 1236.4886474609375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Ano por ano é a marra!\",\n      \"probability\": 0.6\n    },\n    {\n      \"text\": \"E aí, vai rolar também no meu?\",\n      \"probability\": 0.3\n    },\n    {\n      \"text\": \"Chegou o mês dos churrascos, né?\",\n      \"probability\": 0.1\n    },\n    {\n      \"text\": \"Quem vai trazer o mais bacana?\",\n      \"probability\": 0.0\n    },\n    {\n      \"text\": \"Vai ser quinquinha, né?\",\n      \"probability\": 0.1\n    }\n  ]\n}",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 291,
+            "completion_tokens": 170,
+            "total_tokens": 461
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.04964646464646466,
+        "self_bleu": 0.03761610644578846,
+        "distinct_1": 0.8275862068965517,
+        "distinct_2": 1.0,
+        "perplexity": 830.0628021240234
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:09.162446+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

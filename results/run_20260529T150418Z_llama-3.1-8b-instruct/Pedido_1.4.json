@@ -1,0 +1,366 @@
+{
+  "id": "7acf155f77614394b347115b2bf7a892",
+  "created_at": "2026-05-29T15:05:15.413921+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Recebe lá por mim? Estou atendendo em reunião",
+    "category": "Pedido",
+    "message_id": "1.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Não pode chegar agora, a reunião só termina às 5.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.02984745896009824,
+            "perplexity": 330.31695556640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estive ocupado com a aula, vou lá logo que sair.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.02984745896009824,
+            "perplexity": 701.4296264648438
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou ocupado agora, vou atendê-lo assim que acordar da reunião, compulsivamente",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.024526890693591246,
+            "perplexity": 233.2647705078125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou atendendo eu também, pode ligar um minutinho quando eu souber que acabou.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.021972813874997166,
+            "perplexity": 807.9490356445312
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Essa é minha primeira oportunidade para seguir o cronograma, espero que você também comece à noite.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.014628063653657535,
+            "perplexity": 70.983154296875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Não pode chegar agora, a reunião só termina às 5.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 247,
+            "completion_tokens": 18,
+            "total_tokens": 265
+          }
+        },
+        {
+          "text": "Estive ocupado com a aula, vou lá logo que sair.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 247,
+            "completion_tokens": 17,
+            "total_tokens": 264
+          }
+        },
+        {
+          "text": "Estou ocupado agora, vou atendê-lo assim que acordar da reunião, compulsivamente",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 247,
+            "completion_tokens": 24,
+            "total_tokens": 271
+          }
+        },
+        {
+          "text": "Estou atendendo eu também, pode ligar um minutinho quando eu souber que acabou.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 247,
+            "completion_tokens": 23,
+            "total_tokens": 270
+          }
+        },
+        {
+          "text": "Essa é minha primeira oportunidade para seguir o cronograma, espero que você também comece à noite.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 247,
+            "completion_tokens": 26,
+            "total_tokens": 273
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.0650633615896774,
+        "self_bleu": 0.024164537228488485,
+        "distinct_1": 0.8032786885245902,
+        "distinct_2": 1.0,
+        "perplexity": 428.78870849609376
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sim, vou providenciar isso assim que eu sair da reunião.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.025098621243978974,
+            "perplexity": 745.30810546875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ei, rebate amanhã não? Estou ligado.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 1998.755126953125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou vendo, vou ver o que posso fazer.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03655552228545124,
+            "perplexity": 92.44644165039062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Até que dê certo, espero por você.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 195.14002990722656
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sai daqui agora, a valorizar...",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1692.82177734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sim, vou providenciar isso assim que eu sair da reunião.\", \"Ei, rebate amanhã não? Estou ligado.\", \"Estou vendo, vou ver o que posso fazer.\", \"Até que dê certo, espero por você.\", \"Sai daqui agora, a valorizar...\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 288,
+            "completion_tokens": 73,
+            "total_tokens": 361
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.03358516483516483,
+        "self_bleu": 0.027102123151190916,
+        "distinct_1": 0.8888888888888888,
+        "distinct_2": 1.0,
+        "perplexity": 944.8942962646485
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Como assim?",
+          "probability": 0.2,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 14306.1015625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Não, estou ocupado também.",
+          "probability": 0.3,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1340.5045166015625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, você pode vir agora!",
+          "probability": 0.1,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 629.561767578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Qual é o seu nome?",
+          "probability": 0.05,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 36.5355110168457
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vamos falar depois!",
+          "probability": 0.4,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 2603.316650390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n    \"responses\": [\n        {\"text\": \"Como assim?\", \"probability\": 0.2},\n        {\"text\": \"Não, estou ocupado também.\", \"probability\": 0.3},\n        {\"text\": \"Sim, você pode vir agora!\", \"probability\": 0.1},\n        {\"text\": \"Qual é o seu nome?\", \"probability\": 0.05},\n        {\"text\": \"Vamos falar depois!\", \"probability\": 0.4}\n    ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 349,
+            "completion_tokens": 105,
+            "total_tokens": 454
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.0,
+        "self_bleu": 0.0,
+        "distinct_1": 1.0,
+        "distinct_2": 1.0,
+        "perplexity": 3783.2040016174315
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:15:01.214435+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

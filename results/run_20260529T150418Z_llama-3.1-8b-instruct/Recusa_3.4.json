@@ -1,0 +1,366 @@
+{
+  "id": "eb7f4470c68349c8a5e6741c5f19c483",
+  "created_at": "2026-05-29T15:07:07.850479+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Não tenho disponibilidade, mas se precisar consigo indicar alguém",
+    "category": "Recusa",
+    "message_id": "3.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Pode perguntar de novo mais adiante, estou bem ocupado agora mesmo",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 830.58935546875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou considerar outras opções, obrigado pela simpatia!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.034052233956373766,
+            "perplexity": 1650.5313720703125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pois não, obrigado, já tomarei as medidas necessárias.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 375.4174499511719
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo, obrigado, mas vou salvar essa preferência para caso eu precise no futuro!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.020448007360218394,
+            "perplexity": 524.8787841796875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Lamento não ser possível, vou ver quem está disponível e volto para você.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.020448007360218394,
+            "perplexity": 275.867919921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Pode perguntar de novo mais adiante, estou bem ocupado agora mesmo",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 20,
+            "total_tokens": 268
+          }
+        },
+        {
+          "text": "Vou considerar outras opções, obrigado pela simpatia!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 16,
+            "total_tokens": 264
+          }
+        },
+        {
+          "text": "Pois não, obrigado, já tomarei as medidas necessárias.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 18,
+            "total_tokens": 266
+          }
+        },
+        {
+          "text": "Entendo, obrigado, mas vou salvar essa preferência para caso eu precise no futuro!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 20,
+            "total_tokens": 268
+          }
+        },
+        {
+          "text": "Lamento não ser possível, vou ver quem está disponível e volto para você.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 248,
+            "completion_tokens": 19,
+            "total_tokens": 267
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.04185045948203845,
+        "self_bleu": 0.021595978371389726,
+        "distinct_1": 0.8846153846153846,
+        "distinct_2": 1.0,
+        "perplexity": 731.4569763183594
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Que tal você perguntar para outras pessoas da equipe?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03155984539112946,
+            "perplexity": 456.0519714355469
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem, tentei contatá-lo, mas você não respondeu.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.028517539529041507,
+            "perplexity": 60.332252502441406
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo, significaria muito para mim se você contribuísse.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03226013518927287,
+            "perplexity": 414.30889892578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Obrigado, mas acho que eu consigo chegar a um acordo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.02777619034011792,
+            "perplexity": 81.32144927978516
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Fico com a dúvida, se puder me dar uma pista.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.025098621243978974,
+            "perplexity": 338.2962951660156
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Que tal você perguntar para outras pessoas da equipe?\", \n\"Tudo bem, tentei contatá-lo, mas você não respondeu.\",\n\"Entendo, significaria muito para mim se você contribuísse.\",\n\"Obrigado, mas acho que eu consigo chegar a um acordo.\",\n\"Fico com a dúvida, se puder me dar uma pista.\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 289,
+            "completion_tokens": 85,
+            "total_tokens": 374
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.04772230822153424,
+        "self_bleu": 0.029042466338708144,
+        "distinct_1": 0.8478260869565217,
+        "distinct_2": 1.0,
+        "perplexity": 270.0621734619141
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Muito obrigado pela ajuda, eu farei isso",
+          "probability": 0.38,
+          "metrics": {
+            "self_bleu": 0.043472087194499145,
+            "perplexity": 377.358642578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ok, entendi, vou procurar outra pessoa então",
+          "probability": 0.53,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 554.0225830078125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Já sabia que você não estava disponível",
+          "probability": 0.21,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 329.76519775390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Não se preocupe, eu vou resolver isso",
+          "probability": 0.45,
+          "metrics": {
+            "self_bleu": 0.046713797772820004,
+            "perplexity": 49.13151931762695
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Obrigado pelo conselho, vou tentar ligar para ele",
+          "probability": 0.42,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 239.28799438476562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Muito obrigado pela ajuda, eu farei isso\",\n      \"probability\": 0.38\n    },\n    {\n      \"text\": \"Ok, entendi, vou procurar outra pessoa então\",\n      \"probability\": 0.53\n    },\n    {\n      \"text\": \"Já sabia que você não estava disponível\",\n      \"probability\": 0.21\n    },\n    {\n      \"text\": \"Não se preocupe, eu vou resolver isso\",\n      \"probability\": 0.45\n    },\n    {\n      \"text\": \"Obrigado pelo conselho, vou tentar ligar para ele\",\n      \"probability\": 0.42\n    }\n  ]\n}\n```",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 350,
+            "completion_tokens": 166,
+            "total_tokens": 516
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.053479853479853456,
+        "self_bleu": 0.03785616290154667,
+        "distinct_1": 0.8333333333333334,
+        "distinct_2": 1.0,
+        "perplexity": 309.91318740844724
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:15:06.077564+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

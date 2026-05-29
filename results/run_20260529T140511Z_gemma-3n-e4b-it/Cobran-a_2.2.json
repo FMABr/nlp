@@ -1,0 +1,366 @@
+{
+  "id": "bb1055dcaa2b4ceebdca9817cf792c72",
+  "created_at": "2026-05-29T14:07:47.553622+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Viu minha mensagem de ontem? Preciso da sua confirmação",
+    "category": "Cobrança",
+    "message_id": "2.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Ah, desculpa! Esqueci completamente. Já confirmei agora mesmo! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 704.117919921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ah, desculpa! Esqueci completamente. Já confirmei agora mesmo! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 704.117919921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ah, desculpa! Esqueci completamente. Já confirmei agora mesmo! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 704.117919921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ah, desculpa! Esqueci completamente. Já confirmei agora mesmo! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 704.117919921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ah, desculpa! Esqueci completamente. Já confirmei agora mesmo! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 704.117919921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Ah, desculpa! Esqueci completamente. Já confirmei agora mesmo! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 18,
+            "total_tokens": 216
+          }
+        },
+        {
+          "text": "Ah, desculpa! Esqueci completamente. Já confirmei agora mesmo! 😊",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 17,
+            "total_tokens": 215
+          }
+        },
+        {
+          "text": "Ah, desculpa! Esqueci completamente. Já confirmei agora mesmo! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 18,
+            "total_tokens": 216
+          }
+        },
+        {
+          "text": "Ah, desculpa! Esqueci completamente. Já confirmei agora mesmo! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 18,
+            "total_tokens": 216
+          }
+        },
+        {
+          "text": "Ah, desculpa! Esqueci completamente. Já confirmei agora mesmo! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 18,
+            "total_tokens": 216
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 1.0,
+        "self_bleu": 1.0,
+        "distinct_1": 0.2,
+        "distinct_2": 0.2,
+        "perplexity": 704.117919921875
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Ah, que pena! Desculpa, não vi ontem. Já confirmo agora mesmo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.02950234363196405,
+            "perplexity": 526.8215942382812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Desculpa a demora! Confirmo sim, pode deixar que já mando.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.056122223243057295,
+            "perplexity": 1294.741943359375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ops, mil desculpas! Esqueci totalmente. Confirmo sim, rapidinho.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05183741882011645,
+            "perplexity": 913.1343994140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, vi agora! Confirmo! Me avisa se precisar de algo mais.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.026658376817028855,
+            "perplexity": 412.0217590332031
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Desculpa! Estava ocupado. Confirmo sim, tudo certo por aqui.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.056122223243057295,
+            "perplexity": 639.1592407226562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Ah, que pena! Desculpa, não vi ontem. Já confirmo agora mesmo!\", \"Desculpa a demora! Confirmo sim, pode deixar que já mando.\", \"Ops, mil desculpas! Esqueci totalmente. Confirmo sim, rapidinho.\", \"Sim, vi agora! Confirmo! Me avisa se precisar de algo mais.\", \"Desculpa! Estava ocupado. Confirmo sim, tudo certo por aqui.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 230,
+            "completion_tokens": 96,
+            "total_tokens": 326
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.13397101823185417,
+        "self_bleu": 0.04404851715104479,
+        "distinct_1": 0.7346938775510204,
+        "distinct_2": 0.9545454545454546,
+        "perplexity": 757.1757873535156
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Ah, desculpa! Acabei não vendo ontem. Já confirmo agora mesmo!",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.02777619034011792,
+            "perplexity": 643.2317504882812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, vi! Confirmo aqui, tudo certo.",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.041095991233501536,
+            "perplexity": 605.2141723632812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Me desculpa a demora! Confirmo sim, pode enviar.",
+          "probability": 0.55,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 1721.839599609375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, peguei! Confirmação enviada.",
+          "probability": 0.5,
+          "metrics": {
+            "self_bleu": 0.04873039689743777,
+            "perplexity": 1276.656005859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ops, desculpa! Já confirmei, pode contar comigo.",
+          "probability": 0.45,
+          "metrics": {
+            "self_bleu": 0.043472087194499145,
+            "perplexity": 2257.588623046875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Ah, desculpa! Acabei não vendo ontem. Já confirmo agora mesmo!\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Sim, vi! Confirmo aqui, tudo certo.\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Me desculpa a demora! Confirmo sim, pode enviar.\",\n      \"probability\": 0.55\n    },\n    {\n      \"text\": \"Sim, peguei! Confirmação enviada.\",\n      \"probability\": 0.50\n    },\n    {\n      \"text\": \"Ops, desculpa! Já confirmei, pode contar comigo.\",\n      \"probability\": 0.45\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 287,
+            "completion_tokens": 195,
+            "total_tokens": 482
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.08475330225330226,
+        "self_bleu": 0.04007122615112153,
+        "distinct_1": 0.7714285714285715,
+        "distinct_2": 1.0,
+        "perplexity": 1300.9060302734374
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:20.720666+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

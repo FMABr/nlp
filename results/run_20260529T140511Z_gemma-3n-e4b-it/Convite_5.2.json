@@ -1,0 +1,366 @@
+{
+  "id": "3fbc6724e7af428482442ba5773e98c3",
+  "created_at": "2026-05-29T14:13:00.217922+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Vou passar lá no mercado, quer ir comigo?",
+    "category": "Convite",
+    "message_id": "5.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Claro, podemos ir juntos! 😉 Me fala qual horário você pretende ir.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04740604259878138,
+            "perplexity": 684.9536743164062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro! Pode me avisar quando estiver saindo. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.8067207857557418,
+            "perplexity": 637.559326171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro! Pode ser, me avisa qual horário e a gente combina. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.4172261448611506,
+            "perplexity": 898.0178833007812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro! Pode me avisar quando estiver pronto(a). 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.7071067811865475,
+            "perplexity": 586.0747680664062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, pode ser! 😉 Me avisa quando estiver saindo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.691441569283882,
+            "perplexity": 880.9287719726562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Claro, podemos ir juntos! 😉 Me fala qual horário você pretende ir.\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 18,
+            "total_tokens": 214
+          }
+        },
+        {
+          "text": "Claro! Pode me avisar quando estiver saindo. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 15,
+            "total_tokens": 211
+          }
+        },
+        {
+          "text": "Claro! Pode ser, me avisa qual horário e a gente combina. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 19,
+            "total_tokens": 215
+          }
+        },
+        {
+          "text": "Claro! Pode me avisar quando estiver pronto(a). 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 16,
+            "total_tokens": 212
+          }
+        },
+        {
+          "text": "Claro, pode ser! 😉 Me avisa quando estiver saindo.\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 196,
+            "completion_tokens": 17,
+            "total_tokens": 213
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.3230315762668704,
+        "self_bleu": 0.5339802647372206,
+        "distinct_1": 0.4888888888888889,
+        "distinct_2": 0.675,
+        "perplexity": 737.506884765625
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Claro, pode ser! 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.24028114141347542,
+            "perplexity": 461.2948913574219
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Boa, combinado! Me avisa quando chegar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 3311.084228515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pode ser, fechado! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.24028114141347542,
+            "perplexity": 1073.1407470703125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Beleza, vamos lá!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 987.8121337890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Valeu! Combinado, te encontro lá.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05231223689135342,
+            "perplexity": 1223.94580078125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Claro, pode ser! 😉\", \"Boa, combinado! Me avisa quando chegar.\", \"Pode ser, fechado! 😊\", \"Beleza, vamos lá! \", \"Valeu! Combinado, te encontro lá.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 228,
+            "completion_tokens": 51,
+            "total_tokens": 279
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.07428571428571429,
+        "self_bleu": 0.1374642570822881,
+        "distinct_1": 0.8,
+        "distinct_2": 0.9333333333333333,
+        "perplexity": 1411.4555603027343
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Boa! Pode me avisar quando chegar, talvez eu te encontre por lá 😉.",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.024088562704853513,
+            "perplexity": 476.4783935546875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ótimo, aceito! Que horas mais ou menos você vai passar?",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.021105340631872645,
+            "perplexity": 226.98789978027344
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Combinado! Me avisa pra eu ir junto, tô precisando de algumas coisas.",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.02547055398169822,
+            "perplexity": 290.5306396484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Beleza! Pode ser, estou precisando fazer algumas compras também.",
+          "probability": 0.55,
+          "metrics": {
+            "self_bleu": 0.028240990488565418,
+            "perplexity": 371.1732482910156
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que bom! Podemos ir sim, me fala o endereço do mercado, por favor.",
+          "probability": 0.5,
+          "metrics": {
+            "self_bleu": 0.021972813874997166,
+            "perplexity": 476.31890869140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Boa! Pode me avisar quando chegar, talvez eu te encontre por lá 😉.\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Ótimo, aceito! Que horas mais ou menos você vai passar?\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Combinado! Me avisa pra eu ir junto, tô precisando de algumas coisas.\",\n      \"probability\": 0.60\n    },\n    {\n      \"text\": \"Beleza! Pode ser, estou precisando fazer algumas compras também.\",\n      \"probability\": 0.55\n    },\n    {\n      \"text\": \"Que bom! Podemos ir sim, me fala o endereço do mercado, por favor.\",\n      \"probability\": 0.50\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 285,
+            "completion_tokens": 211,
+            "total_tokens": 496
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.04655398377366342,
+        "self_bleu": 0.02417565233639739,
+        "distinct_1": 0.8392857142857143,
+        "distinct_2": 1.0,
+        "perplexity": 368.2978179931641
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:31.590646+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

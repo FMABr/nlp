@@ -1,0 +1,366 @@
+{
+  "id": "647ff74e109143aaa20b7b946372b84d",
+  "created_at": "2026-05-29T15:10:28.247963+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Pode contar comigo, vou anotar na agenda",
+    "category": "Confirmação",
+    "message_id": "7.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Estou acomodado, agradeço demais por sua ajuda, me ajuda muito!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06104735835807846,
+            "perplexity": 211.3020477294922
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que legal, obrigado, quero muito contar com sua ajuda nisso, preciso muito!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.0428361950754725,
+            "perplexity": 1067.8499755859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Não é necessário, tchau, vou subir no trem agora mesmo",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.021105340631872645,
+            "perplexity": 449.8086853027344
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, por favor me atualize caso algo mudar, quero ficar no topo da sua agenda.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.018490708934754616,
+            "perplexity": 306.2161865234375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem, estou tranquilo, agradeço sua ajuda, vamos usar esse encontro para conversar mais sobre tudo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.030934588294313718,
+            "perplexity": 118.94540405273438
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Estou acomodado, agradeço demais por sua ajuda, me ajuda muito!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 243,
+            "completion_tokens": 23,
+            "total_tokens": 266
+          }
+        },
+        {
+          "text": "Que legal, obrigado, quero muito contar com sua ajuda nisso, preciso muito!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 243,
+            "completion_tokens": 23,
+            "total_tokens": 266
+          }
+        },
+        {
+          "text": "Não é necessário, tchau, vou subir no trem agora mesmo",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 243,
+            "completion_tokens": 16,
+            "total_tokens": 259
+          }
+        },
+        {
+          "text": "Claro, por favor me atualize caso algo mudar, quero ficar no topo da sua agenda.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 243,
+            "completion_tokens": 24,
+            "total_tokens": 267
+          }
+        },
+        {
+          "text": "Tudo bem, estou tranquilo, agradeço sua ajuda, vamos usar esse encontro para conversar mais sobre tudo!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 243,
+            "completion_tokens": 29,
+            "total_tokens": 272
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.076214382304646,
+        "self_bleu": 0.03488283825889839,
+        "distinct_1": 0.7619047619047619,
+        "distinct_2": 0.9655172413793104,
+        "perplexity": 430.8244598388672
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Vou marca-la com importância!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.036015288308423515,
+            "perplexity": 3186.84521484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Não precisa se preocupar, estou nas mãos!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 306.0375061035156
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Deixa comigo, sou um homem de palavra!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 664.2329711914062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou fazer em excesso, antes de amanhã!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 329.8798522949219
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pode ter certeza, é na minha lista!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 439.8588562011719
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Vou marca-la com importância!\", \"Não precisa se preocupar, estou nas mãos!\", \"Deixa comigo, sou um homem de palavra!\", \"Vou fazer em excesso, antes de amanhã!\", \"Pode ter certeza, é na minha lista!\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 284,
+            "completion_tokens": 62,
+            "total_tokens": 346
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.01678321678321678,
+        "self_bleu": 0.02166567931572258,
+        "distinct_1": 0.9393939393939394,
+        "distinct_2": 1.0,
+        "perplexity": 985.3708801269531
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Tudo bem, vamos planejar!",
+          "probability": 0.718,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 477.38238525390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Conte capricho!",
+          "probability": 0.279,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 3852.8740234375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Anote só a data e a hora!",
+          "probability": 0.563,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 467.1758117675781
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pode ser, confirmo!",
+          "probability": 0.328,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 2459.6904296875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Isso mesmo, vou anotar!",
+          "probability": 0.434,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1182.8275146484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Tudo bem, vamos planejar!\",\n      \"probability\": 0.718\n    },\n    {\n      \"text\": \"Conte capricho!\",\n      \"probability\": 0.279\n    },\n    {\n      \"text\": \"Anote só a data e a hora!\",\n      \"probability\": 0.563\n    },\n    {\n      \"text\": \"Pode ser, confirmo!\",\n      \"probability\": 0.328\n    },\n    {\n      \"text\": \"Isso mesmo, vou anotar!\",\n      \"probability\": 0.434\n    }\n  ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 345,
+            "completion_tokens": 139,
+            "total_tokens": 484
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.0,
+        "self_bleu": 0.0,
+        "distinct_1": 0.95,
+        "distinct_2": 1.0,
+        "perplexity": 1687.9900329589843
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:43.327117+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

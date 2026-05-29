@@ -1,0 +1,352 @@
+{
+  "id": "c5ae562702df4e839d6f9e60aaa3fa45",
+  "created_at": "2026-05-29T14:55:08.753667+00:00",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-mini-4b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Destranca o portão que to chegando em casa",
+    "category": "Pedido",
+    "message_id": "1.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "\"Portão aberto!\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 7599.0146484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Portão aberto!\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 7599.0146484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Portão aberto!\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 7599.0146484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Portão aberto!\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 7599.0146484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Portão aberto!\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.316227766016838,
+            "perplexity": 7599.0146484375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "\"Portão aberto!\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 5,
+            "total_tokens": 198
+          }
+        },
+        {
+          "text": "\"Portão aberto!\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 5,
+            "total_tokens": 198
+          }
+        },
+        {
+          "text": "\"Portão aberto!\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 5,
+            "total_tokens": 198
+          }
+        },
+        {
+          "text": "\"Portão aberto!\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 5,
+            "total_tokens": 198
+          }
+        },
+        {
+          "text": "\"Portão aberto!\"",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 193,
+            "completion_tokens": 5,
+            "total_tokens": 198
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 1.0,
+        "self_bleu": 0.316227766016838,
+        "distinct_1": 0.2,
+        "distinct_2": 0.2,
+        "perplexity": 7599.0146484375
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Achei o portão.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 787.9093627929688
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Chegando à casa.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 357.1056823730469
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Portão pronto?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.1495348781221221,
+            "perplexity": 6578.5439453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Finalmente!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 25391.310546875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Achei o portão.\", \"Chegando à casa.\", \"Portão pronto?\", \"Finalmente!\"]",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 229,
+            "completion_tokens": 25,
+            "total_tokens": 254
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.041666666666666664,
+        "self_bleu": 0.06578920369221801,
+        "distinct_1": 0.8888888888888888,
+        "distinct_2": 1.0,
+        "perplexity": 8278.717384338379
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Sim, amo minha casa!",
+          "probability": 0.5,
+          "metrics": {
+            "self_bleu": 0.04873039689743777,
+            "perplexity": 1981.84033203125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Agora que cheguei em casa, relaxe um pouco!",
+          "probability": 0.3,
+          "metrics": {
+            "self_bleu": 0.05873949094699214,
+            "perplexity": 228.37745666503906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Oi, não te esqueci de nada, não é?",
+          "probability": 0.1,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 128.03070068359375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Você está no caminho certo, vou aguardar lá em casa!",
+          "probability": 0.1,
+          "metrics": {
+            "self_bleu": 0.0446323613785333,
+            "perplexity": 160.1806182861328
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Aguardem vocês em casa, fiquem bem =)",
+          "probability": 0.0,
+          "metrics": {
+            "self_bleu": 0.08633400213704504,
+            "perplexity": 2695.066162109375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Sim, amo minha casa!\",\n      \"probability\": 0.5\n    },\n    {\n      \"text\": \"Agora que cheguei em casa, relaxe um pouco!\",\n      \"probability\": 0.3\n    },\n    {\n      \"text\": \"Oi, não te esqueci de nada, não é?\",\n      \"probability\": 0.1\n    },\n    {\n      \"text\": \"Você está no caminho certo, vou aguardar lá em casa!\",\n      \"probability\": 0.1\n    },\n    {\n      \"text\": \"Aguardem vocês em casa, fiquem bem =)\",\n      \"probability\": 0.0\n    }\n  ]\n}",
+          "model": "nvidia/nemotron-mini-4b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 287,
+            "completion_tokens": 180,
+            "total_tokens": 467
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.07134670884670885,
+        "self_bleu": 0.047687250272001644,
+        "distinct_1": 0.8333333333333334,
+        "distinct_2": 0.9354838709677419,
+        "perplexity": 1038.6990539550782
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:16.320424+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

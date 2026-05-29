@@ -1,0 +1,366 @@
+{
+  "id": "18b2a4f43ef4417a8440877c969a2256",
+  "created_at": "2026-05-29T14:15:42.418314+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Me explica melhor o que você precisa, quero ter certeza antes de começar",
+    "category": "Esclarecimento",
+    "message_id": "6.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Claro! Preciso daquele relatório até sexta. Você consegue me ajudar com isso? 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.9457416090031758,
+            "perplexity": 302.5528564453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Preciso daquele relatório até sexta. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.30096441267171586,
+            "perplexity": 899.2614135742188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro! Preciso que você revise o relatório até sexta. Posso te mandar o link? 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5956403592718089,
+            "perplexity": 271.5052490234375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ah, claro! Preciso que você revise o relatório até sexta, se possível. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.7292571723872933,
+            "perplexity": 242.53338623046875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ah, beleza! Preciso daquele relatório até sexta, você consegue me ajudar com isso? 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.842362674378975,
+            "perplexity": 419.61859130859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Claro! Preciso daquele relatório até sexta. Você consegue me ajudar com isso? 😊",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 20,
+            "total_tokens": 219
+          }
+        },
+        {
+          "text": "Sem problemas! Preciso daquele relatório até sexta. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 14,
+            "total_tokens": 213
+          }
+        },
+        {
+          "text": "Claro! Preciso que você revise o relatório até sexta. Posso te mandar o link? 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 23,
+            "total_tokens": 222
+          }
+        },
+        {
+          "text": "Ah, claro! Preciso que você revise o relatório até sexta, se possível. 😉",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 19,
+            "total_tokens": 218
+          }
+        },
+        {
+          "text": "Ah, beleza! Preciso daquele relatório até sexta, você consegue me ajudar com isso? 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 22,
+            "total_tokens": 221
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.37583646616541355,
+        "self_bleu": 0.6827932455425938,
+        "distinct_1": 0.43103448275862066,
+        "distinct_2": 0.5283018867924528,
+        "perplexity": 427.09429931640625
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sem problemas! Pode perguntar o que quiser, estou à disposição para explicar direitinho.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.4089601472043678,
+            "perplexity": 416.0574035644531
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro! Detalhe o que não ficou claro, assim posso te ajudar da melhor forma.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03592143420342892,
+            "perplexity": 161.3394317626953
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Boa! Fico feliz que queira entender bem. Pode me dizer o que te preocupa?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03592143420342892,
+            "perplexity": 444.68634033203125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ótimo! Assim evitamos retrabalho. Pode detalhar suas dúvidas, por favor?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.02054901307230194,
+            "perplexity": 397.19598388671875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Pode perguntar o que precisar, estou aqui para esclarecer tudo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.41249148923121126,
+            "perplexity": 220.87509155273438
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sem problemas! Pode perguntar o que quiser, estou à disposição para explicar direitinho.\", \"Claro! Detalhe o que não ficou claro, assim posso te ajudar da melhor forma.\", \"Boa! Fico feliz que queira entender bem. Pode me dizer o que te preocupa?\", \"Ótimo! Assim evitamos retrabalho. Pode detalhar suas dúvidas, por favor?\", \"Sem problemas! Pode perguntar o que precisar, estou aqui para esclarecer tudo.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 231,
+            "completion_tokens": 102,
+            "total_tokens": 333
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.12220939759302932,
+        "self_bleu": 0.18276870358294778,
+        "distinct_1": 0.7142857142857143,
+        "distinct_2": 0.8793103448275862,
+        "perplexity": 328.0308502197266
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Ah, claro! Preciso que você revise o relatório até amanhã, por favor.",
+          "probability": 0.85,
+          "metrics": {
+            "self_bleu": 0.022416933501922302,
+            "perplexity": 148.77537536621094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Fico feliz que esteja querendo entender bem! É sobre a apresentação da semana.",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.021972813874997166,
+            "perplexity": 598.3857421875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ótimo! Queria sua ajuda com a parte de análise dos dados, se possível.",
+          "probability": 0.7,
+          "metrics": {
+            "self_bleu": 0.020448007360218394,
+            "perplexity": 133.33404541015625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Preciso da sua opinião sobre as novas peças do projeto.",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.024088562704853513,
+            "perplexity": 245.55465698242188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Valeu! Estou com algumas dúvidas sobre o novo software que implementamos.",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.02434178296655151,
+            "perplexity": 160.3942413330078
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Ah, claro! Preciso que você revise o relatório até amanhã, por favor.\",\n      \"probability\": 0.85\n    },\n    {\n      \"text\": \"Fico feliz que esteja querendo entender bem! É sobre a apresentação da semana.\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Ótimo! Queria sua ajuda com a parte de análise dos dados, se possível.\",\n      \"probability\": 0.70\n    },\n    {\n      \"text\": \"Sem problemas! Preciso da sua opinião sobre as novas peças do projeto.\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Valeu! Estou com algumas dúvidas sobre o novo software que implementamos.\",\n      \"probability\": 0.60\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 288,
+            "completion_tokens": 213,
+            "total_tokens": 501
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.05288481084133258,
+        "self_bleu": 0.022653620081708577,
+        "distinct_1": 0.8360655737704918,
+        "distinct_2": 1.0,
+        "perplexity": 257.2888122558594
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:39.917014+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

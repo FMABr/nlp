@@ -1,0 +1,366 @@
+{
+  "id": "4e43b11fe31644778da32d6380d6681a",
+  "created_at": "2026-05-29T14:19:08.452110+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Posso remarcar? Preciso fechar uma entrega que não posso deixar pra depois",
+    "category": "Adiamento",
+    "message_id": "8.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Sem problema! Pode sim. Me avisa qual dia seria melhor para você. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.8672378180697351,
+            "perplexity": 554.8228149414062
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 2
+          }
+        },
+        {
+          "text": "Sem problema! Qual seria o melhor dia e horário para você? 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06904573083274564,
+            "perplexity": 210.4993438720703
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 2
+          }
+        },
+        {
+          "text": "Sem problemas! Pode sim, me avisa qual dia seria melhor para você. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 527.0720825195312
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 2
+          }
+        },
+        {
+          "text": "Sem problemas! Pode sim, me avisa qual horário seria melhor para você. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.7510499815709779,
+            "perplexity": 584.6074829101562
+          },
+          "manual": {
+            "usefulness": 2,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 2
+          }
+        },
+        {
+          "text": "Sem problemas! Podemos remarcar. Qual dia seria melhor para você? 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.5261002868050687,
+            "perplexity": 290.34173583984375
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 2
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Sem problema! Pode sim. Me avisa qual dia seria melhor para você. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 202,
+            "completion_tokens": 19,
+            "total_tokens": 221
+          }
+        },
+        {
+          "text": "Sem problema! Qual seria o melhor dia e horário para você? 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 202,
+            "completion_tokens": 16,
+            "total_tokens": 218
+          }
+        },
+        {
+          "text": "Sem problemas! Pode sim, me avisa qual dia seria melhor para você. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 202,
+            "completion_tokens": 19,
+            "total_tokens": 221
+          }
+        },
+        {
+          "text": "Sem problemas! Pode sim, me avisa qual horário seria melhor para você. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 202,
+            "completion_tokens": 19,
+            "total_tokens": 221
+          }
+        },
+        {
+          "text": "Sem problemas! Podemos remarcar. Qual dia seria melhor para você? 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 202,
+            "completion_tokens": 17,
+            "total_tokens": 219
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.5819688644688645,
+        "self_bleu": 0.6426867634557054,
+        "distinct_1": 0.3157894736842105,
+        "distinct_2": 0.5,
+        "perplexity": 433.46869201660155
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sem problemas, podemos remarcar! Qual dia seria melhor para você?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.025098621243978974,
+            "perplexity": 196.0561065673828
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 2
+          }
+        },
+        {
+          "text": "Claro, sem descanso! Me diga qual data funciona.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 912.42236328125
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 4,
+            "faithfulness": 4,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Sem problema nenhum. Me avise quando puder.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 737.981689453125
+          },
+          "manual": {
+            "usefulness": 5,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 5
+          }
+        },
+        {
+          "text": "Pode sim! Aconteceu alguma emergência?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 4092.150390625
+          },
+          "manual": {
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 3,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Entendo completamente. Qual a nova data desejada?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 552.37841796875
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 2
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sem problemas, podemos remarcar! Qual dia seria melhor para você?\", \"Claro, sem descanso! Me diga qual data funciona.\", \"Sem problema nenhum. Me avise quando puder.\", \"Pode sim! Aconteceu alguma emergência?\", \"Entendo completamente. Qual a nova data desejada?\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 234,
+            "completion_tokens": 67,
+            "total_tokens": 301
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.05576923076923077,
+        "self_bleu": 0.02858860330282658,
+        "distinct_1": 0.8378378378378378,
+        "distinct_2": 1.0,
+        "perplexity": 1298.1977935791015
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Sem problemas, podemos remarcar. Qual seria um bom dia para você?",
+          "probability": 0.85,
+          "metrics": {
+            "self_bleu": 0.06484115071397646,
+            "perplexity": 125.37525177001953
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Claro, sem problemas! Me avise em qual dia seria melhor.",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.14287202148494,
+            "perplexity": 394.00933837890625
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Pode sim! Me diga qual data funciona melhor para você.",
+          "probability": 0.7,
+          "metrics": {
+            "self_bleu": 0.13747081017605653,
+            "perplexity": 730.1488037109375
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 3
+          }
+        },
+        {
+          "text": "Sem problemas! Entendo. Quando seria possível?",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.04905406857740215,
+            "perplexity": 745.9007568359375
+          },
+          "manual": {
+            "usefulness": 5,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 4
+          }
+        },
+        {
+          "text": "Sem problemas, vamos lá! Me diga qual dia seria o ideal.",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.17242221289766632,
+            "perplexity": 415.1663818359375
+          },
+          "manual": {
+            "usefulness": 3,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 2
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Sem problemas, podemos remarcar. Qual seria um bom dia para você?\",\n      \"probability\": 0.85\n    },\n    {\n      \"text\": \"Claro, sem problemas! Me avise em qual dia seria melhor.\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Pode sim! Me diga qual data funciona melhor para você.\",\n      \"probability\": 0.70\n    },\n    {\n      \"text\": \"Sem problemas! Entendo. Quando seria possível?\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Sem problemas, vamos lá! Me diga qual dia seria o ideal.\",\n      \"probability\": 0.60\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 291,
+            "completion_tokens": 195,
+            "total_tokens": 486
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.21757622279681105,
+        "self_bleu": 0.11333205277000828,
+        "distinct_1": 0.5833333333333334,
+        "distinct_2": 0.813953488372093,
+        "perplexity": 482.12010650634767
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:12.497458+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

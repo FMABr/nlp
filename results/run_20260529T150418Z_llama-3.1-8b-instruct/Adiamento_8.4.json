@@ -1,0 +1,366 @@
+{
+  "id": "b4c39a77ad404025a59d9fd3fa96c820",
+  "created_at": "2026-05-29T15:11:52.524066+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Posso remarcar? Preciso fechar uma entrega que não posso deixar pra depois",
+    "category": "Adiamento",
+    "message_id": "8.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Claro, remarcamos para quinta-feira. Quero garantir que eu possa concentrar nisso",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.09578464408619825,
+            "perplexity": 292.889892578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Mas eu tava com expectativa, podemos marcar outro horário para conversar sobre isso",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.021972813874997166,
+            "perplexity": 577.4869995117188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, remarcamos para o mais cedo possível. Qual dia está mais confortável pra você?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.07596458453655348,
+            "perplexity": 181.20791625976562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, posso remarcar? Preciso fazer isso daqui a pouco, aguardo sua resposta.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.020255986027125642,
+            "perplexity": 212.46737670898438
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, vamos marcar uma nova data que funcione melhor para você.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.025738301809738573,
+            "perplexity": 107.57413482666016
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Claro, remarcamos para quinta-feira. Quero garantir que eu possa concentrar nisso",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 250,
+            "completion_tokens": 25,
+            "total_tokens": 275
+          }
+        },
+        {
+          "text": "Mas eu tava com expectativa, podemos marcar outro horário para conversar sobre isso",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 250,
+            "completion_tokens": 20,
+            "total_tokens": 270
+          }
+        },
+        {
+          "text": "Claro, remarcamos para o mais cedo possível. Qual dia está mais confortável pra você?",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 250,
+            "completion_tokens": 23,
+            "total_tokens": 273
+          }
+        },
+        {
+          "text": "Claro, posso remarcar? Preciso fazer isso daqui a pouco, aguardo sua resposta.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 250,
+            "completion_tokens": 24,
+            "total_tokens": 274
+          }
+        },
+        {
+          "text": "Claro, vamos marcar uma nova data que funcione melhor para você.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 250,
+            "completion_tokens": 17,
+            "total_tokens": 267
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.08193525315264447,
+        "self_bleu": 0.047943266066922625,
+        "distinct_1": 0.7903225806451613,
+        "distinct_2": 0.9649122807017544,
+        "perplexity": 274.3252639770508
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Entendo, como pode remarcarmos isso?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 554.673095703125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que horas você pensa em remarcar?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 744.2749633789062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pouco tempo vou ter...",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 2029.78662109375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Uma entrega atrasada vai ser um problema",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 595.465087890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Esse dia eu estou muito apressado",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 236.41259765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Entendo, como pode remarcarmos isso?\", \"Que horas você pensa em remarcar?\", \"Pouco tempo vou ter...\", \"Uma entrega atrasada vai ser um problema\", \"Esse dia eu estou muito apressado\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 291,
+            "completion_tokens": 55,
+            "total_tokens": 346
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.0,
+        "self_bleu": 0.0,
+        "distinct_1": 1.0,
+        "distinct_2": 1.0,
+        "perplexity": 832.1224731445312
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Sim, vamos reagendar para um horário mais oportuno parece-me razoável",
+          "probability": 0.35,
+          "metrics": {
+            "self_bleu": 0.018850319022747353,
+            "perplexity": 508.4326477050781
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "O tempo estáิทยาศาสตรliga para fechar essa entrega, posso ouvir instruções",
+          "probability": 0.48,
+          "metrics": {
+            "self_bleu": 0.024808415001701823,
+            "perplexity": 141.8966064453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Mas por favor sem remarcarmos, vou embora imediatamente agora, é uma emergência",
+          "probability": 0.29,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 661.8724365234375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tentamos marcar outra data e hora que atenda às suas novas necessidades",
+          "probability": 0.22,
+          "metrics": {
+            "self_bleu": 0.017033186037639283,
+            "perplexity": 269.8855895996094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Posso refechar entrega quando formos ao escritório e resolver tudo lá",
+          "probability": 0.86,
+          "metrics": {
+            "self_bleu": 0.024808415001701823,
+            "perplexity": 1520.2398681640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Sim, vamos reagendar para um horário mais oportuno parece-me razoável\",\n      \"probability\": 0.35\n    },\n    {\n      \"text\": \"O tempo estáิทยาศาสตรliga para fechar essa entrega, posso ouvir instruções\",\n      \"probability\": 0.48\n    },\n    {\n      \"text\": \"Mas por favor sem remarcarmos, vou embora imediatamente agora, é uma emergência\",\n      \"probability\": 0.29\n    },\n    {\n      \"text\": \"Tentamos marcar outra data e hora que atenda às suas novas necessidades\",\n      \"probability\": 0.22\n    },\n    {\n      \"text\": \"Posso refechar entrega quando formos ao escritório e resolver tudo lá\",\n      \"probability\": 0.86\n    }\n  ]\n}\n```",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 352,
+            "completion_tokens": 202,
+            "total_tokens": 554
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.019307359307359308,
+        "self_bleu": 0.01710006701275806,
+        "distinct_1": 0.9298245614035088,
+        "distinct_2": 1.0,
+        "perplexity": 620.4654296875
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:27.806521+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

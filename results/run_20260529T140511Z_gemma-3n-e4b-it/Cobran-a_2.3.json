@@ -1,0 +1,366 @@
+{
+  "id": "8168ddf5b8024839b8f6f6d0d4bb9a97",
+  "created_at": "2026-05-29T14:08:14.328902+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Algum retorno? Já faz uma semana que te enviei o documento",
+    "category": "Cobrança",
+    "message_id": "2.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Oi! Desculpa a demora. Enviei agora mesmo, confere por favor! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.31239399369202553,
+            "perplexity": 435.7357177734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Oi! Desculpa a demora, estou te enviando agora mesmo. 😊\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.6606328636027614,
+            "perplexity": 463.3671875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "\"Oi! Desculpa a demora, estou te mandando agora mesmo. 😊\"",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.6606328636027614,
+            "perplexity": 471.82879638671875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, consegui! Já estou revisando e te envio em breve. Desculpa a demora! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.2891784933232572,
+            "perplexity": 418.4569091796875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, recebi! Estou revisando e te respondo até o final do dia. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.20624574461560563,
+            "perplexity": 249.84449768066406
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Oi! Desculpa a demora. Enviei agora mesmo, confere por favor! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 20,
+            "total_tokens": 219
+          }
+        },
+        {
+          "text": "\"Oi! Desculpa a demora, estou te enviando agora mesmo. 😊\"\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 19,
+            "total_tokens": 218
+          }
+        },
+        {
+          "text": "\"Oi! Desculpa a demora, estou te mandando agora mesmo. 😊\"\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 19,
+            "total_tokens": 218
+          }
+        },
+        {
+          "text": "Sim, consegui! Já estou revisando e te envio em breve. Desculpa a demora! 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 23,
+            "total_tokens": 222
+          }
+        },
+        {
+          "text": "Sim, recebi! Estou revisando e te respondo até o final do dia. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 199,
+            "completion_tokens": 21,
+            "total_tokens": 220
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.29218385329840435,
+        "self_bleu": 0.42581679176728227,
+        "distinct_1": 0.5471698113207547,
+        "distinct_2": 0.6875,
+        "perplexity": 407.84662170410155
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Oi, desculpa a demora! Estou te enviando agora mesmo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.037531192687516986,
+            "perplexity": 1184.184814453125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Perdão pela demora! Só estou finalizando alguns detalhes.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03655552228545124,
+            "perplexity": 1329.5711669921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Já estou enviando! Agradeço a paciência, viu?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08307018474412793,
+            "perplexity": 533.8961791992188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, já estou trabalhando nisso! Só mais um pouquinho.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.056122223243057295,
+            "perplexity": 226.07579040527344
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo! Já te mando agora, sem demora.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.046713797772820004,
+            "perplexity": 541.6603393554688
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Oi, desculpa a demora! Estou te enviando agora mesmo.\", \"Perdão pela demora! Só estou finalizando alguns detalhes.\", \"Já estou enviando! Agradeço a paciência, viu?\", \"Sim, já estou trabalhando nisso! Só mais um pouquinho.\", \"Entendo! Já te mando agora, sem demora.\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 231,
+            "completion_tokens": 71,
+            "total_tokens": 302
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.12163326869209219,
+        "self_bleu": 0.051998584146594695,
+        "distinct_1": 0.7,
+        "distinct_2": 0.9714285714285714,
+        "perplexity": 763.0776580810547
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Desculpe a demora! Estou te enviando agora mesmo. 😊",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.04153509237206396,
+            "perplexity": 863.427978515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, estou trabalhando nisso! Já está quase pronto, paciência. 😉",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.028517539529041507,
+            "perplexity": 336.0078125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Perdão pela demora! Envio agora. Qualquer coisa, me avise. 👍",
+          "probability": 0.55,
+          "metrics": {
+            "self_bleu": 0.028517539529041507,
+            "perplexity": 571.4102172851562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Entendo a ansiedade! Já estou finalizando e te mando já.",
+          "probability": 0.5,
+          "metrics": {
+            "self_bleu": 0.02984745896009824,
+            "perplexity": 1311.2763671875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Mil desculpas! Tive alguns imprevistos, mas já vai! 🙏",
+          "probability": 0.45,
+          "metrics": {
+            "self_bleu": 0.02777619034011792,
+            "perplexity": 285.386474609375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Desculpe a demora! Estou te enviando agora mesmo. 😊\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Sim, estou trabalhando nisso! Já está quase pronto, paciência. 😉\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"Perdão pela demora! Envio agora. Qualquer coisa, me avise. 👍\",\n      \"probability\": 0.55\n    },\n    {\n      \"text\": \"Entendo a ansiedade! Já estou finalizando e te mando já. \",\n      \"probability\": 0.50\n    },\n    {\n      \"text\": \"Mil desculpas! Tive alguns imprevistos, mas já vai! 🙏\",\n      \"probability\": 0.45\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 288,
+            "completion_tokens": 212,
+            "total_tokens": 500
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.06601190476190476,
+        "self_bleu": 0.03123876414607263,
+        "distinct_1": 0.7954545454545454,
+        "distinct_2": 1.0,
+        "perplexity": 673.5017700195312
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:22.193148+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

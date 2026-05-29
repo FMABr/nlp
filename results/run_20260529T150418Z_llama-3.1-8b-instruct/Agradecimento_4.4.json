@@ -1,0 +1,366 @@
+{
+  "id": "666e0ce7973c4555a487bf1c8eae691c",
+  "created_at": "2026-05-29T15:08:03.760323+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Obrigada por ter esperado, sei que não foi fácil.",
+    "category": "Agradecimento",
+    "message_id": "4.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Não foi problema, sempre tem alguém à qualquer hora para me ajudar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.0428361950754725,
+            "perplexity": 262.6700134277344
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Foi um prazer estar aqui para você e esperar a justa recompensa desse dia.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.021359012567909896,
+            "perplexity": 375.876708984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Não foi problemas, você merece um pouco de paciência na vida correta.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04740604259878138,
+            "perplexity": 189.28317260742188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Não me importa, você vale a pena ser tratada bem, é pelo menos que eu posso fazer por você.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.014400124446705301,
+            "perplexity": 64.11234283447266
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Agradeço a paciência, mas viemos em Specialty outros problemas começaram.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.02274122123480211,
+            "perplexity": 1081.5347900390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Não foi problema, sempre tem alguém à qualquer hora para me ajudar.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 18,
+            "total_tokens": 263
+          }
+        },
+        {
+          "text": "Foi um prazer estar aqui para você e esperar a justa recompensa desse dia.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 23,
+            "total_tokens": 268
+          }
+        },
+        {
+          "text": "Não foi problemas, você merece um pouco de paciência na vida correta.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 18,
+            "total_tokens": 263
+          }
+        },
+        {
+          "text": "Não me importa, você vale a pena ser tratada bem, é pelo menos que eu posso fazer por você.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 26,
+            "total_tokens": 271
+          }
+        },
+        {
+          "text": "Agradeço a paciência, mas viemos em Specialty outros problemas começaram.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 18,
+            "total_tokens": 263
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.06947163142815317,
+        "self_bleu": 0.029748519184734236,
+        "distinct_1": 0.7910447761194029,
+        "distinct_2": 0.9838709677419355,
+        "perplexity": 394.6954055786133
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "É de bom grado, o que lhe agentes sempre fazer.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.021105340631872645,
+            "perplexity": 147.3527374267578
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pode ter certeza, irei sempre me esforçar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 312.79864501953125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Foi apenas por ser algo muito importante.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 258.0206298828125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Agradeço também pelo tempo aguardado, senti-me valor.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 881.8941650390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Melhor também, me lamento porque custou minutos da vida!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.028517539529041507,
+            "perplexity": 1927.527587890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"É de bom grado, o que lhe agentes sempre fazer.\", \"Pode ter certeza, irei sempre me esforçar.\", \"Foi apenas por ser algo muito importante.\", \"Agradeço também pelo tempo aguardado, senti-me valor.\" , \"Melhor também, me lamento porque custou minutos da vida!\" ]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 286,
+            "completion_tokens": 75,
+            "total_tokens": 361
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.033392857142857134,
+        "self_bleu": 0.024387197686220708,
+        "distinct_1": 0.9024390243902439,
+        "distinct_2": 1.0,
+        "perplexity": 705.5187530517578
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Foi um prazer mesmo assim!",
+          "probability": 0.53,
+          "metrics": {
+            "self_bleu": 0.06389431042462725,
+            "perplexity": 983.6959838867188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Não foi tão ruim assim.",
+          "probability": 0.22,
+          "metrics": {
+            "self_bleu": 0.07071067811865477,
+            "perplexity": 158.24095153808594
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "De que jeito eu não dei jeito a tempo?",
+          "probability": 0.08,
+          "metrics": {
+            "self_bleu": 0.03155984539112946,
+            "perplexity": 745.6614379882812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Grato por entender! Você é muito compreensivo.",
+          "probability": 0.15,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 613.326904296875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "A culpa foi minha de verdade.",
+          "probability": 0.02,
+          "metrics": {
+            "self_bleu": 0.05372849659117709,
+            "perplexity": 616.4165649414062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Foi um prazer mesmo assim!\",\n      \"probability\": 0.53\n    },\n    {\n      \"text\": \"Não foi tão ruim assim.\",\n      \"probability\": 0.22\n    },\n    {\n      \"text\": \"De que jeito eu não dei jeito a tempo?\",\n      \"probability\": 0.08\n    },\n    {\n      \"text\": \"Grato por entender! Você é muito compreensivo.\",\n      \"probability\": 0.15\n    },\n    {\n      \"text\": \"A culpa foi minha de verdade.\",\n      \"probability\": 0.02\n    }\n  ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 347,
+            "completion_tokens": 147,
+            "total_tokens": 494
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.06999999999999999,
+        "self_bleu": 0.04397866610511771,
+        "distinct_1": 0.78125,
+        "distinct_2": 1.0,
+        "perplexity": 623.4683685302734
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:33.771817+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

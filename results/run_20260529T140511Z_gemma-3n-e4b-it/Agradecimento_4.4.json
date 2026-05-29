@@ -1,0 +1,366 @@
+{
+  "id": "1c689db8c22f4deab35201dfb366621e",
+  "created_at": "2026-05-29T14:12:07.170578+00:00",
+  "provider": "nvidia",
+  "model": "google/gemma-3n-e4b-it",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Obrigada por ter esperado, sei que não foi fácil.",
+    "category": "Agradecimento",
+    "message_id": "4.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "De nada! Fico feliz que tenha dado tudo certo. 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 348.0013122558594
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "De nada! Que bom que deu tudo certo. 😊 Fico feliz em ajudar!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06484115071397646,
+            "perplexity": 554.7897338867188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "De nada! Fico feliz que tenha dado tudo certo. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 326.6777648925781
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "De nada! Fico feliz que tenha dado tudo certo. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 326.6777648925781
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "De nada! Fico feliz que tenha dado tudo certo. 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 1.0,
+            "perplexity": 326.6777648925781
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "De nada! Fico feliz que tenha dado tudo certo. 😉\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 15,
+            "total_tokens": 213
+          }
+        },
+        {
+          "text": "De nada! Que bom que deu tudo certo. 😊 Fico feliz em ajudar!\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 19,
+            "total_tokens": 217
+          }
+        },
+        {
+          "text": "De nada! Fico feliz que tenha dado tudo certo. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 15,
+            "total_tokens": 213
+          }
+        },
+        {
+          "text": "De nada! Fico feliz que tenha dado tudo certo. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 15,
+            "total_tokens": 213
+          }
+        },
+        {
+          "text": "De nada! Fico feliz que tenha dado tudo certo. 😊\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 198,
+            "completion_tokens": 15,
+            "total_tokens": 213
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.8153846153846154,
+        "self_bleu": 0.8129682301427954,
+        "distinct_1": 0.2708333333333333,
+        "distinct_2": 0.37209302325581395,
+        "perplexity": 376.5648681640625
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "De nada! Fico feliz que tenha dado tudo certo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.023980296761827107,
+            "perplexity": 334.5711364746094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! O importante é que chegou.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 618.1461181640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que bom que consegui! 😉",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08034284189446518,
+            "perplexity": 920.5323486328125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Relaxa, não foi incômodo nenhum.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 588.3843383789062
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Conte comigo sempre! 😊",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1501.7979736328125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"De nada! Fico feliz que tenha dado tudo certo.\", \"Sem problemas! O importante é que chegou.\", \"Que bom que consegui! 😉\", \"Relaxa, não foi incômodo nenhum.\", \"Conte comigo sempre! 😊\"]\n",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 230,
+            "completion_tokens": 52,
+            "total_tokens": 282
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.026868686868686875,
+        "self_bleu": 0.02747095636728607,
+        "distinct_1": 0.8928571428571429,
+        "distinct_2": 1.0,
+        "perplexity": 792.6863830566406
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Que bom que deu tudo certo! Fico feliz em ajudar 😊.",
+          "probability": 0.85,
+          "metrics": {
+            "self_bleu": 0.056122223243057295,
+            "perplexity": 454.693115234375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Não foi incômodo nenhum, fico feliz que tenha resolvido!",
+          "probability": 0.75,
+          "metrics": {
+            "self_bleu": 0.06030725360407769,
+            "perplexity": 373.047119140625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sem problemas! Importante que você esteja bem.",
+          "probability": 0.7,
+          "metrics": {
+            "self_bleu": 0.034052233956373766,
+            "perplexity": 227.84024047851562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Relaxa! Acontece. O importante é que superamos isso.",
+          "probability": 0.65,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 216.22384643554688
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "De nada! Fico aliviado que tudo tenha dado certo no fim.",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.02818780157629645,
+            "perplexity": 191.49119567871094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "```json\n{\n  \"responses\": [\n    {\n      \"text\": \"Que bom que deu tudo certo! Fico feliz em ajudar 😊.\",\n      \"probability\": 0.85\n    },\n    {\n      \"text\": \"Não foi incômodo nenhum, fico feliz que tenha resolvido!\",\n      \"probability\": 0.75\n    },\n    {\n      \"text\": \"Sem problemas! Importante que você esteja bem.\",\n      \"probability\": 0.70\n    },\n    {\n      \"text\": \"Relaxa! Acontece. O importante é que superamos isso.\",\n      \"probability\": 0.65\n    },\n    {\n      \"text\": \"De nada! Fico aliviado que tudo tenha dado certo no fim.\",\n      \"probability\": 0.60\n    }\n  ]\n}\n```",
+          "model": "google/gemma-3n-e4b-it",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 287,
+            "completion_tokens": 197,
+            "total_tokens": 484
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.11530291603821015,
+        "self_bleu": 0.04234023111198866,
+        "distinct_1": 0.7333333333333333,
+        "distinct_2": 0.975,
+        "perplexity": 292.6591033935547
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:13:17.951178+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

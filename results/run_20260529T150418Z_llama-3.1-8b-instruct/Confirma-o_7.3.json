@@ -1,0 +1,366 @@
+{
+  "id": "e0ff4ae39efd431587a4db40c515515b",
+  "created_at": "2026-05-29T15:10:42.174609+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "recebi sim, tudo certo por aqui",
+    "category": "Confirmação",
+    "message_id": "7.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Estou muito feliz por saber que está bem! Qual é o melhor momento para encontrar você na semana?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.3222538601891173,
+            "perplexity": 69.61834716796875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Linda coincidência, estou pensando em você e seria bom conversar melhor.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.02818780157629645,
+            "perplexity": 381.21197509765625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Muito bem, aproveitem todos e melhor que semana!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.029877899455445577,
+            "perplexity": 1413.7642822265625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou bom também, deve ter sido um evento grande! Sua comunicação foi muito rápida.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.017511026255205436,
+            "perplexity": 162.94183349609375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou muito feliz por saber que você está bem! Tudo está fazendo sentido por aqui também.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.35831291876413535,
+            "perplexity": 64.97965240478516
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Estou muito feliz por saber que está bem! Qual é o melhor momento para encontrar você na semana?",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 239,
+            "completion_tokens": 22,
+            "total_tokens": 261
+          }
+        },
+        {
+          "text": " Linda coincidência, estou pensando em você e seria bom conversar melhor.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 239,
+            "completion_tokens": 19,
+            "total_tokens": 258
+          }
+        },
+        {
+          "text": "Muito bem, aproveitem todos e melhor que semana!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 239,
+            "completion_tokens": 13,
+            "total_tokens": 252
+          }
+        },
+        {
+          "text": "Estou bom também, deve ter sido um evento grande! Sua comunicação foi muito rápida.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 239,
+            "completion_tokens": 22,
+            "total_tokens": 261
+          }
+        },
+        {
+          "text": "Estou muito feliz por saber que você está bem! Tudo está fazendo sentido por aqui também.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 239,
+            "completion_tokens": 22,
+            "total_tokens": 261
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.14285247547355504,
+        "self_bleu": 0.15122870124804003,
+        "distinct_1": 0.6417910447761194,
+        "distinct_2": 0.9032258064516129,
+        "perplexity": 418.50321807861326
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Ok, ótimo! Estou ansioso para saber qual é o próximo passo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.022416933501922302,
+            "perplexity": 102.0457763671875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo tranquilo aqui também, rs!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1950.326904296875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Pronto que Brigadeiro! O que fazer?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05372849659117709,
+            "perplexity": 1179.2244873046875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que ginga que vc tem! Estou atualizado",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.046713797772820004,
+            "perplexity": 3049.61865234375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou feliz por vc, pegue um bom descanso",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 354.8824462890625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Ok, ótimo! Estou ansioso para saber qual é o próximo passo.\", \"Tudo tranquilo aqui também, rs!\", \"Pronto que Brigadeiro! O que fazer?\", \"Que ginga que vc tem! Estou atualizado\", \"Estou feliz por vc, pegue um bom descanso\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 280,
+            "completion_tokens": 70,
+            "total_tokens": 350
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.04513888888888888,
+        "self_bleu": 0.031178174209211495,
+        "distinct_1": 0.8108108108108109,
+        "distinct_2": 1.0,
+        "perplexity": 1327.2196533203125
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Estou bom, obrigado! Vocês me contam quais são os planos?",
+          "probability": 0.78,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 296.18670654296875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Lembrei que você precisa conferir algo com meu irmão",
+          "probability": 0.52,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 640.8141479492188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo muito bem! Contamos plenamente!",
+          "probability": 0.67,
+          "metrics": {
+            "self_bleu": 0.05105362709447673,
+            "perplexity": 558.2432250976562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Seja bem-vindo de volta! Estamos aqui para te ajudar",
+          "probability": 0.42,
+          "metrics": {
+            "self_bleu": 0.021105340631872645,
+            "perplexity": 238.21487426757812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Muito bem, avisei à equipe sobre as novas instruções",
+          "probability": 0.59,
+          "metrics": {
+            "self_bleu": 0.050712153369465586,
+            "perplexity": 424.3161926269531
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n    \"responses\": [\n        {\n            \"text\": \"Estou bom, obrigado! Vocês me contam quais são os planos?\",\n            \"probability\": 0.78\n        },\n        {\n            \"text\": \"Lembrei que você precisa conferir algo com meu irmão\",\n            \"probability\": 0.52\n        },\n        {\n            \"text\": \"Tudo muito bem! Contamos plenamente!\",\n            \"probability\": 0.67\n        },\n        {\n            \"text\": \"Seja bem-vindo de volta! Estamos aqui para te ajudar\",\n            \"probability\": 0.42\n        },\n        {\n            \"text\": \"Muito bem, avisei à equipe sobre as novas instruções\",\n            \"probability\": 0.59\n        }\n    ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 341,
+            "completion_tokens": 177,
+            "total_tokens": 518
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.02936507936507936,
+        "self_bleu": 0.024574224219162992,
+        "distinct_1": 0.9302325581395349,
+        "distinct_2": 0.9736842105263158,
+        "perplexity": 431.555029296875
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:44.587438+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

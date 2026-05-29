@@ -1,0 +1,366 @@
+{
+  "id": "1a80a6a8c57e46a6a33dc0bf17c3d8e1",
+  "created_at": "2026-05-29T15:07:21.981481+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Muito obrigado pela ajuda hoje, salvou minha vida!",
+    "category": "Agradecimento",
+    "message_id": "4.1",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "De nada, isso faz parte do que fazemos! Estou sempre aqui para ajudar.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05344445934790546,
+            "perplexity": 81.28795623779297
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "De nada, foi um prazer ajudar, a qualquer momento estou aqui para apoiar você.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.2601278440403792,
+            "perplexity": 164.2677459716797
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "De nada, apenas ajudei um pouco. Boa sorte e até a próxima!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.0394112020231606,
+            "perplexity": 323.7544860839844
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "De nada, ficou sabendo que freqüentei esse lugar muitas vezes!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04044024548098852,
+            "perplexity": 389.7108154296875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Foi um prazer ajudar, tudo bem! Agora é você quem tem que continuar cuidando de si!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.1760928267911618,
+            "perplexity": 185.1184539794922
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "De nada, isso faz parte do que fazemos! Estou sempre aqui para ajudar.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 20,
+            "total_tokens": 265
+          }
+        },
+        {
+          "text": "De nada, foi um prazer ajudar, a qualquer momento estou aqui para apoiar você.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 23,
+            "total_tokens": 268
+          }
+        },
+        {
+          "text": "De nada, apenas ajudei um pouco. Boa sorte e até a próxima!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 19,
+            "total_tokens": 264
+          }
+        },
+        {
+          "text": "De nada, ficou sabendo que freqüentei esse lugar muitas vezes!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 19,
+            "total_tokens": 264
+          }
+        },
+        {
+          "text": "Foi um prazer ajudar, tudo bem! Agora é você quem tem que continuar cuidando de si!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 245,
+            "completion_tokens": 25,
+            "total_tokens": 270
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.14210391058217145,
+        "self_bleu": 0.1139033155367191,
+        "distinct_1": 0.6923076923076923,
+        "distinct_2": 0.8833333333333333,
+        "perplexity": 228.82789154052733
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "O prazer foi meu!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.09554427922043669,
+            "perplexity": 2205.352783203125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Foi um prazer então!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.10573712634405641,
+            "perplexity": 3113.319091796875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "De nada, é sempre um motivo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.048549177170732344,
+            "perplexity": 382.09552001953125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sempre a disposição!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 4178.7666015625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Fique tranquilo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 13034.626953125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"O prazer foi meu!\", \"Foi um prazer então!\", \"De nada, é sempre um motivo!\", \"Sempre a disposição!\", \"Fique tranquilo!\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 286,
+            "completion_tokens": 39,
+            "total_tokens": 325
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.05694444444444445,
+        "self_bleu": 0.07269050387639509,
+        "distinct_1": 0.7894736842105263,
+        "distinct_2": 1.0,
+        "perplexity": 4582.832189941406
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "De nada, é sempre um prazer ajudar!",
+          "probability": 0.8,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 413.0486145019531
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Você é um anjo disfarçado",
+          "probability": 0.4,
+          "metrics": {
+            "self_bleu": 0.07071067811865477,
+            "perplexity": 299.1821594238281
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "E se estiver tudo certo com você?",
+          "probability": 0.6,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 372.70220947265625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Podes pagar minha energia?",
+          "probability": 0.2,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 15875.7841796875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Obrigado mesmo!",
+          "probability": 0.7,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 4963.359375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\"responses\": [{\"text\": \"De nada, é sempre um prazer ajudar!\", \"probability\": 0.8}, {\"text\": \"Você é um anjo disfarçado\", \"probability\": 0.4}, {\"text\": \"E se estiver tudo certo com você?\", \"probability\": 0.6}, {\"text\": \"Podes pagar minha energia?\", \"probability\": 0.2}, {\"text\": \"Obrigado mesmo!\", \"probability\": 0.7}]}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 347,
+            "completion_tokens": 106,
+            "total_tokens": 453
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.02909090909090909,
+        "self_bleu": 0.028604757277768827,
+        "distinct_1": 0.88,
+        "distinct_2": 1.0,
+        "perplexity": 4384.8153076171875
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:29.156084+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

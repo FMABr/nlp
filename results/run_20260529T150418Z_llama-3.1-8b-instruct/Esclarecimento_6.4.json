@@ -1,0 +1,366 @@
+{
+  "id": "91e3a8857f4048a28047cfeb964d8189",
+  "created_at": "2026-05-29T15:10:00.293087+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Me explica melhor o que você precisa, quero ter certeza antes de começar",
+    "category": "Esclarecimento",
+    "message_id": "6.4",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Claro, estou procurando alguém para ajudar em uma pequena tarefa de otimização no escritório.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03977316322642267,
+            "perplexity": 99.70209503173828
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, preciso que você entre em contato com o fornecedor e agende uma entrega junto meu escritório.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.036374995670960676,
+            "perplexity": 266.4038391113281
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, estou precisando que você me ajude a rearrumar alguns ficheiros no caixa. Vamos discutir os detalhes",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03807134866446317,
+            "perplexity": 227.35350036621094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou ser direto, preciso do texto completo para fazer a revisão e editar o texto do relatório.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.017200673466668964,
+            "perplexity": 113.35971069335938
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, posso resumir minha necessidade, preciso entender melhor o seu orçamento e prazo de entrega.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.020687206010259414,
+            "perplexity": 151.67042541503906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Claro, estou procurando alguém para ajudar em uma pequena tarefa de otimização no escritório.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 28,
+            "total_tokens": 277
+          }
+        },
+        {
+          "text": "Claro, preciso que você entre em contato com o fornecedor e agende uma entrega junto meu escritório.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 25,
+            "total_tokens": 274
+          }
+        },
+        {
+          "text": "Claro, estou precisando que você me ajude a rearrumar alguns ficheiros no caixa. Vamos discutir os detalhes",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 32,
+            "total_tokens": 281
+          }
+        },
+        {
+          "text": "Vou ser direto, preciso do texto completo para fazer a revisão e editar o texto do relatório.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 25,
+            "total_tokens": 274
+          }
+        },
+        {
+          "text": "Claro, posso resumir minha necessidade, preciso entender melhor o seu orçamento e prazo de entrega.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 28,
+            "total_tokens": 277
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.09261142598183755,
+        "self_bleu": 0.03042147740775498,
+        "distinct_1": 0.725,
+        "distinct_2": 0.9733333333333334,
+        "perplexity": 171.69791412353516
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Vou detalhar o projeto para você entender melhor o que eu preciso agora mesmo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05501034142180916,
+            "perplexity": 201.8047332763672
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Quero garantir que eu não estou perdendo nada, por favor explique.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05256454158273751,
+            "perplexity": 174.56044006347656
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Eu quero entender exatamente o que é necessário para começar, o que posso fazer?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.09303723531853667,
+            "perplexity": 41.75912094116211
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Para evitar mal-entendido, você pode me repetir o que é que você precisa, por favor?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08087955402920874,
+            "perplexity": 121.11569213867188
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou te explicar melhor agora, desde o início para garantir que a gente esteja no mesmo páreo.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03440134693333791,
+            "perplexity": 161.45494079589844
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Vou detalhar o projeto para você entender melhor o que eu preciso agora mesmo!\", \"Quero garantir que eu não estou perdendo nada, por favor explique.\", \"Eu quero entender exatamente o que é necessário para começar, o que posso fazer?\", \"Para evitar mal-entendido, você pode me repetir o que é que você precisa, por favor?\", \"Vou te explicar melhor agora, desde o início para garantir que a gente esteja no mesmo páreo.\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 290,
+            "completion_tokens": 111,
+            "total_tokens": 401
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.1586802328106676,
+        "self_bleu": 0.063178603857126,
+        "distinct_1": 0.6111111111111112,
+        "distinct_2": 0.8955223880597015,
+        "perplexity": 140.13898544311525
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Tudo bem, quero entender se você precisa de um plano ou um orçamento",
+          "probability": 0.21,
+          "metrics": {
+            "self_bleu": 0.21401603033752975,
+            "perplexity": 129.6637420654297
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Importa mais como vou produtivo durante essa tarefa, não tem lá",
+          "probability": 0.06,
+          "metrics": {
+            "self_bleu": 0.022416933501922302,
+            "perplexity": 1958.31787109375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, para que eu possa começar, você precisa de um relatório ou uma demonstração?",
+          "probability": 0.19,
+          "metrics": {
+            "self_bleu": 0.19674979811155635,
+            "perplexity": 105.64186096191406
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim vou fazer, vai depender do tipo de tarefa que precisamos resolver",
+          "probability": 0.23,
+          "metrics": {
+            "self_bleu": 0.024088562704853513,
+            "perplexity": 216.59202575683594
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Um resumo e entender o cronograma seria suficiente agora, obrigado",
+          "probability": 0.31,
+          "metrics": {
+            "self_bleu": 0.022710171642664416,
+            "perplexity": 1919.0655517578125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Tudo bem, quero entender se você precisa de um plano ou um orçamento\",\n      \"probability\": 0.21\n    },\n    {\n      \"text\": \"Importa mais como vou produtivo durante essa tarefa, não tem lá\",\n      \"probability\": 0.06\n    },\n    {\n      \"text\": \"Claro, para que eu possa começar, você precisa de um relatório ou uma demonstração?\",\n      \"probability\": 0.19\n    },\n    {\n      \"text\": \"Sim vou fazer, vai depender do tipo de tarefa que precisamos resolver\",\n      \"probability\": 0.23\n    },\n    {\n      \"text\": \"Um resumo e entender o cronograma seria suficiente agora, obrigado\",\n      \"probability\": 0.31\n    }\n  ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 351,
+            "completion_tokens": 191,
+            "total_tokens": 542
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.06036231884057971,
+        "self_bleu": 0.09599629925970526,
+        "distinct_1": 0.8,
+        "distinct_2": 0.9454545454545454,
+        "perplexity": 865.8562103271485
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:56.412980+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

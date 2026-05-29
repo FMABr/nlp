@@ -1,0 +1,366 @@
+{
+  "id": "79d5ce6bbe0a4def8e3ad6997825ea89",
+  "created_at": "2026-05-29T15:05:43.779595+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Viu minha mensagem de ontem? Preciso da sua confirmação",
+    "category": "Cobrança",
+    "message_id": "2.2",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Sim, viu! Eu estava de viagem e não pude responder ontem. Estou melhor agora.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03975360176263952,
+            "perplexity": 231.2147674560547
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, viu a mensagem! Estava ali esperando sua confirmação desde ontem tarde!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.05094110796339642,
+            "perplexity": 769.2032470703125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Claro, vi a sua mensagem! Estou aqui para confirmar, o que foi?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.024088562704853513,
+            "perplexity": 238.28929138183594
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Desculpe pelo atraso! Estive ocupado com outras coisas no meu trabalho",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 413.09075927734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Passei longe de telefones, vou relembrar a nossa conversa desde a manhã de ontem",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.020200106912694155,
+            "perplexity": 378.8357849121094
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Sim, viu! Eu estava de viagem e não pude responder ontem. Estou melhor agora.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 246,
+            "completion_tokens": 24,
+            "total_tokens": 270
+          }
+        },
+        {
+          "text": "Sim, viu a mensagem! Estava ali esperando sua confirmação desde ontem tarde!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 246,
+            "completion_tokens": 22,
+            "total_tokens": 268
+          }
+        },
+        {
+          "text": "Claro, vi a sua mensagem! Estou aqui para confirmar, o que foi?",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 246,
+            "completion_tokens": 20,
+            "total_tokens": 266
+          }
+        },
+        {
+          "text": "Desculpe pelo atraso! Estive ocupado com outras coisas no meu trabalho",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 246,
+            "completion_tokens": 20,
+            "total_tokens": 266
+          }
+        },
+        {
+          "text": "Passei longe de telefones, vou relembrar a nossa conversa desde a manhã de ontem",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 246,
+            "completion_tokens": 28,
+            "total_tokens": 274
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.06343440617353661,
+        "self_bleu": 0.026996675868716725,
+        "distinct_1": 0.7777777777777778,
+        "distinct_2": 0.9827586206896551,
+        "perplexity": 406.12677001953125
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Sim, vi. Estou em cima do assunto!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 452.21282958984375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Confirme, por favor",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 416.64227294921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Estou aqui",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.1495348781221221,
+            "perplexity": 2330.02880859375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Viu mesmo?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 9794.6572265625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Preciso saber, é urgente",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1444.442626953125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Sim, vi. Estou em cima do assunto!\", \"Confirme, por favor\", \"Estou aqui\", \"Viu mesmo?\", \"Preciso saber, é urgente\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 287,
+            "completion_tokens": 42,
+            "total_tokens": 329
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.0125,
+        "self_bleu": 0.03651330426045203,
+        "distinct_1": 0.9444444444444444,
+        "distinct_2": 1.0,
+        "perplexity": 2887.5967529296877
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Sim, lembrei.",
+          "probability": 0.32,
+          "metrics": {
+            "self_bleu": 0.09069748827745895,
+            "perplexity": 953.7991333007812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Desculpe, estava ocupado",
+          "probability": 0.19,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 418.12060546875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou ver no instante",
+          "probability": 0.29,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 2998.315673828125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, já verifiquei",
+          "probability": 0.12,
+          "metrics": {
+            "self_bleu": 0.11362193664674995,
+            "perplexity": 1487.4537353515625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que conversa é essa?",
+          "probability": 0.08,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 3188.946044921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n  \"responses\": [\n    {\n      \"text\": \"Sim, lembrei.\",\n      \"probability\": 0.32\n    },\n    {\n      \"text\": \"Desculpe, estava ocupado\",\n      \"probability\": 0.19\n    },\n    {\n      \"text\": \"Vou ver no instante\",\n      \"probability\": 0.29\n    },\n    {\n      \"text\": \"Sim, já verifiquei\",\n      \"probability\": 0.12\n    },\n    {\n      \"text\": \"Que conversa é essa?\",\n      \"probability\": 0.08\n    }\n  ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 348,
+            "completion_tokens": 134,
+            "total_tokens": 482
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.025,
+        "self_bleu": 0.04086388498484178,
+        "distinct_1": 0.9375,
+        "distinct_2": 1.0,
+        "perplexity": 1809.3270385742187
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:36.244504+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

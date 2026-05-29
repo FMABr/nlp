@@ -1,0 +1,366 @@
+{
+  "id": "fb53ca6fb9804927a2291e50fb21e2f3",
+  "created_at": "2026-05-29T15:06:26.275591+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Obrigado pelo convite, mas não vou conseguir dessa vez",
+    "category": "Recusa",
+    "message_id": "3.1",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Entendo a situação, espero que possamos planejar para outra oportunidade então!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.07175852914772135,
+            "perplexity": 199.3730010986328
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Talvez da próxima então? Estou ansioso para conhecê-los pessoalmente!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.04802616576551228,
+            "perplexity": 474.8933410644531
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Desculpa a surpresa, espero que da próxima vez eu consiga vir!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06238986072117501,
+            "perplexity": 288.7520446777344
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Algo para outra vez, vai ter outra oportunidade disparar, até logo!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.06238986072117501,
+            "perplexity": 607.274169921875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tentarei outra vez, espero que que você entenda a hora certa.",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.059609942732681,
+            "perplexity": 106.93377685546875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Entendo a situação, espero que possamos planejar para outra oportunidade então!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 244,
+            "completion_tokens": 20,
+            "total_tokens": 264
+          }
+        },
+        {
+          "text": "Talvez da próxima então? Estou ansioso para conhecê-los pessoalmente!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 244,
+            "completion_tokens": 21,
+            "total_tokens": 265
+          }
+        },
+        {
+          "text": "Desculpa a surpresa, espero que da próxima vez eu consiga vir!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 244,
+            "completion_tokens": 20,
+            "total_tokens": 264
+          }
+        },
+        {
+          "text": "Algo para outra vez, vai ter outra oportunidade disparar, até logo!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 244,
+            "completion_tokens": 18,
+            "total_tokens": 262
+          }
+        },
+        {
+          "text": "Tentarei outra vez, espero que que você entenda a hora certa.",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 244,
+            "completion_tokens": 20,
+            "total_tokens": 264
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.1219418644650843,
+        "self_bleu": 0.06083487181765292,
+        "distinct_1": 0.6666666666666666,
+        "distinct_2": 0.8775510204081632,
+        "perplexity": 335.4452667236328
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Amo o convite, mas preciso priorizar o trabalho agora",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 523.933349609375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Deixe a próxima vez, obrigado mesmo",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.08633400213704504,
+            "perplexity": 1668.3699951171875
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Não vai ser daqui a pouco",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.040824829046386304,
+            "perplexity": 367.7114562988281
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Qual a próxima data?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.10305224267080783,
+            "perplexity": 339.0867004394531
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vamos lá na outra semana, promise",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 814.2179565429688
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\"Amo o convite, mas preciso priorizar o trabalho agora\", \"Deixe a próxima vez, obrigado mesmo\", \"Não vai ser daqui a pouco\", \" Qual a próxima data?\", \"Vamos lá na outra semana, promise\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 285,
+            "completion_tokens": 53,
+            "total_tokens": 338
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.04520202020202021,
+        "self_bleu": 0.046042214770847835,
+        "distinct_1": 0.8709677419354839,
+        "distinct_2": 0.9615384615384616,
+        "perplexity": 742.6638916015625
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Tudo certo, talvez à próxima vênia!",
+          "probability": 0.124,
+          "metrics": {
+            "self_bleu": 0.048549177170732344,
+            "perplexity": 2357.83056640625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Desculpa, estou muito ocupado agora",
+          "probability": 0.231,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 359.3253479003906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Tudo bem, espero que queiram convidar novamente!",
+          "probability": 0.156,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 473.7113952636719
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Boa sorte para a próxima vez, por favor",
+          "probability": 0.187,
+          "metrics": {
+            "self_bleu": 0.02777619034011792,
+            "perplexity": 141.53163146972656
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ah, que tal ir lá sem mim este fim de semana?",
+          "probability": 0.223,
+          "metrics": {
+            "self_bleu": 0.018850319022747353,
+            "perplexity": 719.8596801757812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\n    \"responses\": [\n        {\n            \"text\": \"Tudo certo, talvez à próxima vênia!\", \n            \"probability\": 0.124\n        },\n        {\n            \"text\": \"Desculpa, estou muito ocupado agora\", \n            \"probability\": 0.231\n        },\n        {\n            \"text\": \"Tudo bem, espero que queiram convidar novamente!\", \n            \"probability\": 0.156\n        },\n        {\n            \"text\": \"Boa sorte para a próxima vez, por favor\", \n            \"probability\": 0.187\n        },\n        {\n            \"text\": \"Ah, que tal ir lá sem mim este fim de semana?\", \n            \"probability\": 0.223\n        }\n    ]\n}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 346,
+            "completion_tokens": 166,
+            "total_tokens": 512
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.021907993966817495,
+        "self_bleu": 0.026891430324729786,
+        "distinct_1": 0.918918918918919,
+        "distinct_2": 1.0,
+        "perplexity": 810.4517242431641
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:15:02.394699+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}

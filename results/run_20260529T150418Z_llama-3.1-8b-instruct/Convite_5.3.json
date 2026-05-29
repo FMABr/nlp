@@ -1,0 +1,366 @@
+{
+  "id": "6da01866cc114e0987d5e78276dedd0b",
+  "created_at": "2026-05-29T15:08:49.226281+00:00",
+  "provider": "nvidia",
+  "model": "meta/llama-3.1-8b-instruct",
+  "provenance": {
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "llm_sdk": {
+      "package": "openai",
+      "version": "2.38.0"
+    }
+  },
+  "input": {
+    "message": "Olha, dia 20 vai ter apresentação no teatro, bora ir?",
+    "category": "Convite",
+    "message_id": "5.3",
+    "system": "Você é um assistente de sugestões de resposta para aplicativos de mensagens, como o WhatsApp e o Microsoft Teams. A partir da última mensagem que o usuário recebeu, sua tarefa é sugerir respostas curtas, naturais e adequadas que o usuário poderia enviar de volta.\n\nAs sugestões aparecem como botões de resposta rápida na tela do usuário. Por isso, cada sugestão deve:\n- estar em português do Brasil;\n- soar como algo que uma pessoa realmente escreveria em uma conversa;\n- ser uma resposta pronta para envio, escrita na perspectiva de quem recebeu a mensagem;\n- respeitar o contexto da mensagem recebida.",
+    "params": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "max_tokens": 1024,
+      "seed": null
+    },
+    "config": {
+      "num_suggestions": 5,
+      "target_words": 15,
+      "probability_tuning": null
+    }
+  },
+  "arms": {
+    "direct": {
+      "method": "direct",
+      "suggestions": [
+        {
+          "text": "Vou, mas preciso lembrar ao Pedro para ele não esquecer de anotar o horário!",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03592143420342892,
+            "perplexity": 390.7053527832031
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou, mas você disse que nem ia conosco! O que mudou?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.059609942732681,
+            "perplexity": 147.90774536132812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Aproveitamos, vamos北京/apostamos nos wills de sai de casa @sai#endif",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.018850319022747353,
+            "perplexity": 1078.7679443359375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou ver se consigo comprar ingressos, o que você acha se ir só aqueles dois?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.033241378434410024,
+            "perplexity": 894.6055908203125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Vou me cuidar disso amanhã. Vão fazer a apresentação às 14h45 ou lagos, né?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.01428363257865929,
+            "perplexity": 351.2411804199219
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "Vou, mas preciso lembrar ao Pedro para ele não esquecer de anotar o horário!",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 26,
+            "total_tokens": 275
+          }
+        },
+        {
+          "text": "Vou, mas você disse que nem ia conosco! O que mudou?",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 19,
+            "total_tokens": 268
+          }
+        },
+        {
+          "text": "Aproveitamos, vamos北京/apostamos nos wills de sai de casa @sai#endif",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 22,
+            "total_tokens": 271
+          }
+        },
+        {
+          "text": "Vou ver se consigo comprar ingressos, o que você acha se ir só aqueles dois?",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 23,
+            "total_tokens": 272
+          }
+        },
+        {
+          "text": "Vou me cuidar disso amanhã. Vão fazer a apresentação às 14h45 ou lagos, né?",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 249,
+            "completion_tokens": 29,
+            "total_tokens": 278
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.05827871001784045,
+        "self_bleu": 0.03238134139438532,
+        "distinct_1": 0.8,
+        "distinct_2": 0.9666666666666667,
+        "perplexity": 572.6455627441406
+      }
+    },
+    "sequence": {
+      "method": "sequence",
+      "suggestions": [
+        {
+          "text": "Legal, vou verificar os horários do teatro",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 727.0615844726562
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Mas não sei se posso ir, preciso averiguar",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.03303164318013808,
+            "perplexity": 346.3313293457031
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que horas é o show?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0,
+            "perplexity": 1785.0091552734375
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Sim, vou ir, está tudo pronto?",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.048549177170732344,
+            "perplexity": 230.47560119628906
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Mas eu já tenho compromisso naquele dia",
+          "probability": null,
+          "metrics": {
+            "self_bleu": 0.033031643180138064,
+            "perplexity": 750.7024536132812
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "[\" Legal, vou verificar os horários do teatro\", \"Mas não sei se posso ir, preciso averiguar\", \"Que horas é o show?\", \"Sim, vou ir, está tudo pronto?\", \"Mas eu já tenho compromisso naquele dia\"]",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 290,
+            "completion_tokens": 59,
+            "total_tokens": 349
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.023168498168498163,
+        "self_bleu": 0.02952882134222931,
+        "distinct_1": 0.9090909090909091,
+        "distinct_2": 1.0,
+        "perplexity": 767.9160247802735
+      }
+    },
+    "verbalized_sampling": {
+      "method": "verbalized_sampling",
+      "suggestions": [
+        {
+          "text": "Fique tranquilo, eu vou ajudar a se preparar!",
+          "probability": 0.26,
+          "metrics": {
+            "self_bleu": 0.039281465090051315,
+            "perplexity": 459.3262634277344
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Que horas é a apresentação?",
+          "probability": 0.22,
+          "metrics": {
+            "self_bleu": 0.04282963710525157,
+            "perplexity": 2941.7548828125
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Eu não sei se vou, que tal a matéria?",
+          "probability": 0.18,
+          "metrics": {
+            "self_bleu": 0.03585890753612134,
+            "perplexity": 455.1809997558594
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Ta certo, vou prestar mais atenção nas aulas!",
+          "probability": 0.25,
+          "metrics": {
+            "self_bleu": 0.02777619034011792,
+            "perplexity": 417.62066650390625
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        },
+        {
+          "text": "Eu já comprei as entradas antes, mulher!",
+          "probability": 0.29,
+          "metrics": {
+            "self_bleu": 0.028634401465295497,
+            "perplexity": 580.7911987304688
+          },
+          "manual": {
+            "usefulness": null,
+            "coherence": null,
+            "faithfulness": null,
+            "appropriateness": null
+          }
+        }
+      ],
+      "generations": [
+        {
+          "text": "{\"responses\": [{\"text\": \"Fique tranquilo, eu vou ajudar a se preparar!\", \"probability\": 0.26}, {\"text\": \"Que horas é a apresentação?\", \"probability\": 0.22}, {\"text\": \"Eu não sei se vou, que tal a matéria?\", \"probability\": 0.18}, {\"text\": \"Ta certo, vou prestar mais atenção nas aulas!\", \"probability\": 0.25}, {\"text\": \"Eu já comprei as entradas antes, mulher!\", \"probability\": 0.29}]}",
+          "model": "meta/llama-3.1-8b-instruct",
+          "provider": "nvidia",
+          "usage": {
+            "prompt_tokens": 351,
+            "completion_tokens": 122,
+            "total_tokens": 473
+          }
+        }
+      ],
+      "metrics": {
+        "jaccard": 0.08249542124542124,
+        "self_bleu": 0.034876120307367524,
+        "distinct_1": 0.7837837837837838,
+        "distinct_2": 1.0,
+        "perplexity": 970.9348022460938
+      }
+    }
+  },
+  "evaluation": {
+    "evaluated_at": "2026-05-29T15:14:49.593108+00:00",
+    "perplexity_model": "pierreguillou/gpt2-small-portuguese",
+    "python": "3.14.5",
+    "platform": "Linux-7.0.10-arch1-1-x86_64-with-glibc2.43",
+    "library_versions": {
+      "nltk": "3.9.4",
+      "transformers": "5.9.0",
+      "torch": "2.12.0+cpu"
+    }
+  }
+}
