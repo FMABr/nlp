@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-29T15:16:44.824545+00:00",
+  "generated_at": "2026-05-30T03:47:12.812575+00:00",
   "files": 96,
   "metrics": {
     "automatic": [
@@ -33,12 +33,12 @@
             "perplexity": 480.46399517059325
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 3.90625,
+            "coherence": 4.85625,
+            "faithfulness": 4.53125,
+            "appropriateness": 3.6
           },
-          "rated_suggestions": 0
+          "rated_suggestions": 160
         },
         "sequence": {
           "messages": 32,
@@ -50,12 +50,12 @@
             "perplexity": 872.1668730735779
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 3.8125,
+            "coherence": 4.73125,
+            "faithfulness": 4.3625,
+            "appropriateness": 3.775
           },
-          "rated_suggestions": 0
+          "rated_suggestions": 160
         },
         "verbalized_sampling": {
           "messages": 32,
@@ -67,12 +67,12 @@
             "perplexity": 597.2743942260743
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 4.05,
+            "coherence": 4.85625,
+            "faithfulness": 4.55625,
+            "appropriateness": 4.03125
           },
-          "rated_suggestions": 0
+          "rated_suggestions": 160
         }
       }
     },
@@ -92,12 +92,12 @@
             "perplexity": 447.3942747116089
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 3.20625,
+            "coherence": 4.0875,
+            "faithfulness": 3.9375,
+            "appropriateness": 3.4375
           },
-          "rated_suggestions": 0
+          "rated_suggestions": 160
         },
         "sequence": {
           "messages": 32,
@@ -109,12 +109,12 @@
             "perplexity": 22320.8585334301
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 3.03125,
+            "coherence": 4.15,
+            "faithfulness": 3.66875,
+            "appropriateness": 3.28125
           },
-          "rated_suggestions": 0
+          "rated_suggestions": 160
         },
         "verbalized_sampling": {
           "messages": 32,
@@ -126,12 +126,12 @@
             "perplexity": 1330.595381975174
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 2.9254658385093166,
+            "coherence": 4.049689440993789,
+            "faithfulness": 3.4285714285714284,
+            "appropriateness": 3.248447204968944
           },
-          "rated_suggestions": 0
+          "rated_suggestions": 161
         }
       }
     },
@@ -151,12 +151,12 @@
             "perplexity": 4057.3628282546997
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 3.25,
+            "coherence": 4.3125,
+            "faithfulness": 3.90625,
+            "appropriateness": 3.09375
           },
-          "rated_suggestions": 0
+          "rated_suggestions": 160
         },
         "sequence": {
           "messages": 32,
@@ -168,12 +168,12 @@
             "perplexity": 7145.89558169047
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 2.198529411764706,
+            "coherence": 4.051470588235294,
+            "faithfulness": 2.7941176470588234,
+            "appropriateness": 2.676470588235294
           },
-          "rated_suggestions": 0
+          "rated_suggestions": 136
         },
         "verbalized_sampling": {
           "messages": 32,
@@ -185,12 +185,12 @@
             "perplexity": 3412.2630302459
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 2.0444444444444443,
+            "coherence": 3.925925925925926,
+            "faithfulness": 2.4814814814814814,
+            "appropriateness": 2.6074074074074076
           },
-          "rated_suggestions": 0
+          "rated_suggestions": 135
         }
       }
     }

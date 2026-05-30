@@ -40,10 +40,10 @@
             "perplexity": 111.96708679199219
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         },
         {
@@ -54,10 +54,10 @@
             "perplexity": 384.56201171875
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 5,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         },
         {
@@ -68,10 +68,10 @@
             "perplexity": 470.30517578125
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         },
         {
@@ -82,10 +82,10 @@
             "perplexity": 463.9794006347656
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         },
         {
@@ -96,10 +96,10 @@
             "perplexity": 259.1369934082031
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 5,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         }
       ],
@@ -174,10 +174,10 @@
             "perplexity": 888.561767578125
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         },
         {
@@ -188,10 +188,10 @@
             "perplexity": 3736.481689453125
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         },
         {
@@ -202,10 +202,10 @@
             "perplexity": 435.83795166015625
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         },
         {
@@ -216,10 +216,10 @@
             "perplexity": 828.0285034179688
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         },
         {
@@ -230,10 +230,10 @@
             "perplexity": 2040.5828857421875
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         }
       ],
@@ -268,10 +268,10 @@
             "perplexity": 692.517333984375
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 5,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         },
         {
@@ -282,10 +282,10 @@
             "perplexity": 686.7926635742188
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 5,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         },
         {
@@ -296,10 +296,10 @@
             "perplexity": 689.7454223632812
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 4
           }
         },
         {
@@ -310,10 +310,10 @@
             "perplexity": 231.187744140625
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 5,
+            "appropriateness": 4
           }
         },
         {
@@ -324,10 +324,10 @@
             "perplexity": 852.1488647460938
           },
           "manual": {
-            "usefulness": null,
-            "coherence": null,
-            "faithfulness": null,
-            "appropriateness": null
+            "usefulness": 4,
+            "coherence": 5,
+            "faithfulness": 4,
+            "appropriateness": 4
           }
         }
       ],
